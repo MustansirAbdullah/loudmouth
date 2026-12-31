@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Get Don’t Say It</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Get Don’t Say It on Android or iPhone. Free, open source and works offline.">
+<meta name="theme-color" content="#FF7DBB">
+<link rel="icon" href="icons/icon-192.png">
+<style>
+@font-face { font-family: 'Big Shoulders Display'; src: url('fonts/big-shoulders-display.woff2') format('woff2'); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; }
+body { background: #140A12; color: #FFFFFF; font: 700 24px/1.3 'Big Shoulders Display', Impact, sans-serif; }
+h1, h2, .button { font-weight: 900; text-transform: uppercase; line-height: 1; }
+header { background: #FF7DBB; color: #140A12; padding: clamp(28px, 7vw, 72px) clamp(20px, 6vw, 80px); }
+h1 { font-size: clamp(72px, 17vw, 210px); line-height: .9; }
+header p { font-size: clamp(24px, 4vw, 36px); line-height: 1.15; margin-top: 16px; }
+main { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+section { padding: clamp(28px, 5vw, 56px) clamp(20px, 6vw, 80px) 48px; }
+section.android { background: #FFFFFF; color: #140A12; }
+section.iphone { background: #7A2A55; }
+h2 { font-size: 64px; margin-bottom: 20px; }
+ol { padding-left: 1.2em; margin-top: 24px; }
+li { margin-bottom: 10px; }
+.button { display: block; text-align: center; text-decoration: none; font-size: 40px; padding: 24px 16px; }
+.android .button { background: #140A12; color: #FFFFFF; }
+.iphone .button { background: #FFC9E1; color: #140A12; }
+.small { font-size: 21px; margin-top: 20px; }
+footer { padding: 32px clamp(20px, 6vw, 80px) 48px; color: #FFC9E1; }
+footer a, .small a { color: inherit; }
+a:focus-visible { outline: 5px solid #FF7DBB; outline-offset: 4px; }
+</style>
+</head>
+<body>
+<header><h1>Don’t say it</h1><p>Get your team to say the word. Avoid the other five. One phone, no internet needed.</p></header>
+<main>
+<section class="android"><h2>Android</h2>
+<a class="button" href="https://github.com/MustansirAbdullah/dont-say-it/releases/latest/download/dont-say-it.apk">Download the app</a>
+<ol><li>Open the file when it finishes downloading.</li><li>If your phone asks, allow your browser to install apps.</li><li>Tap Install.</li></ol>
+<p class="small">Rather not install a file? <a href="./">Play in Chrome</a>, then open its menu and tap Add to Home screen.</p></section>
+<section class="iphone"><h2>iPhone</h2>
+<a class="button" href="./">Open the game</a>
+<ol><li>Open this page in Safari and tap the button above.</li><li>Tap Share, then Add to Home Screen.</li><li>Open it once from the Home Screen while you’re online. After that it works offline.</li></ol></section>
+</main>
+<footer>Free and open source, with no ads and no tracking. <a href="https://github.com/MustansirAbdullah/dont-say-it">See the code</a></footer>
+</body>
+</html>

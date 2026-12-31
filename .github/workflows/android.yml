@@ -1,0 +1,44 @@
+# Wraps the web files in an Android app and attaches it to a release.
+# Runs when a version tag such as v1.0.0 is pushed.
+name: Android app
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - run: npm test
+      - name: Create the Android project
+        run: |
+          mkdir -p wrap/www wrap/assets && cd wrap
+          cp -r ../index.html ../style.css ../js ../fonts ../icons ../manifest.webmanifest ../download.html www/
+          cp ../icons/icon-1024.png assets/icon.png
+          npm init -y > /dev/null
+          npm install @capacitor/core@7 @capacitor/android@7 @capacitor/cli@7 @capacitor/assets@3
+          echo '{"appId":"io.github.mustansirabdullah.dontsayit","appName":"Don’t Say It","webDir":"www","backgroundColor":"#140A12"}' > capacitor.config.json
+          npx cap add android
+          npx capacitor-assets generate --android --iconBackgroundColor '#FF7DBB' --iconBackgroundColorDark '#FF7DBB'
+          sed -i 's/android:launchMode="singleTask"/android:launchMode="singleTask" android:screenOrientation="sensorLandscape" android:windowSoftInputMode="adjustPan"/' android/app/src/main/AndroidManifest.xml
+          sed -i 's#<style name="AppTheme.NoActionBar" parent="Theme.AppCompat.DayNight.NoActionBar">#&\n        <item name="android:windowFullscreen">true</item>#' android/app/src/main/res/values/styles.xml
+          grep -q sensorLandscape android/app/src/main/AndroidManifest.xml
+          grep -q windowFullscreen android/app/src/main/res/values/styles.xml
+          VERSION="${GITHUB_REF_NAME#v}"
+          sed -i "s/versionCode 1/versionCode ${GITHUB_RUN_NUMBER}/; s/versionName \"1.0\"/versionName \"${VERSION}\"/" android/app/build.gradle
+      - name: Build
+        run: cd wrap/android && ./gradlew assembleDebug --no-daemon -q && cp app/build/outputs/apk/debug/app-debug.apk "$GITHUB_WORKSPACE/dont-say-it.apk"
+      - uses: actions/upload-artifact@v4
+        with: { name: dont-say-it, path: dont-say-it.apk }
+      - name: Attach to the release
+        if: startsWith(github.ref, 'refs/tags/')
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh release create "$GITHUB_REF_NAME" dont-say-it.apk --title "$GITHUB_REF_NAME" --notes "Download dont-say-it.apk and open it on your Android phone."
