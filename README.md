@@ -4,7 +4,7 @@
 
 A free party word game for one phone. Get your team to say the word without saying the other five.
 
-**[Get it for Android or iPhone](https://mustansirabdullah.github.io/dont-say-it/download.html)** · **[Play it now](https://mustansirabdullah.github.io/dont-say-it/)**
+**[Get it for Android or iPhone](https://mustansirabdullah.github.io/loudmouth/download.html)** · **[Play it now](https://mustansirabdullah.github.io/loudmouth/)**
 
 ![The playing screen: the word, five banned words, and a big Buzz button](docs/play.png)
 
