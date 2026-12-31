@@ -1,6 +1,6 @@
 // Saves the whole game on the phone so it opens with no internet.
 // Change VERSION whenever any file changes, or phones keep the old copy.
-const VERSION = 'v2';
+const VERSION = 'v3';
 const FILES = ['./', 'index.html', 'style.css', 'download.html', 'manifest.webmanifest', 'js/app.js', 'js/game.js', 'js/cards.js', 'js/screens.js', 'js/sound.js', 'fonts/big-shoulders-display.woff2', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {

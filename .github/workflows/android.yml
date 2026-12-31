@@ -25,7 +25,7 @@ jobs:
           cp ../icons/icon-1024.png assets/icon.png
           npm init -y > /dev/null
           npm install @capacitor/core@7 @capacitor/android@7 @capacitor/cli@7 @capacitor/assets@3
-          echo '{"appId":"io.github.mustansirabdullah.dontsayit","appName":"Don’t Say It","webDir":"www","backgroundColor":"#140A12"}' > capacitor.config.json
+          echo '{"appId":"io.github.mustansirabdullah.dontsayit","appName":"Loudmouth","webDir":"www","backgroundColor":"#140A12"}' > capacitor.config.json
           npx cap add android
           npx capacitor-assets generate --android --iconBackgroundColor '#FF7DBB' --iconBackgroundColorDark '#FF7DBB'
           sed -i 's/android:launchMode="singleTask"/android:launchMode="singleTask" android:screenOrientation="sensorLandscape" android:windowSoftInputMode="adjustPan"/' android/app/src/main/AndroidManifest.xml
@@ -35,10 +35,10 @@ jobs:
           VERSION="${GITHUB_REF_NAME#v}"
           sed -i "s/versionCode 1/versionCode ${GITHUB_RUN_NUMBER}/; s/versionName \"1.0\"/versionName \"${VERSION}\"/" android/app/build.gradle
       - name: Build
-        run: cd wrap/android && ./gradlew assembleDebug --no-daemon -q && cp app/build/outputs/apk/debug/app-debug.apk "$GITHUB_WORKSPACE/dont-say-it.apk"
+        run: cd wrap/android && ./gradlew assembleDebug --no-daemon -q && cp app/build/outputs/apk/debug/app-debug.apk "$GITHUB_WORKSPACE/loudmouth.apk"
       - uses: actions/upload-artifact@v4
-        with: { name: dont-say-it, path: dont-say-it.apk }
+        with: { name: loudmouth, path: loudmouth.apk }
       - name: Attach to the release
         if: startsWith(github.ref, 'refs/tags/')
         env: { GH_TOKEN: '${{ github.token }}' }
-        run: gh release create "$GITHUB_REF_NAME" dont-say-it.apk --title "$GITHUB_REF_NAME" --notes "Download dont-say-it.apk and open it on your Android phone."
+        run: gh release create "$GITHUB_REF_NAME" loudmouth.apk --title "$GITHUB_REF_NAME" --notes "Download loudmouth.apk and open it on your Android phone."

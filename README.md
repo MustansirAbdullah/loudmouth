@@ -1,4 +1,6 @@
-# Don't Say It
+# Loudmouth
+
+![Loudmouth](docs/logo.png)
 
 A free party word game for one phone. Get your team to say the word without saying the other five.
 

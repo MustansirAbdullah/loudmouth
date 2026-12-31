@@ -3,12 +3,13 @@ import { DECKS } from './cards.js';
 import { screens } from './screens.js';
 import * as sound from './sound.js';
 
-const STORE = 'dont-say-it';
+const STORE = 'loudmouth';
+const OLD_STORE = 'dont-say-it'; // the game's first name: keeps settings and seen cards from back then
 const root = document.getElementById('app');
 const app = { installed: matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches || navigator.standalone === true || 'Capacitor' in window };
 
 function load() {
-  try { return JSON.parse(localStorage.getItem(STORE)) || {}; } catch { return {}; }
+  try { return JSON.parse(localStorage.getItem(STORE) || localStorage.getItem(OLD_STORE)) || {}; } catch { return {}; }
 }
 function save() {
   try { localStorage.setItem(STORE, JSON.stringify(game.toSave())); } catch { /* Private mode: play on without saving. */ }

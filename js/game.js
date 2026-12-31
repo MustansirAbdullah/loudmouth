@@ -4,7 +4,7 @@ export const LIMITS = { time: [30, 120, 15], skips: [0, 9, 1], cost: [0, 3, 1], 
 export const TEAM_NAMES = ['Team A', 'Team B'];
 const COUNTDOWN_MS = 3000;
 const NEXT_RESULT = { correct: 'skip', skip: 'buzz', buzz: 'correct' };
-const SAVED = ['names', 'players', 'picked', 'time', 'skips', 'sound', 'acting', 'flip', 'turnLimit'];
+const SAVED = ['names', 'players', 'picked', 'time', 'skips', 'sound', 'flip', 'turnLimit'];
 
 export function shuffle(list, random = Math.random) {
   const out = list.slice();
@@ -24,7 +24,7 @@ export class Game {
     Object.assign(this, {
       screen: 'home', mode: 'open', cost: 1,
       names: ['', ''], players: [3, 3], picked: names.slice(0, 3),
-      time: 60, skips: 3, sound: true, acting: true, flip: false, turnLimit: 0,
+      time: 60, skips: 3, sound: true, flip: false, turnLimit: 0,
       turn: 0, scores: [0, 0], log: [], card: null, left: 0, streak: 0, deadline: null, lastTick: 0,
     });
     for (const key of SAVED) if (saved[key] !== undefined) this[key] = saved[key];

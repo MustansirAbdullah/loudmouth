@@ -41,7 +41,8 @@ a { color: inherit; }
 .foot small { display: block; font-size: 2.2rem; text-transform: none; }
 .note { align-self: center; text-align: center; color: var(--pale); }
 
-.title { font-size: 15.8rem; white-space: nowrap; }
+.title { font-size: 16.4rem; white-space: nowrap; }
+.mouth { height: .8em; width: .412em; margin: 0 .022em; vertical-align: baseline; }
 
 .how { padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); }
 .how > div { padding: 1.8rem 2.4rem; }
@@ -52,11 +53,9 @@ a { color: inherit; }
 .how p { font-size: 2.4rem; line-height: 1.18; font-weight: 700; margin-top: .8rem; }
 
 .settings { padding: 0; display: grid; grid-template-columns: 32.4rem 1fr 1fr; }
-.settings.even { grid-template-columns: 22.4rem 17.4rem 1fr 24.4rem; }
-.settings.even .setting:nth-child(4) { background: var(--white); padding-right: calc(var(--right) - 3.6rem); }
-.settings.even .toggle { min-width: 14rem; font-size: 6rem; }
-.settings.even .stepper button { width: 4.8rem; height: 4.8rem; }
-.settings.even .stepper output { font-size: 5rem; min-width: 7.6rem; text-transform: uppercase; }
+.settings.even { grid-template-columns: repeat(3, 1fr); }
+.settings.even .stepper button { width: 5.6rem; height: 5.6rem; }
+.settings.even .stepper output { font-size: 6.4rem; min-width: 9.6rem; text-transform: uppercase; }
 .setting { display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 2.4rem 0 2.2rem; background: var(--pink); color: var(--black); }
 .setting:first-child { padding-left: calc(var(--left) - 1rem); }
 .setting:nth-child(2) { background: var(--white); }

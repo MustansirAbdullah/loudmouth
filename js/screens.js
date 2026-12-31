@@ -8,6 +8,9 @@ const size = (n) => `font-size:${(n / 10).toFixed(2)}rem`;
 const letters = (text) => text.length + (text.match(/[mw]/gi) || []).length * 0.55;
 const fit = (text, width, max) => size(Math.min(max, width / (Math.max(1, letters(text)) * 0.47)));
 
+// The logo: the second O is an open mouth.
+const MOUTH = '<svg class="mouth" viewBox="0 0 100 194" aria-hidden="true"><rect width="100" height="194" rx="46" fill="#140A12"/><path d="M17 46a33 33 0 0 1 66 0v8H17z" fill="#FFFFFF"/><path d="M17 148v-8c0-19 14-28 33-28s33 9 33 28v8a33 33 0 0 1-66 0z" fill="#FF7DBB"/></svg>';
+
 const button = (action, label, look = '', arg = '') => `<button class="${look}" data-do="${action}"${arg === '' ? '' : ` data-arg="${arg}"`}>${label}</button>`;
 const foot = (columns, ...cells) => `<div class="foot" style="grid-template-columns:${columns}">${cells.join('')}</div>`;
 const strip = (left, right) => `<div class="strip"><span>${left}</span><span>${right}</span></div>`;
@@ -25,19 +28,18 @@ const actions = (g) => foot('18rem 1fr',
 const buzzSide = (g) => `<div class="side"><button class="clock" data-do="pause" aria-label="Pause, ${g.seconds} seconds left"><svg viewBox="0 0 16 20" aria-hidden="true"><path d="M0 0h5v20H0zM11 0h5v20h-5z"/></svg><span>${clock(g)}</span></button>${button('buzz', 'Buzz', `buzz ${colour(1 - g.team)}`)}</div>`;
 
 export const screens = {
-  home: (g, app) => `<div class="fill pink centre"><h1 class="title">Don’t say it</h1></div>
+  home: (g, app) => `<div class="fill pink centre"><h1 class="title" aria-label="Loudmouth">Loudm${MOUTH}uth</h1></div>
 ${strip('Get your team to say the word.', app.installed ? 'Avoid the other five.' : '<a href="download.html">Get the app</a>')}
 ${foot('24rem 22rem 1fr', button('go', 'How to play', 'plum small', 'how'), button('go', 'Options', 'pale small', 'options'), button('go', 'Play', 'white large', 'mode'))}`,
 
   how: () => `<h1 class="hidden">How to play</h1><div class="fill how">
-<div class="pink"><b>1</b><h2>Give clues</h2><p>Get your team to say the word. Talk, act it out, make noises.</p></div>
+<div class="pink"><b>1</b><h2>Give clues</h2><p>Get your team to say the word before the clock runs out.</p></div>
 <div class="black"><b>2</b><h2>Dodge five words</h2><p>Don’t say them, any part of them, or a rhyme. No spelling either.</p></div>
 <div class="white"><b>3</b><h2>Get buzzed</h2><p>A rival holds the phone and hits Buzz when you slip. Then you argue.</p></div></div>
 ${foot('24rem 1fr', button('home', 'Back', 'plum'), button('go', 'Play', 'pale large', 'mode'))}`,
 
   options: (g) => `<h1 class="hidden">Options</h1><div class="fill settings even">
 ${setting('Sound', toggle('sound', g.sound ? 'On' : 'Off', 'Sound'), 'buzzer and brass')}
-${setting('Acting', toggle('acting', g.acting ? 'Yes' : 'No', 'Acting'), 'allowed in clues')}
 ${setting('Buzz side', toggle('flip', g.flip ? 'Left' : 'Right', 'Buzz side'), 'where the rival sits')}
 ${setting('Turns', stepper('turnLimit', g.turnLimit || 'Auto', 'turns'), g.turnLimit ? `${g.turnLimit / 2} for each team` : 'one each player')}</div>
 ${foot('1fr', button('home', 'Done', 'pale large'))}`,

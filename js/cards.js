@@ -757,6 +757,76 @@ marshmallow: white, fire, soft, sweet, roast, camping, chocolate, fluffy
 gingerbread: man, christmas, house, cookie, bake, shrek, run, spice
 cucumber: green, salad, pickle, water, spa, eyes, vegetable, cool
 wine: grapes, red, bottle, glass, drink, cork, france, drunk
+pulled pork: bbq, meat, shredded, pig, sandwich, slow, bun
+corn dog: stick, fair, sausage, fried, batter, carnival, mustard
+sloppy joe: messy, beef, bun, sandwich, school, sauce, burger
+philly cheesesteak: sandwich, beef, onions, rocky, city, melted, peppers
+gyro: greek, pita, lamb, wrap, kebab, tzatziki, meat
+pot roast: beef, sunday, oven, carrots, potatoes, slow cooker, dinner
+beef wellington: gordon ramsay, pastry, steak, hells kitchen, boots, mushrooms, wrapped
+shepherds pie: lamb, mashed potato, british, mince, sheep, gravy, cottage
+yorkshire pudding: roast, sunday, gravy, england, batter, puffy, beef
+clam chowder: soup, boston, creamy, shellfish, white, new england, seafood
+miso soup: japanese, tofu, sushi, seaweed, bowl, broth, starter
+pho: vietnam, noodles, soup, broth, beef, bowl, herbs
+sashimi: raw, fish, sushi, japanese, salmon, no rice, slices
+tempura: japanese, fried, shrimp, batter, crispy, vegetables, sushi
+teriyaki: japanese, sauce, chicken, sweet, sticky, soy, glaze
+edamame: beans, green, japanese, pod, soy, salt, sushi
+enchilada: mexican, tortilla, sauce, cheese, rolled, baked, burrito
+fajita: mexican, sizzling, peppers, tortilla, chicken, wrap, onions
+churro: spain, cinnamon, chocolate, dip, fried, sugar, stick
+gumbo: louisiana, new orleans, stew, okra, shrimp, soup, tiana
+gnocchi: italian, potato, pasta, dumplings, small, soft, sauce
+salami: meat, italian, sausage, slice, sandwich, pepperoni, pizza
+feta: cheese, greek, salad, white, crumble, goat, olives
+blue cheese: mold, smelly, stinky, wings, dressing, gorgonzola, strong
+couscous: moroccan, grain, small, rice, africa, fluffy, salad
+baklava: turkish, honey, nuts, pastry, layers, sweet, pistachio
+tikka masala: chicken, curry, indian, sauce, spicy, orange, naan
+dim sum: chinese, dumplings, steamed, basket, small plates, bamboo, brunch
+chow mein: chinese, noodles, takeout, stir fry, wok, box, panda express
+peking duck: chinese, bird, pancakes, crispy, hoisin, beijing, quack
+escargot: snails, french, garlic, shell, fancy, butter, slimy
+souffle: rise, french, oven, collapse, eggs, fluffy, chocolate
+quiche: egg, french, pie, pastry, lorraine, cheese, bacon
+eclair: french, chocolate, cream, pastry, long, donut, filled
+macaron: french, colorful, almond, cookie, paris, round, filling
+creme brulee: burnt, sugar, french, torch, custard, crack, dessert
+scone: british, jam, clotted cream, tea, biscuit, butter, afternoon
+smores: campfire, marshmallow, chocolate, graham cracker, camping, toast, sandlot
+trail mix: nuts, raisins, hiking, snack, m&ms, seeds, bag
+fruitcake: christmas, raisins, gift, nobody likes, heavy, crazy, nuts
+deviled eggs: yolk, mayonnaise, easter, half, paprika, party, filled
+cinnamon roll: sticky, icing, swirl, bun, sweet, spice, bakery
+apple strudel: austria, pastry, german, dessert, fruit, cinnamon, slice
+sourdough: bread, starter, loaf, lockdown, bake, san francisco, crust
+root beer: float, soda, a&w, ice cream, brown, fizzy, american
+ginger ale: soda, sick, stomach, canada dry, fizzy, airplane, drink
+pina colada: pineapple, coconut, rain, rum, cocktail, umbrella, beach
+eggnog: christmas, drink, milk, holiday, rum, creamy, nutmeg
+apple cider: fall, drink, hot, cinnamon, orchard, vinegar, juice
+slushie: ice, blue, straw, brain freeze, drink, 7-eleven, frozen
+matcha: green, tea, japan, powder, latte, whisk, starbucks
+gumball: machine, chew, quarter, darwin, round, candy, colorful
+jawbreaker: candy, hard, round, lick, teeth, ed edd n eddy, huge
+whisk: eggs, beat, mix, kitchen, stir, cream, baking
+wok: pan, chinese, stir fry, noodles, round, asian, hot
+colander: strain, pasta, holes, drain, water, bowl, kitchen
+air fryer: crispy, oil, oven, chips, healthy, kitchen, machine
+ice cream cone: waffle, scoop, hold, drip, vanilla, wafer, lick
+doggy bag: leftovers, restaurant, take home, box, pet, wrap, food
+happy hour: drinks, bar, cheap, after work, cocktails, discount, sixty minutes
+food truck: street, tacos, festival, wheels, window, van, parked
+michelin star: restaurant, chef, fancy, tires, award, gordon ramsay, expensive
+food fight: throw, cafeteria, school, messy, lunch, pie, yell
+brain freeze: cold, ice cream, head, slushie, hurt, fast, ache
+expiration date: milk, old, bad, label, throw away, best before, sour
+tv dinner: microwave, frozen, tray, sofa, watch, lazy, meal
+sweet potato: orange, fries, yam, thanksgiving, vegetable, marshmallow, baked
+brussels sprouts: christmas, green, vegetable, kids hate, belgium, small, cabbage
+passion fruit: seeds, purple, love, tropical, juice, yellow, martini
+rhubarb: pie, crumble, strawberry, pink, stalk, sour, custard
 apple: fruit, red, doctor, tree, steve, newton
 orange: fruit, color, juice, peel, round, citrus
 grapes: wine, bunch, purple, fruit, green, raisin
@@ -810,7 +880,7 @@ naan: indian, flat, garlic, curry, tandoor, bread
 garlic bread: italian, butter, side, pasta, toast, breath
 muffin: blueberry, top, breakfast, man, drury lane, cupcake
 cupcake: small, frosting, birthday, sprinkles, sweet, bake
-brownie: chocolate, square, weed, bake, fudge, girl scout
+brownie: chocolate, square, bake, fudge, girl scout
 cheesecake: factory, new york, strawberry, creamy, dessert, crust
 apple pie: american, dessert, crust, cinnamon, grandma, bake
 pie: apple, crust, bake, math, dessert, slice
@@ -963,7 +1033,7 @@ buffet: warren, plates, hotel, unlimited, line
 leftovers: fridge, yesterday, food, microwave, tupperware, tomorrow
 takeout: food, chinese, box, delivery, order, home
 fast food: mcdonalds, quick, burger, drive, unhealthy, kfc
-junk food: unhealthy, chips, fat, candy, snack, diet
+junk food: unhealthy, chips, candy, snack, diet
 snack: small, between, hungry, chips, eat, crackle pop
 appetizer: starter, first, before, small, menu, meal
 dessert: sweet, after, dinner, cake, ice cream, last
@@ -1047,6 +1117,71 @@ playground: slide, swings, kids, school, fun, recess, sandbox, children
 barbershop: hair, cut, men, shave, scissors, chair, fade, beard
 bakery: bread, cake, oven, smell, pastry, croissant, flour, fresh
 haunted house: ghost, scary, halloween, spooky, creepy, old, scream, spirits
+edinburgh: scotland, castle, festival, fringe, tattoo, kilt, capital
+liverpool: beatles, football, anfield, mersey, england, salah, reds
+manchester: united, city, football, england, oasis, old trafford, north
+dublin: ireland, guinness, capital, temple bar, irish, liffey, pub
+prague: czech, capital, old town, clock, charles bridge, beer, bohemia
+vienna: austria, mozart, waltz, sausage, opera, capital, schnitzel
+budapest: hungary, danube, baths, capital, ruin bar, goulash, grand hotel
+athens: greece, acropolis, parthenon, capital, olympics, ancient, democracy
+lisbon: portugal, tram, capital, custard tart, hills, tagus, fado
+milan: italy, fashion, inter, football, cathedral, duomo, designer
+florence: italy, tuscany, david, michelangelo, nightingale, renaissance, uffizi
+melbourne: australia, tennis, open, cricket, coffee, victoria, grand prix
+toronto: canada, cn tower, drake, raptors, maple leafs, ontario, blue jays
+seattle: space needle, rain, grunge, starbucks, frasier, washington, seahawks
+new orleans: jazz, mardi gras, louisiana, beads, bourbon street, gumbo, saints
+nashville: country music, tennessee, guitar, cowboy, honky tonk, dolly parton, songwriter
+philadelphia: cream cheese, rocky, liberty bell, eagles, steak, will smith, pennsylvania
+orlando: disney, florida, theme park, bloom, universal, magic, mickey
+detroit: cars, motown, michigan, eminem, ford, eight mile, pistons
+shanghai: china, skyline, tower, biggest city, bund, port, skyscraper
+seoul: korea, k-pop, gangnam, bts, kimchi, capital, squid game
+bangkok: thailand, tuk tuk, temple, street food, capital, hangover, buddha
+marrakesh: morocco, market, souk, spices, desert, carpet, medina
+croatia: dubrovnik, split, adriatic, zagreb, checkered, beach, modric
+hungary: budapest, goulash, paprika, danube, food, starving, europe
+colombia: coffee, shakira, bogota, south america, encanto, medellin, yellow
+chile: spicy, pepper, long, thin, south america, santiago, andes
+maldives: island, honeymoon, beach, luxury, overwater, bungalow, ocean
+bahamas: island, pigs, beach, cruise, caribbean, nassau, atlantis
+fiji: island, water, pacific, rugby, beach, tropical, bottle
+malta: island, knights, valletta, mediterranean, small, sicily, falcon
+sicily: italy, island, etna, mafia, godfather, boot, football
+transylvania: dracula, vampire, romania, castle, bat, hotel, fangs
+leaning tower: pisa, italy, tilt, fall over, photo, crooked, slanted
+sagrada familia: gaudi, barcelona, church, unfinished, spain, spires, cathedral
+notre dame: paris, cathedral, hunchback, quasimodo, bells, gargoyle, france
+arc de triomphe: paris, champs elysees, napoleon, roundabout, france, monument, arch
+louvre: mona lisa, paris, glass pyramid, museum, art, da vinci, heist
+versailles: palace, louis, mirrors, gardens, treaty, france, antoinette
+tower of london: beefeater, ravens, crown jewels, prison, england, beheaded, castle
+london eye: wheel, thames, ferris, view, capsule, spin, england
+easter island: heads, statues, stone, moai, chile, pacific, giant
+petra: jordan, indiana jones, rose, carved, rock, desert, ancient
+hoover dam: concrete, nevada, water, colorado, arizona, river, electricity
+yellowstone: geyser, bears, national park, old faithful, bison, wyoming, yogi
+alcatraz: prison, island, escape, san francisco, rock, al capone, eastwood
+mount fuji: japan, volcano, snow, tokyo, climb, tallest, peak
+mount vesuvius: pompeii, volcano, italy, erupt, naples, lava, ash
+escape room: locked, clues, puzzle, key, timer, solve, team
+pawn shop: sell, cash, gold, loan, ring, chess, stars
+waiting room: doctor, magazines, chairs, appointment, sit, dentist, bored
+fitting room: clothes, try on, mirror, curtain, shop, changing, size
+wine cellar: bottles, basement, underground, grapes, barrel, red, cool
+panic room: jodie foster, safe, hide, burglar, locked, steel, intruder
+bed and breakfast: hotel, stay, guest, overnight, morning, inn, cottage
+retirement home: elderly, bingo, grandparents, care, old, nurse, residents
+wakanda: black panther, vibranium, forever, marvel, africa, tchalla, killmonger
+neverland: peter pan, captain hook, lost boys, tinker bell, wendy, grow up, pirates
+diagon alley: harry potter, wands, wizard, gringotts, shopping, ollivander, brick wall
+camelot: king arthur, knights, round table, merlin, lancelot, castle, guinevere
+copenhagen: denmark, mermaid, capital, tivoli, bicycles, danish, lego
+glasgow: scotland, celtic, rangers, scottish, accent, city, edinburgh
+tuscany: italy, florence, pisa, wine, hills, villa, chianti
+lapland: santa, reindeer, snow, finland, christmas, elves, igloo
+santorini: greece, island, blue domes, white houses, sunset, volcano, honeymoon
 eiffel tower: paris, france, tall, metal, romantic, landmark
 statue of liberty: new york, green, torch, france, freedom, island
 big ben: london, clock, bell, tower, england, bong
@@ -1141,7 +1276,7 @@ rome: colosseum, italy, gladiator, pope, empire, when in
 barcelona: messi, gaudi, spain, football, beach, camp nou
 madrid: spain, real, football, ronaldo, capital, casillas
 berlin: wall, germany, techno, capital, kebab, money heist
-amsterdam: canals, bikes, tulips, weed, red light, anne
+amsterdam: canals, bikes, tulips, red light, anne
 moscow: russia, red square, kremlin, cold, mule, capital
 tokyo: japan, city, drift, anime, sushi, neon
 hong kong: jackie chan, city, skyscrapers, harbour, phooey, asia
@@ -1314,16 +1449,16 @@ crocodile: teeth, river, alligator, reptile, snap, green, hook, bite
 dolphin: smart, sea, flipper, jump, mammal, swim, fish, miami
 whale: big, ocean, blue, moby, water, mammal, killer, willy
 turtle: shell, slow, ninja, green, sea, tortoise, rabbit, hide
-panda: china, bamboo, black, white, bear, fat, cute, kung fu
+panda: china, bamboo, black, white, bear, cute, kung fu
 koala: australia, bear, tree, eucalyptus, sleep, grey, cuddly, leaves
 sloth: slow, lazy, tree, hang, zootopia, sleep, sin, claws
 cow: milk, moo, farm, beef, grass, spots, udder, bull
-pig: pink, oink, bacon, mud, farm, peppa, fat, snout
+pig: pink, oink, bacon, mud, farm, peppa, snout
 sheep: wool, count, farm, white, baa, lamb, sleep, shepherd
 chicken: egg, farm, cross, road, kfc, wings, cluck, bird
 duck: quack, pond, donald, bird, rubber, water, bread, yellow
 horse: ride, gallop, saddle, race, neigh, cowboy, pony, farm
-donkey: shrek, ass, ears, stubborn, eeyore, kong, mule, carry
+donkey: shrek, ears, stubborn, eeyore, kong, mule, carry
 goat: greatest, horns, milk, beard, messi, farm, eat, mountain
 rabbit: ears, carrot, hop, easter, bunny, hole, magic, fluffy
 mouse: cheese, small, mickey, cat, computer, trap, jerry, squeak
@@ -1343,6 +1478,66 @@ snail: slow, shell, slime, garden, turbo, gary, france, trail
 scorpion: sting, desert, tail, poison, zodiac, claws, king, pinch
 dinosaur: extinct, jurassic, big, rex, fossil, meteor, bones, barney
 unicorn: horn, horse, magic, rainbow, white, fantasy, scotland, myth
+beagle: dog, snoopy, breed, hound, floppy ears, airport, sniff
+rottweiler: dog, breed, guard, german, black, big, aggressive
+border collie: dog, sheep, herding, smart, black, white, farm
+saint bernard: dog, beethoven, barrel, rescue, alps, snow, huge
+shih tzu: dog, small, breed, fluffy, long hair, chinese, lap
+doberman: dog, guard, breed, pointy ears, black, german, pinscher
+pit bull: dog, breed, aggressive, terrier, strong, fight, mr worldwide
+cocker spaniel: dog, breed, long ears, lady, tramp, curly, hunting
+jack russell: dog, terrier, small, breed, energetic, the mask, jump
+pomeranian: dog, fluffy, small, breed, puffball, tiny, fox
+siamese cat: kitten, blue eyes, thailand, breed, twins, cream, aristocats
+canary: bird, yellow, coal mine, sing, cage, tweety, small
+cockatoo: bird, parrot, white, crest, australia, talk, pet
+budgie: bird, parakeet, pet, cage, small, green, talk
+blue jay: bird, toronto, baseball, color, feathers, mordecai, tree
+puffin: bird, orange beak, iceland, black, white, penguin, sea
+albatross: bird, huge, wings, sea, golf, sailor, neck
+cuckoo: clock, bird, crazy, nest, swiss, hour, egg
+magpie: bird, steal, shiny, black, white, one for sorrow, newcastle
+pheasant: bird, hunting, shoot, game, feathers, tail, countryside
+nightingale: bird, florence, nurse, sing, song, evening, katniss
+heron: bird, long legs, fish, pond, tall, grey, beak
+trout: fish, river, rainbow, fishing, salmon, stream, brown
+catfish: whiskers, online, fake, dating, profile, river, mtv
+pufferfish: blow up, spikes, poison, japan, balloon, round, fugu
+sea urchin: spiky, ocean, step on, sushi, spines, beach, round
+anglerfish: light, deep, nemo, ocean, teeth, dark, ugly
+maggot: fly, rotten, trash, white, gross, wriggle, larva
+silkworm: moth, cocoon, china, fabric, thread, mulberry, smooth
+locust: swarm, plague, crops, insect, grasshopper, egypt, bible
+stampede: run, crowd, herd, mufasa, elephants, trample, wild
+boa constrictor: snake, squeeze, wrap, long, jungle, python, strangle
+salamander: lizard, amphibian, newt, fire, slimy, frog, tail
+axolotl: minecraft, pink, mexico, gills, cute, water, regrow
+coyote: road runner, howl, desert, wile e, wolf, acme, ugly
+lynx: wild cat, ears, tufts, snow, spots, bobcat, deodorant
+opossum: play dead, trash, tail, america, night, pouch, hang
+warthog: pumbaa, lion king, tusks, pig, timon, africa, ugly
+honeycomb: bee, wax, hexagon, hive, sweet, cereal, squid game
+capybara: rodent, big, chill, south america, guinea pig, water, meme
+mongoose: snake, cobra, fight, rikki tikki, india, fast, small
+wildebeest: africa, herd, migration, mufasa, stampede, gnu, crocodile
+piglet: baby, pooh bear, pink, small, oink, farm, scared
+fawn: baby, deer, bambi, spots, forest, doe, legs
+foal: baby, horse, pony, mare, stable, farm, legs
+joey: baby, kangaroo, pouch, friends, australia, tribbiani, chandler
+beak: bird, mouth, peck, nose, eat, toucan, pointy
+hoof: horse, foot, goat, cow, shoe, clop, deer
+mane: lion, hair, horse, neck, brush, fur, male
+udder: cow, milk, farm, squeeze, pink, dairy, goat
+whiskers: cat, face, hair, mouse, long, feel, beard
+claws: cat, scratch, sharp, nails, wolverine, bear, crab
+tusk: elephant, ivory, walrus, tooth, long, poacher, warthog
+fangs: vampire, snake, teeth, bite, sharp, venom, dracula
+blowhole: whale, dolphin, breathe, water, spray, top, spout
+cocoon: caterpillar, butterfly, moth, silk, wrap, transform, hang
+chicken coop: eggs, farm, hen, house, fox, rooster, wire
+beaver dam: wood, river, build, sticks, water, teeth, block
+hibernation: sleep, bear, winter, cave, wake up, months, spring
+catnip: mint, toy, crazy, plant, kitten, sniff, roll
 dog: bark, puppy, leash, bone, pet
 cat: meow, whiskers, pet, litter, nine lives, purr
 puppy: dog, small, cute, baby, bark, train
@@ -1408,7 +1603,7 @@ hummingbird: small, fast, wings, nectar, flowers, hover
 kingfisher: bird, blue, water, beak, beer
 stork: baby, deliver, bird, long legs, white, beak
 toucan: beak, colorful, fruit loops, tropical, sam, bird
-dodo: extinct, bird, fat, mauritius, stupid, wonderland
+dodo: extinct, bird, mauritius, stupid, wonderland
 rooster: morning, cock a doodle, farm, male, wake up, chicken
 chick: small, yellow, easter, baby, bird, egg
 bull: red, horns, matador, spain, china shop, ride
@@ -1570,6 +1765,56 @@ priest: church, god, pray, confession, religion, collar, catholic, bless
 babysitter: kids, parents, watch, night, care, children, money, teenager
 model: runway, fashion, tall, pose, pretty, clothes, magazine, thin
 referee: whistle, football, card, rules, match, foul, sports, fair
+lunch break: noon, eat, sandwich, hour, office, midday, rest
+pay raise: money, salary, more, boss, ask, increase, bonus
+promotion: job, higher, boss, title, career, manager, better
+night shift: dark, late, work, sleep, nurse, security, hours
+office party: christmas, coworkers, boss, drinks, work, cake, secret santa
+resume: job, apply, experience, cv, skills, paper, interview
+paycheck: money, salary, work, friday, bank, month, earn
+retirement: old, stop, work, pension, age, sixty five, florida
+sick day: ill, cold, home, fake, flu, call in, ferris bueller
+boss: manager, work, charge, bruce, mario, company, leader
+coworker: office, job, colleague, team, desk, together, friend
+cubicle: office, desk, walls, dilbert, small, box, square
+meeting: zoom, email, office, boring, table, people, discuss
+deadline: due, date, late, project, finish, time, homework
+volunteer: free, help, charity, unpaid, hunger games, tribute, shelter
+handyman: fix, repair, tools, house, manny, toolbox, odd jobs
+freelancer: self employed, own boss, clients, home, gig, contract, laptop
+entrepreneur: business, start, shark tank, elon musk, own, founder, company
+landlord: rent, apartment, tenant, house, monopoly, owner, lease
+translator: language, google, words, spanish, meaning, speak, interpreter
+dietitian: food, healthy, eat, weight, nutrition, vegetables, calories
+chiropractor: back, crack, spine, neck, pain, bones, adjust
+welder: metal, sparks, mask, torch, hot, join, flashdance
+umpire: baseball, tennis, strike, out, referee, wimbledon, chair
+caddie: golf, bag, clubs, carry, tiger woods, player, course
+cartoonist: draw, comics, snoopy, walt disney, funny, newspaper, garfield
+composer: music, mozart, beethoven, write, symphony, notes, john williams
+playwright: shakespeare, theater, write, script, stage, hamlet, drama
+paparazzi: camera, celebrity, lady gaga, photos, famous, annoying, flash
+dermatologist: skin, doctor, acne, pimple, rash, mole, face
+jury duty: court, twelve, trial, judge, guilty, summons, verdict
+senator: washington, politics, congress, law, vote, palpatine, capitol
+vice president: second, white house, kamala harris, mike pence, joe biden, deputy, backup
+drill sergeant: army, yell, boot camp, soldiers, push ups, sir, marines
+traffic warden: parking, ticket, car, fine, street, uniform, meter
+usher: theater, seat, wedding, yeah, singer, aisle, church
+valet: park, car, keys, hotel, restaurant, tip, driver
+recruiter: hire, job, linkedin, army, candidate, interview, find
+mystery shopper: secret, store, review, pretend, undercover, customer, buy
+understudy: theater, backup, actor, replace, sick, lead role, play
+concierge: hotel, desk, help, guest, lobby, reservations, front
+camp counselor: summer, kids, cabin, tents, lake, bonfire, whistle
+business trip: travel, work, hotel, suit, flight, conference, away
+social worker: help, families, children, home visit, support, foster care, community
+philosopher: think, socrates, plato, greek, aristotle, meaning, deep
+inventor: thomas edison, idea, create, new, light bulb, patent, first
+explorer: dora, columbus, discover, map, jungle, backpack, internet
+storm chaser: tornado, twister, weather, truck, wind, follow, film
+snake charmer: cobra, flute, basket, india, music, hypnotize, reptile
+crash test dummy: car, safety, fake, seat belt, wall, mannequin, airbag
 accountant: money, numbers, taxes, ben affleck, calculator, boring
 engineer: build, design, machines, math, bridges, train
 programmer: code, computer, software, bugs, keyboard, java
@@ -1645,12 +1890,10 @@ private investigator: follow, spy, camera, cheating, clues, magnum
 fbi agent: america, open up, badge, mulder, crime, black suit
 sheriff: badge, west, i shot the, woody, star, county
 bounty hunter: wanted, reward, boba fett, dog, criminals, mandalorian
-hitman: kill, john wick, agent 47, hired, assassin, target
 bank robber: money, mask, gun, bonnie, vault, getaway
 thief: steal, robber, lightning, night, pickpocket, burglar
 pickpocket: wallet, steal, crowd, fingers, tourist, oliver
 con artist: scam, trick, fake, catch me, money, lie
-drug dealer: walter white, corner, illegal, sell, weed, cartel
 gangster: mafia, al capone, crime, paradise, tommy gun, mob
 politician: vote, lies, speech, government, election, suit
 mayor: city, town, election, leader, sash, key
@@ -1824,6 +2067,85 @@ karate: kid, belt, chop, kick, japan, black, fight, miyagi
 yoga: stretch, mat, pose, breathe, flexible, calm, pants, india
 meditate: calm, breathe, buddha, eyes, legs, quiet, peace, mind
 vote: election, president, choose, ballot, democracy, box, politics, decide
+complain: karen, whine, moan, manager, customer, unhappy, bad
+gargle: mouthwash, throat, water, spit, salt, listerine, sore
+vanish: disappear, magician, gone, thin air, poof, ghost, invisible
+mumble: unclear, speak, quiet, rapper, words, talk, mouth
+brag: show off, boast, proud, best, talk, better, rich
+flirt: crush, wink, date, like, pickup line, tease, smooth
+eavesdrop: listen, spy, secret, conversation, overhear, door, wall
+procrastinate: later, delay, homework, tomorrow, lazy, put off, wait
+donate: charity, give, money, blood, clothes, goodwill, free
+borrow: lend, return, library, give back, book, neighbor, loan
+overpack: suitcase, clothes, too much, heavy, vacation, luggage, trip
+exaggerate: bigger, more, truth, story, dramatic, lie, million
+interrupt: talking, rude, cut off, kanye, excuse me, stop, middle
+compliment: nice, say, pretty, thank you, praise, kind, like
+cheat: test, copy, exam, game, answers, unfair, rules
+bluff: poker, cards, lie, pretend, fake, face, call
+sulk: sad, pout, child, moody, corner, upset, arms crossed
+negotiate: deal, price, hostage, agree, terms, offer, compromise
+somersault: roll, gymnastics, flip, head, forward, tumble, mat
+hibernate: bear, winter, sleep, cave, months, computer, animals
+sunbathe: beach, tan, towel, lotion, burn, summer, bikini
+eat spicy food: hot, chili, water, milk, tongue, burn, pepper
+melt: ice, snow, hot, cheese, olaf, chocolate, wicked witch
+freeze: cold, ice, elsa, police, winter, stop, water
+float: water, boat, pennywise, balloon, root beer, parade, sink
+bounce: ball, tigger, trampoline, up, basketball, castle, rubber
+gallop: horse, fast, run, cowboy, race, hooves, gangnam style
+stub your toe: foot, pain, ouch, furniture, swear, hurt, table
+jaywalk: street, cross, road, illegal, bird, traffic, light
+hit snooze: alarm, morning, sleep, button, minutes, clock, wake
+slurp: soup, noodles, noise, straw, drink, spaghetti, loud
+nibble: bite, small, mouse, cheese, eat, rabbit, fish
+binge watch: netflix, series, episodes, tv, all night, season, couch
+photobomb: picture, background, camera, ruin, behind, selfie, surprise
+unsubscribe: email, youtube, cancel, channel, newsletter, spam, button
+hold a grudge: angry, forgive, mad, revenge, forget, against, bitter
+hold the door: open, polite, hodor, elevator, enter, gentleman, walk
+cut in line: queue, wait, rude, front, push, skip, turn
+bob for apples: halloween, water, bucket, fruit, mouth, teeth, party
+carve a pumpkin: halloween, knife, orange, jack o lantern, face, october, seeds
+jump start a car: battery, cables, dead, engine, red, black, clamps
+make a wish: birthday, genie, candles, star, blow, well, coin
+order room service: hotel, food, phone, bed, eat, home alone, tray
+leave a tip: waiter, restaurant, money, bill, service, percent, extra
+split the bill: restaurant, half, pay, friends, share, money, dinner
+move house: boxes, truck, new, pack, home, furniture, address
+hang a picture: nail, wall, hammer, frame, straight, photo, hook
+assemble furniture: ikea, screws, instructions, build, allen key, table, sweden
+crack an egg: shell, omelette, breakfast, yolk, break, chicken, bowl
+knead: dough, bread, hands, bake, cat, pizza, flour
+burn dinner: smoke, oven, cook, black, alarm, food, kitchen
+lose your phone: find, call, where, couch, iphone, ring, missing
+get a haircut: barber, scissors, salon, short, trim, stylist, long
+dye your hair: color, blonde, salon, roots, pink, bleach, change
+pierce your ears: hole, needle, jewelry, claires, stud, gun, hoops
+weigh yourself: scale, pounds, bathroom, heavy, diet, kilos, stand
+go on a diet: weight, eat, food, calories, lose, salad, healthy
+count sheep: sleep, numbers, fence, jump, insomnia, bed, wool
+skip class: school, teacher, ditch, absent, hooky, ferris bueller, trouble
+pass a note: class, paper, secret, teacher, write, school, message
+place a bet: money, gamble, casino, horse, win, vegas, odds
+quit your job: resign, boss, work, leave, two weeks, notice, fired
+ask for directions: lost, map, where, left, right, way, stranger
+catch a cold: sneeze, sick, nose, flu, tissue, cough, virus
+unclog a drain: plunger, sink, hair, plumber, pipe, water, blocked
+rehearse: practice, play, theater, lines, actor, show, again
+audition: actor, role, american idol, judges, sing, try out, part
+impersonate: copy, elvis, pretend, voice, celebrity, act like, mimic
+adopt a pet: dog, shelter, cat, animal, rescue, puppy, home
+stargaze: night, sky, telescope, look, constellation, moon, astronomy
+give a piggyback: ride, carry, shoulders, kid, animal, jump, legs
+play charades: guess, act, silent, game, movie, team, gestures
+get pulled over: police, speeding, car, ticket, siren, cop, license
+plant a tree: dig, hole, seed, grow, leaves, garden, environment
+surrender: white flag, give up, war, lose, hands up, battle, quit
+pick a lock: key, door, burglar, hairpin, open, thief, break in
+regift: present, again, christmas, unwanted, wrap, birthday, someone else
+crash a wedding: uninvited, vince vaughn, owen wilson, party, sneak, movie, guest
+catch the bouquet: bride, flowers, throw, single, marriage, next, women
 run: fast, legs, forrest, jog, shoes, nose
 walk: feet, slow, dog, legs, moon, steps
 hop: one leg, bunny, frog, foot, jump, hip
@@ -1914,7 +2236,7 @@ toast glasses: cheers, drink, clink, wedding, champagne, speech
 wash hands: soap, water, covid, happy birthday, sink, clean
 brush teeth: toothpaste, morning, mouth, dentist, night, two minutes
 comb hair: brush, tangle, barber, straight, long, head
-take a shower: wash, water, soap, naked, wet, steam
+take a shower: wash, water, soap, wet, steam
 take a bath: bubbles, water, duck, tub, soak, relax
 blow nose: tissue, cold, sneeze, snot, loud, sick
 pick nose: finger, booger, gross, kids, snot, eat
@@ -2020,7 +2342,7 @@ tie shoelaces: bunny ears, knot, bow, feet, trip, kids
 put on makeup: lipstick, mirror, face, brush, mascara, clown
 put on socks: feet, shoes, morning, pair, toes, cold
 paint nails: polish, color, fingers, red, dry, salon
-get dressed: clothes, morning, wear, naked, outfit, closet
+get dressed: clothes, morning, wear, outfit, closet
 try on clothes: store, fitting room, mirror, size, fit, buy
 sew: needle, thread, button, machine, fabric, grandma
 crochet: yarn, hook, grandma, wool, blanket, hobby
@@ -2075,14 +2397,642 @@ break a window: glass, ball, baseball, shatter, stone, smash
 smash: hulk, break, bros, guitar, avocado, hammer
 explode: bomb, boom, volcano, tnt, blast, loud
 shoot: gun, basketball, camera, arrow, target, stars
-stab: knife, caesar, sword, murder, back, psycho
 wrestle an alligator: florida, swamp, crocodile, steve, teeth, dangerous
 tame a dragon: hiccup, toothless, fire, train, ride, viking
 cast a spell: wand, wizard, harry, magic, witch, abracadabra
 turn invisible: sue storm, cloak, harry, disappear, see, frodo
 travel through time: machine, past, future, marty, tardis, back
 read minds: professor x, thoughts, psychic, edward, telepathy, head`,
+  'Body and Mind': `
+luck: four leaf, clover, horseshoe, chance, fortune, rabbit's foot, irish
+karma: goes around, comes around, taylor swift, chameleon, buddhism, deserve, universe
+patience: wait, virtue, calm, doctor, long time, guns n' roses, hurry
+revenge: get back, payback, sith, served cold, avengers, vendetta, montezuma
+freedom: braveheart, liberty, george michael, america, prison, speech, independent
+teamwork: dream, together, group, cooperate, sports, no i in, players
+nostril: nose, breathe, holes, two, smell, booger, flare
+earlobe: piercing, hang, bottom, soft, jewelry, attached, van gogh
+armpit: deodorant, sweat, shave, smelly, under, hair, tickle
+ribcage: chest, bones, lungs, heart, protect, skeleton, adam and eve
+skull: head, bone, crossbones, pirate, hamlet, brain, skeleton
+pinky: finger, smallest, promise, the brain, swear, little, tea
+cuticle: nail, manicure, skin, push back, finger, trim, salon
+tonsils: throat, removed, ice cream, surgery, doctor, swollen, back of mouth
+appendix: remove, burst, surgery, organ, book, useless, right side
+biceps: muscle, arm, flex, curls, popeye, gym, guns
+eardrum: loud, burst, sound, hear, vibrate, pop, music
+tendon: muscle, bone, achilles, connect, tear, injury, ligament
+vein: blood, blue, arm, heart, needle, artery, carry
+pupil: eye, black, student, center, dilate, school, iris
+gums: teeth, dentist, floss, bleed, mouth, pink, chew
+scab: pick, cut, heal, wound, blood, itchy, knee
+cold sore: lip, blister, kiss, contagious, mouth, cream, virus
+cavity: tooth, dentist, sugar, candy, filling, drill, brush
+braces: teeth, metal, orthodontist, straighten, teenager, rubber bands, wire
+retainer: teeth, braces, orthodontist, night, plastic, straight, case
+root canal: dentist, tooth, pain, drill, nerve, numb, procedure
+dentures: false teeth, grandpa, glass, old, fake, mouth, glue
+stitches: wound, sew, cut, shawn mendes, doctor, snitches, thread
+earwax: cotton swab, shrek, candle, clean, yellow, q-tip, gross
+dandruff: flakes, shampoo, scalp, hair, white, shoulders, snow
+pigtails: hair, girl, two, braids, wendy, pippi, ribbons
+man bun: hair, hipster, tie, long, topknot, guy, samurai
+buzz cut: short, army, hair, clippers, shave, barber, military
+bowl cut: haircut, kitchen, round, mushroom, beatles, jim carrey, moe
+cornrows: braids, hair, scalp, farm, snoop dogg, tight, allen iverson
+mustache: upper lip, hair, mario, shave, movember, beard, ron swanson
+bed head: hair, messy, morning, wake up, pillow, comb, sleep
+split ends: hair, trim, damaged, shampoo, haircut, dry, salon
+beauty sleep: rest, pretty, eight hours, night, princess, mask, need my
+power nap: short, twenty minutes, sleep, afternoon, energy, rest, recharge
+snooze: alarm, button, five minutes, wake up, lose, morning, clock
+all nighter: study, stay up, exam, no sleep, cram, coffee, college
+night owl: late, bird, hoot, stay up, morning, dark, sleep
+counting sheep: jump, fence, fall asleep, numbers, insomnia, wool, bed
+oversleeping: late, alarm, miss, bed, too long, school, work
+drooling: spit, mouth, baby, pillow, dog, homer simpson, saliva
+eyesight: glasses, see, chart, 20/20, vision, carrots, optician
+balance: tightrope, gymnast, scale, fall, one leg, bank, yoga
+blind spot: car, mirror, see, driving, shoulder, check, lane
+stage fright: nervous, perform, audience, scared, theater, singing, speech
+introvert: shy, quiet, alone, people, stay home, party, outgoing
+optimist: positive, half full, bright side, hopeful, negative, good, happy
+pessimist: negative, half empty, worst, eeyore, gloomy, bad, downer
+perfectionist: flawless, exactly right, mistakes, detail, monica, neat, picky
+procrastination: later, put off, delay, tomorrow, homework, last minute, deadline
+control freak: boss, in charge, power, monica, micromanage, let go, everything
+drama queen: exaggerate, attention, theatrical, royal, overreact, crown, scene
+people pleaser: yes, everyone, nice, can't say no, happy, approval, others
+daredevil: evel knievel, stunt, marvel, blind, risk, motorcycle, fearless
+coward: chicken, scared, brave, run away, courageous, yellow, lion
+class clown: funny, school, jokes, teacher, laugh, circus, student
+teacher's pet: apple, favorite, school, student, suck up, homework, classroom
+social butterfly: friends, party, outgoing, talk, wings, insect, popular
+chatterbox: talk, nonstop, mouth, quiet, words, loud, shut up
+cheapskate: money, stingy, spend, scrooge, mr. krabs, save, tip
+neat freak: clean, tidy, organized, mess, monica, marie kondo, dust
+workaholic: job, office, overtime, boss, hours, addicted, rihanna
+bookworm: reading, library, glasses, pages, novel, matilda, insect
+nerd: glasses, smart, geek, comics, candy, computer, school
+hopeless romantic: love, flowers, valentine, movies, candle, soulmate, date
+copycat: imitate, same, repeat, monkey see, meow, steal, mimic
+crybaby: tears, weep, pacifier, melanie, whine, sob, wah
+sore loser: game, win, angry, flip table, bad sport, cheat, monopoly
+troublemaker: naughty, bad, mischief, principal, detention, olly murs, bart simpson
+backseat driver: car, directions, annoying, passenger, steer, road, tell
+party pooper: fun, ruin, leave early, boring, birthday, spoilsport, buzzkill
+road rage: car, driver, horn, traffic, yell, highway, cut off
+tantrum: toddler, scream, cry, floor, temper, kicking, store
+guilt: sorry, wrong, bad, trip, court, confess, crime
+pride: lion, prejudice, seven sins, rainbow, june, jane austen, accomplish
+envy: green, seven sins, want, inside out, jealous, others, wish
+greed: money, seven sins, more, wall street, scrooge, selfish, rich
+homesick: miss, camp, away, family, college, travel, kanye
+heartbreak: love, breakup, sad, ice cream, elvis, hotel, crying
+nostalgia: past, memories, childhood, remember, good old days, retro, 90s
+gratitude: thank you, thankful, journal, appreciate, thanksgiving, november, blessing
+empathy: feelings, understand, shoes, others, care, sympathy, kind
+forgiveness: sorry, apology, let go, mistake, forget, grudge, pardon
+self esteem: confidence, worth, believe, mirror, low, love, good about
+willpower: resist, strong, temptation, diet, self control, quit, determination
+peer pressure: friends, teenagers, everyone else, school, fit in, crowd, dare
+fomo: missing out, afraid, party, letters, social media, acronym, invited
+midlife crisis: sports car, forty, dad, age, motorcycle, convertible, older
+growth spurt: tall, teenager, taller, inches, shoes, height, puberty
+first impression: meet, handshake, last, new, job interview, only one, judge
+awkward silence: quiet, crickets, conversation, talk, elevator, uncomfortable, date
+puppy eyes: dog, beg, cute, shrek, puss in boots, sad, please
+crocodile tears: fake, cry, reptile, pretend, sad, alligator, sorry
+guilty pleasure: secret, reality tv, chocolate, embarrassed, enjoy, love, junk food
+pet peeve: annoying, hate, chewing, animal, bother, bugs me, irritate
+nose picking: booger, finger, gross, nostril, tissue, dig, kids
+giggle: laugh, tickle, funny, girls, schoolgirl, chuckle, baby
+bear hug: squeeze, tight, arms, big, embrace, animal, grizzly
+silent treatment: ignore, quiet, not talking, mad, argument, couple, speak
+white lie: truth, small, harmless, color, santa, fib, honest
+bucket list: before you die, things to do, skydiving, travel, pail, movie, check off
+comfort zone: step outside, safe, familiar, new, easy, leave, cozy
+meditation: breathe, calm, sit, cross legged, om, headspace, monk
+massage: back, spa, rub, relax, table, oil, shoulders
+manicure: nails, polish, salon, hands, french, file, paint
+bubble bath: tub, candles, soap, relax, rubber duck, water, foam
+mouthwash: listerine, minty, gargle, spit, breath, rinse, brush
+loofah: shower, scrub, soap, sponge, body wash, bath, exfoliate
+leg day: gym, squats, skip, workout, sore, stairs, monday
+charley horse: cramp, leg, calf, muscle, pain, night, animal
+pins and needles: tingling, asleep, foot, numb, sewing, leg, sharp
+tip of the tongue: forgot, remember, almost, word, mouth, taste, know it
+earworm: song, stuck in head, catchy, baby shark, repeat, music, chorus
+sweet tooth: candy, sugar, dessert, chocolate, cake, love, dentist
+food coma: thanksgiving, full, sleepy, turkey, ate too much, nap, couch
+sugar rush: candy, hyper, kids, wreck-it ralph, halloween, energy, crash
+tan line: sun, beach, watch, bikini, summer, skin, swimsuit
+ambidextrous: both hands, left, right, write, equally, pitcher, switch
+body language: arms crossed, gestures, posture, communicate, read, nonverbal, speak
+unibrow: bert, frida kahlo, forehead, hair, pluck, one, tweezers
+nosebleed: tissue, red, pinch, tilt head, seats, stadium, dry air
+splinter: wood, tweezers, finger, ninja turtles, rat, tiny, pull out
+chicken pox: spots, itchy, scratch, red, kids, vaccine, oatmeal bath
+nose: smell, face, pinocchio, sneeze, breathe, picking
+mouth: eat, teeth, lips, speak, tongue, face
+ear: hear, listen, van gogh, wax, head, two
+eye: see, blue, patch, blink, look, two
+eyebrow: face, hair, frida, pluck, raise, forehead
+eyelash: mascara, wish, blink, curl, fake, hair
+tongue: lick, taste, mouth, gene simmons, twister, cheek
+tooth: fairy, dentist, white, mouth, wisdom, brush
+wisdom teeth: remove, dentist, pain, mouth, back, surgery
+lips: kiss, mouth, red, botox, chapped, read
+cheek: face, blush, kiss, chubby, slap, squirrel
+chin: face, double, beard, below, jay leno, up
+forehead: face, rihanna, wrinkles, fringe, big, kiss
+neck: giraffe, scarf, head, vampire, tie, throat
+throat: swallow, sore, neck, cough, singing, deep
+shoulder: shrug, arm, cold, parrot, bag, pads
+elbow: arm, bend, funny bone, middle, macaroni, tennis
+arm: hand, tattoo, muscle, elbow, wrestling, leg
+wrist: watch, hand, bracelet, twist, slap, carpal
+hand: fingers, glove, wave, clap, five, high
+finger: ring, point, hand, nail, ten, middle
+thumb: up, finger, hitchhike, suck, drive, wrestle
+fist: punch, hand, bump, fight, closed, black power
+palm: hand, tree, read, face, sweaty, itchy
+fingernail: bite, polish, cut, scratch, chalkboard, long
+chest: breast, heart, treasure, hair, drawers, body
+back: spine, front, behind, scratch, pain, future
+spine: back, bones, book, straight, posture, column
+belly: stomach, button, santa, dance, beer
+belly button: innie, outie, lint, piercing, stomach, umbilical
+waist: belt, hips, middle, trousers, hula, slim
+hip: shakira, bone, hop, replacement, waist, lie
+leg: walk, foot, knee, chair, day, shave
+thigh: leg, gap, chicken, top, muscle, above knee
+knee: leg, bend, propose, pads, joint, scrape
+ankle: foot, sprain, bracelet, leg, twist, socks
+foot: toes, shoe, walk, big, sole, twelve
+toe: foot, stub, nail, big, camel, ballet
+heel: foot, achilles, high, shoe, back, kick
+skin: burn, soft, tan, cover, moisturize, pores
+hair: head, brush, cut, blonde, shampoo, long
+beard: face, hipster, shave, santa, wizard, grow
+goatee: beard, chin, evil twin, face, small, devil
+sideburns: elvis, wolverine, hair, face, ears, seventies
+ponytail: hair, tie, ariana, high, girl, swing
+braid: hair, elsa, three, twist, plait, french
+mohawk: punk, hair, mr t, middle, spiky, shaved
+mullet: business, party, back, eighties, hair, joe dirt
+afro: hair, big, seventies, jackson, curly, comb
+dreadlocks: hair, bob, jamaica, rasta, long, twisted
+bald: head, no hair, shiny, vin diesel, wig, old
+blonde: hair, yellow, marilyn, barbie, legally, dumb
+redhead: ginger, hair, ariel, freckles, ed sheeran, soul
+freckles: face, spots, ginger, sun, skin, dots
+dimples: cheeks, smile, cute, harry styles, face, chin
+wrinkles: old, face, skin, iron, grandma, botox
+pimple: teenager, face, pop, spot, acne, squeeze
+scar: harry, simba, skin, cut, face, wound
+bruise: black, blue, hurt, skin, bump, purple
+blister: foot, shoes, bubble, burn, skin, pop
+sunburn: red, beach, skin, aloe, hot, peel
+rash: itchy, red, skin, cream, allergy, diaper
+wart: toad, witch, skin, bump, finger, freeze
+broken leg: cast, crutches, ski, hospital, plaster, sign
+black eye: punch, fight, bruise, peas, purple, face
+headache: pain, aspirin, forehead, migraine, noise, wine
+stomach ache: pain, food, sick, belly, toilet, hurts
+toothache: dentist, pain, cavity, sweets, mouth, molar
+sore throat: tea, honey, cough, swallow, pain, lozenge
+runny nose: tissue, cold, snot, sniff, drip, sick
+flu: sick, fever, winter, shot, cold, bed
+fever: hot, sick, temperature, bieber, saturday, thermometer
+allergy: sneeze, peanuts, pollen, reaction, cat, epipen
+asthma: inhaler, breathe, lungs, wheeze, attack, puff
+diabetes: sugar, insulin, needle, blood, type, sweet
+insomnia: sleep, awake, night, sheep, tired, fight club
+amnesia: forget, memory, head, bump, bourne, lost
+hangover: drunk, headache, vegas, alcohol, morning, water
+drunk: alcohol, beer, stumble, party, text, driving
+dizzy: spin, head, faint, balance, rides, room
+seasick: boat, vomit, waves, green, cruise, nausea
+jet lag: plane, tired, time zone, travel, sleep, flight
+stress: work, pressure, anxious, ball, exam, relax
+anxiety: worry, nervous, panic, stress, fear, breathe
+panic: attack, disco, calm, fear, scared, button
+phobia: fear, spiders, heights, scared, clowns, irrational
+claustrophobia: small, spaces, fear, elevator, tight, trapped
+arachnophobia: spiders, fear, legs, web, scared, eight
+fear of heights: scared, tall, cliff, ladder, dizzy, down
+happy: sad, smile, pharrell, joy, birthday, feet
+sad: cry, happy, tears, unhappy, blue, inside out
+angry: mad, birds, shout, red, hulk, furious
+jealous: envy, green, girlfriend, nick jonas, want, ex
+embarrassed: red, blush, shy, trousers, awkward, face
+scared: fear, afraid, horror, ghost, dark, scream
+excited: happy, jump, christmas, can't wait, thrilled
+nervous: butterflies, sweat, exam, shaky, worried, anxious
+bored: nothing, tired, dull, class, yawn, rick
+tired: sleep, yawn, exhausted, bed, wheels, coffee
+hungry: food, eat, stomach, hippo, starving, hungarian
+thirsty: water, drink, dry, desert, quench, throat
+lonely: alone, akon, nobody, sad, single, solo
+confused: lost, puzzled, math lady, huh, head, scratch
+surprised: shock, party, wow, eyebrows, unexpected, pikachu
+proud: peacock, parents, mary, lion, achievement, pride
+grumpy: cat, dwarf, angry, old man, mood, morning
+shy: quiet, blush, timid, strangers, introvert, dwarf
+lazy: sofa, sloth, work, bruno mars, sleep, sunday
+brave: courage, scared, scotland, merida, lion, hero
+smart: clever, intelligent, phone, brain, genius, car
+stupid: dumb, idiot, forrest, cupid, silly, intelligent
+crazy: insane, britney, gnarls, mad, mental, beyonce
+funny: joke, laugh, comedian, bone, hilarious, clown
+ugly: beautiful, duckling, betty, face, sweater, coyote
+beautiful: pretty, ugly, beast, james blunt, gorgeous, looks
+rich: money, poor, billionaire, yacht, gold, mansion
+poor: money, rich, homeless, broke, robin hood, begging
+famous: celebrity, paparazzi, fans, star, autograph, hollywood
+old: young, age, grandpa, wrinkles, ancient, town road
+young: old, forever, child, youth, age, wild
+tall: short, giraffe, height, basketball, high, venti
+strong: weak, muscles, kelly, lift, hulk, coffee
+thin: slim, lizzy, skinny, narrow, crust
+left handed: right, write, flanders, minority, scissors, ink
+colorblind: red, green, see, glasses, test, dots
+pregnant: baby, belly, nine months, birth, craving, test
+twins: identical, two, same, olsen, siblings, birth
+triplets: three, babies, siblings, identical, birth, same
+birthmark: skin, born, spot, permanent, gorbachev, brown
+fingerprint: police, unique, crime, unlock, thumb, ink
+heartbeat: pulse, love, thump, chest, fast, monitor
+memory: remember, brain, cats, elephant, forget, card
+common sense: obvious, not everyone, smart, basic, logic, brain
+sixth sense: dead people, bruce willis, five, feeling, movie, ghosts
+sense of humor: funny, laugh, jokes, comedy, dry, personality
+bad breath: garlic, mint, smell, morning, onion, mouth
+good posture: back, straight, sit, stand, shoulders, slouch
+six pack: abs, beer, muscles, stomach, gym, cans
+double chin: face, selfie, two, neck, angle
+dark circles: eyes, tired, panda, sleep, concealer, bags
+goosebumps: cold, scary, r l stine, skin, chills, hair
+adrenaline: rush, epi, rollercoaster, excited, scared, pump
+puberty: teenager, voice, hormones, hair, body, awkward
+growing pains: legs, children, teenager, tall, ache, night
+imagination: spongebob, creative, mind, pretend, rainbow, kids
+dream: sleep, night, martin luther, catcher, wish, big`,
+  Characters: `
+ash ketchum: pokemon, pikachu, trainer, cap, misty, brock, catch em all
+lois lane: superman, clark kent, reporter, journalist, daily planet, girlfriend, newspaper
+lex luthor: superman, bald, villain, enemy, billionaire, kryptonite, genius
+the riddler: batman, question mark, jim carrey, puzzle, green, gotham, villain
+two face: batman, harvey dent, coin, flip, half, villain, gotham
+bane: batman, mask, tom hardy, villain, voice, back breaker, dark knight
+alfred pennyworth: batman, butler, bruce wayne, michael caine, servant, wayne manor, old
+supergirl: cousin, kara, cape, krypton, fly, blonde, dc
+doctor octopus: spiderman, tentacles, arms, villain, metal, scientist, glasses
+captain marvel: brie larson, carol danvers, avengers, pilot, space, superhero, fly
+star lord: chris pratt, guardians, galaxy, peter quill, walkman, mixtape, mask
+gamora: green, guardians, thanos, zoe saldana, daughter, galaxy, nebula
+scarlet witch: wanda, vision, magic, red, avengers, sokovia, hex
+winter soldier: bucky, metal arm, marvel, steve rogers, sebastian stan, brainwashed, hydra
+ghost rider: flaming skull, motorcycle, nicolas cage, marvel, fire, chain, skeleton
+obi wan kenobi: star wars, jedi, ewan mcgregor, alec guinness, anakin, master, lightsaber
+kylo ren: star wars, adam driver, ben solo, lightsaber, mask, sith, han solo
+boba fett: star wars, bounty hunter, helmet, jetpack, han solo, mandalorian, armor
+c-3po: star wars, droid, gold, robot, r2-d2, butler, languages
+emperor palpatine: star wars, sith, lightning, darth vader, sidious, hood, dark side
+jar jar binks: star wars, gungan, ears, clumsy, meesa, annoying, phantom menace
+bilbo baggins: hobbit, ring, shire, gandalf, frodo, martin freeman, uncle
+aragorn: tolkien, king, strider, gondor, ranger, sword, arwen
+sauron: tolkien, eye, mordor, tower, evil, frodo, dark lord
+samwise gamgee: frodo, hobbit, best friend, gardener, sean astin, shire, potatoes
+aslan: narnia, lion, c s lewis, wardrobe, white witch, king, stone table
+dobby: house elf, harry potter, sock, malfoy, free, ears, master
+hedwig: owl, harry potter, white, snowy, letter, pet, bird
+neville longbottom: harry potter, gryffindor, toad, sword, nagini, clumsy, herbology
+sirius black: harry potter, godfather, azkaban, dog, prisoner, gary oldman, animagus
+percy jackson: poseidon, demigod, olympus, camp, half blood, rick riordan, trident
+eeyore: donkey, pooh bear, sad, tail, gloomy, grey, tigger
+tigger: bounce, pooh bear, stripes, orange, tail, spring, acre wood
+minnie mouse: mickey, girlfriend, bow, polka dots, disney, ears, dress
+jiminy cricket: pinocchio, conscience, insect, disney, top hat, umbrella, wish upon
+mufasa: lion king, simba, dad, scar, stampede, king, father
+timon: pumbaa, meerkat, lion king, hakuna matata, simba, warthog, friend
+rafiki: lion king, monkey, baboon, mandrill, stick, simba, wise
+jafar: aladdin, villain, genie, snake, staff, sultan, parrot
+princess jasmine: aladdin, tiger, disney, agrabah, sultan, magic carpet, blue outfit
+lumiere: candle, beast, cogsworth, be our guest, french, disney, belle
+mrs potts: teapot, beast, chip, disney, belle, housekeeper, cup
+esmeralda: quasimodo, notre dame, hunchback, disney, dancer, goat, paris
+mushu: mulan, dragon, eddie murphy, disney, red, small, china
+merida: brave, red hair, scottish, bow and arrow, bear, pixar, curly
+tiana: princess, frog, new orleans, disney, green dress, naveen, restaurant
+kristoff: frozen, anna, ice, reindeer, sven, blond, mountain man
+baymax: big hero six, robot, white, inflatable, marshmallow, hiro, healthcare
+judy hopps: zootopia, bunny, police, nick wilde, fox, officer, carrots
+mr potato head: toy story, hasbro, moustache, hat, plastic, detachable, ears
+little bo peep: sheep, lost, nursery rhyme, toy story, shepherd, woody, staff
+carl fredricksen: up, balloons, house, old man, russell, pixar, ellie
+elastigirl: incredibles, stretch, mom, helen parr, pixar, bob, superhero
+lord farquaad: shrek, short, fiona, villain, duloc, red, gingerbread
+scrat: ice age, acorn, squirrel, nut, teeth, chase, sabre tooth
+king julien: madagascar, lemur, move it, crown, dance, tail, sacha baron
+megamind: blue, big head, villain, will ferrell, dreamworks, alien, genius
+toothless: dragon, hiccup, train, night fury, black, dreamworks, berk
+stuart little: mouse, white, hugh laurie, car, new york, adopted, family
+paddington bear: marmalade, peru, red hat, blue coat, london, suitcase, brown family
+peter rabbit: beatrix potter, blue jacket, mcgregor, carrots, garden, flopsy, bunny
+the lorax: dr seuss, trees, orange, moustache, once-ler, truffula, forest
+the cat in the hat: dr seuss, stripes, red and white, thing one, fish, book, bow tie
+the gruffalo: mouse, forest, tusks, monster, book, wart, deep dark wood
+curious george: monkey, yellow hat, man, banana, book, cartoon, brown
+wheres waldo: find, red and white, stripes, glasses, hidden, crowd, book
+pippi longstocking: braids, red hair, swedish, strong, monkey, freckles, horse
+nancy drew: detective, mystery, girl, books, teen, clues, hardy boys
+hercule poirot: christie, detective, belgian, moustache, orient express, david suchet, little grey
+miss marple: christie, detective, old lady, knitting, village, mystery, spinster
+jay gatsby: great, dicaprio, daisy, party, fitzgerald, green light, mansion
+captain ahab: moby dick, whale, peg leg, ship, white, revenge, melville
+mr darcy: pride, prejudice, jane austen, bennet, colin firth, lake, pemberley
+romeo: juliet, shakespeare, lover, balcony, montague, verona, feud
+hamlet: to be or not, shakespeare, denmark, skull, prince, ghost, yorick
+macbeth: shakespeare, scottish, witches, king, dagger, lady, duncan
+long john silver: treasure, pirate, parrot, one leg, crutch, jim hawkins, stevenson
+robinson crusoe: island, shipwreck, friday, stranded, defoe, alone, castaway
+huckleberry finn: mark twain, tom sawyer, raft, mississippi, river, jim, boy
+don quixote: windmills, sancho panza, spanish, knight, cervantes, horse, la mancha
+the white rabbit: alice, wonderland, late, pocket watch, hole, clock, waistcoat
+the queen of hearts: alice, off with, heads, wonderland, cards, tarts, croquet
+red riding hood: wolf, grandma, basket, forest, cape, big teeth, woods
+the big bad wolf: huff and puff, three pigs, blow, house, grandma, red hood, fairy tale
+veruca salt: willy wonka, spoiled, golden ticket, i want it now, chocolate, rich, daddy
+fred flintstone: yabba dabba, wilma, barney rubble, stone age, bedrock, caveman, cartoon
+shaggy: scooby doo, velma, sandwich, green shirt, zoinks, mystery, snacks
+velma: scooby doo, glasses, orange, jinkies, daphne, mystery, shaggy
+yogi bear: picnic basket, boo boo, jellystone, park, ranger, tie, hat
+wile e coyote: road runner, acme, chase, cliff, looney tunes, anvil, desert
+elmer fudd: bugs bunny, hunter, rabbit, wabbit, looney tunes, bald, speech
+porky pig: looney tunes, all folks, stutter, bow tie, pink, daffy, warner bros
+marvin the martian: looney tunes, alien, helmet, planet, bugs bunny, green, space
+the pink panther: inspector, clouseau, diamond, theme tune, cartoon, peter sellers, big cat
+betty boop: cartoon, black hair, curls, red dress, old, big eyes, 1930s
+woody woodpecker: bird, laugh, cartoon, red, blue, beak, tree
+perry the platypus: phineas, ferb, doofenshmirtz, secret agent, hat, teal, pet
+papa smurf: blue, red hat, beard, gargamel, village, old, leader
+lisa simpson: saxophone, bart, homer, sister, yellow, vegetarian, smart
+ned flanders: simpsons, homer, neighbor, okily dokily, moustache, religious, glasses
+mr burns: simpsons, excellent, nuclear plant, smithers, rich, old, boss
+stewie griffin: family guy, baby, brian, football head, lois, evil, british
+oscar the grouch: sesame street, trash can, green, garbage, grumpy, muppet, elmo
+bert and ernie: sesame street, rubber duck, roommates, orange, yellow, muppets, stripes
+fozzie bear: muppets, wocka wocka, comedian, jokes, kermit, hat, brown
+sheldon cooper: big bang, bazinga, jim parsons, leonard, penny, knock, physics
+michael scott: the office, steve carell, boss, dunder mifflin, dwight, paper, manager
+dwight schrute: the office, beets, farm, jim, michael, rainn wilson, glasses
+joey tribbiani: friends, how you doin, matt leblanc, chandler, actor, food, sandwich
+jon snow: thrones, know nothing, kit harington, wall, stark, winterfell, nights watch
+buffy: vampire slayer, stake, angel, spike, sunnydale, sarah gellar, giles
+steve urkel: family matters, did i do that, glasses, suspenders, nerd, neighbor, laura
+lassie: dog, collie, timmy, well, rescue, tv, come home
+princess zelda: link, nintendo, hyrule, triforce, ganon, legend, rescue
+wario: nintendo, mario, yellow, moustache, purple, evil, waluigi
+crash bandicoot: playstation, orange, crates, spin, marsupial, game, aku aku
+mewtwo: pokemon, psychic, clone, legendary, purple, first movie, team rocket
+marty mcfly: future, delorean, michael j fox, doc brown, hoverboard, time travel, guitar
+ferris bueller: day off, broderick, skip school, parade, cameron, save, chicago
+jason bourne: matt damon, spy, memory loss, identity, cia, amnesia, assassin
+rambo: stallone, first blood, headband, soldier, jungle, army, machine gun
+mr miyagi: karate kid, wax on, daniel, teacher, chopsticks, crane kick, pat morita
+robocop: robot, police, detroit, cyborg, officer, armor, murphy
+optimus prime: transformers, truck, autobots, megatron, robot, bumblebee, leader
+ronald mcdonald: clown, burger, red hair, fast food, fries, happy meal, mascot
+tony the tiger: frosted flakes, theyre great, cereal, kelloggs, stripes, orange, frosties
+michelin man: tires, white, mascot, star, french, car, bibendum
+spyro: dragon, purple, playstation, game, gems, skylanders, fire
+mickey mouse: disney, ears, minnie, gloves, cartoon, clubhouse
+donald duck: disney, sailor, angry, no pants, quack, daisy
+goofy: disney, dog, silly, tall, pluto, clumsy
+winnie the pooh: honey, bear, piglet, tigger, red shirt, eeyore
+bugs bunny: carrot, what's up doc, looney, elmer, rabbit, cartoon
+daffy duck: looney tunes, black, bugs, lisp, despicable, cartoon
+tweety: yellow, bird, sylvester, cat, puddy, cage
+road runner: beep beep, coyote, fast, bird, desert, acme
+popeye: spinach, sailor, olive oyl, pipe, muscles, bluto
+garfield: lasagna, cat, orange, mondays, jon, odie
+snoopy: dog, charlie brown, peanuts, woodstock, doghouse, beagle
+charlie brown: snoopy, bald, football, lucy, peanuts, kite
+hello kitty: japan, bow, cat, sanrio, pink, no mouth
+super mario: plumber, luigi, mushroom, nintendo, peach, red
+luigi: green, brother, mansion, nintendo, tall, plumber
+princess peach: nintendo, pink, castle, bowser, toadstool, rescue
+bowser: turtle, spikes, nintendo, villain, koopa, fire
+yoshi: green, dinosaur, tongue, eggs, nintendo, ride
+donkey kong: ape, barrels, tie, nintendo, banana, arcade
+sonic: fast, blue, rings, hedgehog, tails, sega
+pac man: yellow, ghosts, dots, eat, arcade, maze
+pikachu: yellow, electric, ash, nintendo, mouse, ears
+link: zelda, sword, green, hyrule, nintendo, elf
+kirby: pink, round, inhale, nintendo, puffball, copy
+lara croft: tomb raider, guns, angelina, shorts, treasure, braid
+master chief: halo, green, xbox, helmet, cortana, armor
+kermit: frog, green, piggy, puppet, muppet, tea
+miss piggy: kermit, muppet, pink, diva, pig, blonde
+elmo: red, sesame, tickle, puppet, monster, giggle
+cookie monster: blue, sesame, eat, chocolate chip, puppet, crumbs
+barney: purple, dinosaur, i love you, kids, stinson, song
+big bird: yellow, sesame, tall, puppet, feathers, street
+dora the explorer: backpack, map, boots, swiper, spanish, monkey
+bob the builder: fix, tools, can we, hard hat, yes, truck
+thomas the tank: train, blue, face, engine, percy, tracks
+teletubbies: tinky winky, sun baby, antenna, belly, colorful, dipsy
+powerpuff girls: blossom, bubbles, buttercup, sugar, spice, professor
+ninja turtles: pizza, leonardo, sewer, splinter, green, donatello
+scrooge: christmas, humbug, money, ghosts, mcduck, dickens
+oliver twist: please, more, orphan, dickens, london, porridge
+sherlock holmes: detective, watson, baker street, pipe, elementary, hat
+dr watson: sherlock, partner, assistant, detective, elementary, medical
+hermione granger: harry, smart, books, emma, ron, witch
+ron weasley: ginger, harry, rat, chess, spiders, rupert
+dumbledore: headmaster, beard, hogwarts, wizard, harry, phoenix
+voldemort: no nose, harry, bald, snake, name, horcrux
+hagrid: giant, harry, beard, keys, dragon
+severus snape: potions, always, harry, black, alan rickman, half blood
+draco malfoy: slytherin, blonde, harry, father, ferret, enemy
+gandalf: pass, wizard, grey, hobbit, staff, beard
+frodo: ring, sam, hobbit, mordor, bilbo, elijah
+gollum: precious, ring, bald, hobbit, smeagol, fish
+legolas: elf, bow, blonde, arrows, orlando, gimli
+katniss everdeen: hunger, bow, peeta, jennifer, tribute, braid
+bella swan: twilight, vampire, edward, jacob, kristen, love triangle
+edward cullen: vampire, sparkle, twilight, bella, robert, pale
+darth vader: father, star, black, helmet, luke, breathe
+yoda: green, small, star, jedi, backwards, master
+chewbacca: hairy, star, growl, han, wookiee, tall
+r2-d2: robot, beep, star, blue, c-3po, droid
+princess leia: buns, star, carrie, luke, help me, han
+luke skywalker: father, star, hand, jedi, mark, twin
+han solo: star, falcon, harrison, chewie, shot first, frozen
+jabba the hutt: slug, star, leia, chain, tatooine
+captain kirk: star trek, enterprise, spock, shatner, space, beam
+spock: star trek, ears, logical, hand, vulcan, live long
+e.t.: phone home, alien, bike, finger, moon, spielberg
+chucky: doll, knife, horror, red hair, tiffany, scars
+freddy krueger: dream, claws, elm street, striped, horror, burned
+jason voorhees: hockey, mask, friday, machete, camp, horror
+pennywise: clown, balloon, sewer, georgie, stephen king, float
+hannibal lecter: cannibal, liver, clarice, silence, mask, wine
+ghostface: scream, phone, knife, mask, horror, scary movie
+michael myers: halloween, mask, knife, austin powers, horror, austin
+beetlejuice: three times, striped, michael keaton, burton, dead, green hair
+edward scissorhands: johnny, burton, haircut, blades, hedges, pale
+jack skellington: nightmare, christmas, halloween, pumpkin king, burton, sally
+wednesday addams: family, pigtails, dance, goth, netflix, thing
+mary poppins: umbrella, nanny, spoonful, sugar, fly, bag
+willy wonka: chocolate, factory, golden ticket, oompa, charlie, hat
+oompa loompa: orange, wonka, small, song, green hair, factory
+the mad hatter: tea, alice, crazy, wonderland, johnny, party
+cheshire cat: smile, alice, purple, wonderland, disappear, stripes
+dorothy: oz, toto, red shoes, kansas, yellow brick, tornado
+the tin man: oz, heart, oil, metal, dorothy, axe
+scarecrow: oz, brain, field, birds, straw, batman
+quasimodo: bells, notre dame, hunchback, esmeralda, disney, paris
+tarzan: jungle, jane, vines, swing, apes, loincloth
+mowgli: jungle book, baloo, wolves, bagheera, disney, boy
+baloo: bear, jungle, mowgli, disney, dance
+simba: lion, mufasa, nala, disney, scar, circle
+bambi: deer, mother, thumper, disney, hunter, forest
+dumbo: elephant, ears, fly, circus, disney, feather
+ariel: mermaid, red hair, fork, disney, ursula, prince eric
+ursula: octopus, sea witch, voice, ariel, disney, purple
+belle: beast, books, yellow dress, disney, rose, french
+gaston: beast, belle, eggs, disney, muscles, hunter
+maleficent: horns, sleeping, dragon, angelina, disney, curse
+cruella de vil: coat, puppies, dalmatians, black, white, fur
+tinker bell: fairy, peter, dust, green, wings, disney
+elsa: ice, let it go, sister, disney, braid, magic
+olaf: snowman, summer, carrot, hugs, anna, disney
+rapunzel: long hair, tower, prince, let down, disney, blonde
+pocahontas: john smith, colors of the, wind, disney, raccoon, native
+lilo and stitch: blue, hawaii, ohana, disney, alien, family
+mike wazowski: one eye, green, sulley, pixar, monsters, round
+sulley: blue, fur, monsters, pixar, mike, boo
+lightning mcqueen: car, red, kachow, pixar, race, 95
+buzz lightyear: infinity, beyond, woody, wings, space, pixar
+woody: cowboy, buzz, andy, snake, pixar, hat
+nemo: clownfish, orange, father, lost, pixar, fin
+dory: blue, forget, fish, swimming, ellen, pixar
+remy: rat, ratatouille, chef, pixar, paris, cook
+edna mode: capes, incredibles, glasses, designer, small, darling
+gru: minions, despicable, moon, villain, bald, scarf
+puss in boots: cat, sword, shrek, eyes, hat, antonio
+princess fiona: ogre, shrek, green, tower, cameron, donkey
+homer simpson: donut, doh, bald, yellow, beer, marge
+bart simpson: skateboard, homer, spiky, prank, lisa, yellow
+marge simpson: blue hair, homer, tall, yellow, wife, voice
+peter griffin: family guy, glasses, lois, laugh, chicken
+eric cartman: south park, authority, kenny, hat, colorado
+rick and morty: portal, pickle, scientist, grandson, adult swim, burp
+patrick star: pink, rock, spongebob, dumb, bikini bottom, sea
+squidward: clarinet, grumpy, spongebob, neighbor, nose, sea
+mr krabs: money, red, spongebob, boss, claws, burger
+plankton: small, one eye, formula, spongebob, green, evil
+mr bean: teddy, british, silent, rowan, mini, funny
+borat: my wife, very nice, kazakhstan, mankini, moustache, sacha
+austin powers: baby, groovy, spy, dr evil, teeth, mike
+dr evil: million, pinky, bald, mini me, cat, austin
+napoleon dynamite: vote, pedro, tots, dance, llama, moon boots
+ace ventura: pet detective, jim carrey, hair, animals, alrighty, finkle
+inspector gadget: go go, arm, hat, penny, detective, cartoon
+zorro: z, mask, sword, black, antonio, spanish
+john wick: dog, keanu, pencil, guns, continental, hitman
+jack sparrow: pirate, rum, captain, johnny, caribbean, black pearl
+harley quinn: joker, bat, margot, pigtails, crazy, puddin
+catwoman: batman, leather, whip, halle, anne, claws
+robin sidekick: batman, boy wonder, nightwing, cape, holy, dick grayson
+aquaman: trident, water, atlantis, jason momoa, fish, swim
+the flash: fast, red, lightning, barry, run, dc
+green lantern: ring, ryan reynolds, dc, light, superhero, oath
+wolverine: claws, x-men, hugh, metal, logan, angry
+professor x: bald, wheelchair, mutants, mind, patrick, charles
+magneto: metal, x-men, helmet, ian, mutant, villain
+storm: weather, x-men, halle, lightning, rain, white hair
+groot: tree, i am, guardians, rocket, vin diesel, baby
+rocket raccoon: guardians, groot, guns, marvel, bradley, trash panda
+thanos: snap, purple, glove, stones, inevitable, avengers
+loki: thor, horns, mischief, tom, brother, marvel
+doctor strange: magic, cape, portal, benedict, marvel, surgeon
+ant man: small, paul, marvel, shrink, helmet, insect
+black widow spy: natasha, scarlett, marvel, avengers, red hair, russian
+hawkeye: bow, arrow, marvel, jeremy, avengers, purple
+nick fury: eye patch, samuel, avengers, marvel, shield, bald
+venom: black, tongue, spiderman, tom hardy, symbiote, eddie
+green goblin: spiderman, glider, willem, pumpkin bomb, osborn, villain
+goku: dragon ball, saiyan, kamehameha, spiky, anime, orange
+naruto: ninja, run, anime, orange, sasuke, believe it
+sailor moon: anime, tiara, blonde, buns, usagi, transform
+godzilla: tokyo, lizard, big, king kong, destroy, japan
+king kong: gorilla, empire state, big, climb, ann, island`,
   'Movies and TV': `
+casablanca: bogart, bergman, morocco, piano, sam, rick, play it again
+citizen kane: rosebud, orson welles, newspaper, sled, classic, black white, greatest
+gone with the wind: scarlett, rhett butler, civil war, frankly, damn, dress, georgia
+vertigo: hitchcock, heights, dizzy, james stewart, spinning, fear, stairs
+the birds: hitchcock, attack, crows, seagulls, wings, phone booth, scary
+the breakfast club: detention, high school, saturday, eighties, jock, molly ringwald, library
+the goonies: treasure, sloth, chunk, pirate, one-eyed willy, kids, spielberg
+karate kid: miyagi, wax on, daniel, cobra kai, crane kick, martial arts, macchio
+the princess bride: inigo montoya, westley, buttercup, as you wish, father, prepare to die, inconceivable
+the sixth sense: dead people, bruce willis, ghosts, twist, haley osment, kid, shyamalan
+groundhog day: bill murray, repeat, same, february, alarm clock, sonny and cher, punxsutawney
+paranormal activity: ghost, camera, bedroom, demon, night, found footage, haunted
+a bugs life: ants, pixar, flik, grasshopper, insects, colony, circus
+turning red: panda, pixar, mei, toronto, giant, boy band, teenager
+the iron giant: robot, hogarth, metal, huge, friend, space, superman
+spirited away: ghibli, bathhouse, no-face, japanese, anime, chihiro, miyazaki
+my neighbor totoro: ghibli, catbus, umbrella, anime, forest, japanese, sisters
+paddington: bear, marmalade, peru, london, red hat, blue coat, station
+the bourne identity: jason, matt damon, spy, memory, amnesia, assassin, cia
+oceans eleven: heist, casino, george clooney, brad pitt, las vegas, danny, robbery
+now you see me: magic, tricks, illusion, horsemen, heist, cards, magicians
+knives out: benoit blanc, daniel craig, detective, murder, sweater, donut, glass onion
+twilight: vampire, bella, edward, werewolf, jacob, sparkle, team
+divergent: tris, faction, four, dauntless, shailene, dystopia, test
+the maze runner: thomas, glade, escape, walls, grievers, trapped, boys
+crazy rich asians: singapore, wedding, rachel, nick, wealthy, mahjong, family
+freaky friday: swap, bodies, mother, daughter, lindsay lohan, jamie lee, switch
+the princess diaries: anne hathaway, genovia, mia, julie andrews, makeover, crown, grandmother
+cool runnings: bobsled, jamaica, john candy, olympics, winter, sled, ice
+sister act: whoopi, nun, choir, singing, convent, hiding, church
+footloose: kevin bacon, dancing, small town, banned, kenny loggins, shoes, eighties
+flashdance: welder, water, maniac, leg warmers, audition, feeling, chair
+planet of the apes: monkeys, caesar, statue, liberty, heston, gorilla, chimp
+dune: sand, worm, chalamet, zendaya, desert, spice, paul
+blade runner: harrison ford, replicant, ryan gosling, deckard, future, robot, android
+mad max: fury road, desert, tom hardy, mel gibson, cars, furiosa, australia
+ready player one: vr, oasis, spielberg, video game, easter egg, avatar, headset
+the da vinci code: tom hanks, dan brown, langdon, louvre, mona lisa, symbols, book
+the addams family: morticia, gomez, wednesday, lurch, snap, fester, creepy
+the munsters: herman, lily, frankenstein, monster, grandpa, eddie, sixties
+happy days: the fonz, fifties, richie, diner, milwaukee, thumbs up, jukebox
+golden girls: betty white, miami, blanche, dorothy, rose, sophia, elderly
+schitts creek: motel, moira, david, alexis, rich, town, rose
+ted lasso: football, coach, richmond, biscuits, believe, moustache, american
+the queens gambit: chess, beth harmon, anya, pawn, orphan, opening, netflix
+the good place: heaven, kristen bell, eleanor, ted danson, afterlife, janet, frozen yogurt
+star trek: spock, kirk, enterprise, beam me up, spaceship, klingon, vulcan
+knight rider: car, kitt, hasselhoff, michael, talking, black, eighties
+the a-team: mr t, hannibal, van, plan, soldiers, murdock, face
+bobs burgers: linda, tina, louise, gene, restaurant, cartoon, belcher
+the masked singer: costume, guess, celebrity, disguise, judges, reveal, voice
+red carpet: celebrities, oscars, dress, premiere, photographers, walk, interview
+sequel: second, two, next, follow up, part, continue, original
+prequel: before, earlier, first, star wars, backstory, sequel, origin
+movie trailer: preview, advert, coming soon, clip, cinema, teaser, voiceover
+cliffhanger: ending, suspense, edge, next episode, wait, season, stallone
+plot twist: surprise, ending, unexpected, story, shock, sixth sense, reveal
+subtitles: words, foreign, read, screen, bottom, language, translate
+laugh track: sitcom, audience, canned, funny, recorded, fake, jokes
+blooper: mistake, outtake, funny, laughing, credits, actor, forget
+soap opera: drama, daytime, eastenders, affair, evil twin, bubbles, neighbours
 titanic: ship, iceberg, jack, rose, sink, leonardo, boat, door
 star wars: jedi, vader, lightsaber, luke, yoda, space, force, galaxy
 harry potter: wizard, hogwarts, magic, scar, wand, voldemort, ron, books
@@ -2140,12 +3090,12 @@ wall-e: robot, trash, eve, pixar, earth, space, clean, plant
 cars: lightning, mcqueen, race, pixar, mater, red, speed, kachow
 inside out: emotions, joy, sadness, anger, riley, pixar, mind, memories
 minions: yellow, banana, gru, goggles, despicable, small, bob, overalls
-kung fu panda: po, noodles, dragon, warrior, bear, china, tigress, fat
+kung fu panda: po, noodles, dragon, warrior, bear, china, tigress
 ice age: mammoth, sloth, acorn, sid, manny, cold, squirrel, frozen
 madagascar: zoo, zebra, lion, penguins, move it, alex, giraffe, king julien
 friends: ross, rachel, coffee, joey, chandler, monica, sitcom, central perk
 the office: michael, dwight, jim, pam, paper, scranton, dunder, boss
-breaking bad: walter, meth, jesse, chemistry, heisenberg, saul, teacher, rv
+breaking bad: walter, jesse, chemistry, heisenberg, saul, teacher, rv
 game of thrones: dragons, winter, stark, jon snow, iron, hbo, king, dany
 stranger things: eleven, upside down, netflix, hawkins, demogorgon, waffles, eighties, will
 the simpsons: homer, bart, yellow, springfield, marge, donut, cartoon, lisa
@@ -2286,7 +3236,7 @@ riverdale: archie, jughead, betty, veronica, milkshake, cheryl
 glee: singing, choir, slushie, school, rachel, club
 hannah montana: miley, wig, best of both, disney, secret, blonde
 icarly: spencer, sam, web show, nickelodeon, freddie, miranda
-drake and josh: megan, brothers, hug me, nickelodeon, spherical, boob
+drake and josh: megan, brothers, hug me, nickelodeon, spherical
 phineas and ferb: perry, candace, summer, doofenshmirtz, invent, triangle head
 adventure time: finn, jake, ice king, princess, bubblegum, sword
 the flintstones: fred, stone age, yabba, wilma, bedrock, dinosaur
@@ -2324,7 +3274,7 @@ rihanna: umbrella, fenty, barbados, diamonds, sing, makeup, rocky, work
 drake: rapper, canada, toronto, hotline, kendrick, degrassi, plan, six
 kanye west: rapper, kim, yeezy, graduation, chicago, ye, gold digger, taylor
 eminem: rapper, detroit, slim, shady, white, eight mile, spaghetti, stan
-snoop dogg: rapper, weed, california, dre, martha, drop, braids, west coast
+snoop dogg: rapper, california, dre, martha, drop, braids, west coast
 justin bieber: baby, canada, singer, hailey, sorry, hair, youtube, selena
 lady gaga: poker, meat dress, singer, bad romance, born, star, monsters, joanne
 adele: hello, british, singer, someone like, rolling, deep, ballads, ages
@@ -2332,20 +3282,20 @@ ed sheeran: ginger, guitar, shape, singer, british, perfect, tattoos, castle
 billie eilish: bad guy, green, hair, finneas, singer, young, ocean eyes, birds
 freddie mercury: queen, bohemian, moustache, singer, wembley, champions, zanzibar, rami
 david bowie: ziggy, space oddity, stars, singer, major tom, labyrinth, lightning, british
-bob marley: reggae, jamaica, dreadlocks, one love, weed, rasta, birds, woman
+bob marley: reggae, jamaica, dreadlocks, one love, rasta, birds, woman
 the beatles: john, paul, liverpool, ringo, george, abbey, band, submarine
 madonna: vogue, material, singer, eighties, like a virgin, pop, cone, holiday
 oprah winfrey: talk show, you get a car, host, television, book club, rich, interview, couch
 kim kardashian: reality, kanye, famous, selfie, skims, sisters, family, body
 barack obama: president, america, michelle, yes we can, democrat, first black, hope, white house
 donald trump: president, america, wall, orange, hair, fired, tower, republican
-abraham lincoln: president, hat, tall, theater, penny, beard, shot, civil war
+abraham lincoln: president, hat, tall, penny, beard, civil war
 george washington: president, first, america, dollar, cherry, teeth, capital, wooden
 nelson mandela: south africa, prison, apartheid, president, freedom, peace, leader, rugby
 martin luther king: dream, speech, rights, civil, march, america, black, minister
 mahatma gandhi: india, peace, bald, salt, fasting, british, glasses, nonviolent
 queen elizabeth: england, crown, corgis, royal, palace, charles, second, monarch
-princess diana: charles, royal, england, paris, crash, william, harry, wales
+princess diana: charles, royal, england, paris, william, harry, wales
 winston churchill: britain, war, cigar, prime minister, beaches, speech, bulldog, victory
 cleopatra: egypt, queen, snake, caesar, antony, nile, eyeliner, pharaoh
 julius caesar: rome, emperor, salad, stabbed, brutus, ides, march, dictator
@@ -2448,7 +3398,7 @@ frank sinatra: my way, new york, blue eyes, rat pack, singer, fly me
 bob dylan: harmonica, folk, blowing, nobel, stone, mumble
 jimi hendrix: guitar, purple haze, headband, woodstock, fire, left handed
 kurt cobain: nirvana, grunge, courtney, seattle, blonde, guitar
-amy winehouse: rehab, beehive, british, back to black, singer, eyeliner
+amy winehouse: beehive, british, back to black, singer, eyeliner
 lizzo: flute, truth hurts, good as hell, juice, singer
 louis armstrong: trumpet, jazz, new orleans, cheeks, satchmo
 andre rieu: violin, waltz, dutch, orchestra, hair, concert
@@ -2517,7 +3467,6 @@ bill clinton: monica, president, saxophone, hillary, impeached, arkansas
 hillary clinton: bill, emails, president, lost, pantsuit, democrat
 george bush: president, texas, iraq, father, shoe, republican
 joe biden: president, old, ice cream, delaware, democrat, sunglasses
-john f kennedy: president, shot, dallas, jackie, airport, marilyn
 theodore roosevelt: president, teddy, bear, glasses, rough, moustache
 benjamin franklin: kite, lightning, hundred, glasses, founding, inventor
 vladimir putin: russia, horse, shirtless, president, judo, bear
@@ -2581,7 +3530,7 @@ john cena: wwe, can't see me, invisible, wrestler, trumpets, cap
 hulk hogan: wwe, wrestler, moustache, bandana, shirt, blonde
 the undertaker: wwe, wrestler, coffin, dead man, hat, tombstone
 tony hawk: skateboard, 900, birdhouse, pro skater, recognize, halfpipe
-lance armstrong: cycling, yellow, steroids, tour, bracelet, one`,
+lance armstrong: cycling, yellow, tour, bracelet, one`,
   Sports: `
 football: goal, kick, team, field, messi, touchdown, soccer
 basketball: hoop, dunk, bounce, jordan, court, tall, orange, nba
@@ -2697,11 +3646,161 @@ chess: king, queen, board, pawn, checkmate, knight, bishop, magnus
 judo: throw, belt, japan, martial, mat, grab, white, robe
 taekwondo: kick, korea, martial, belt, legs, high, fight, olympics
 fencing: sword, mask, white, poke, touch, duel, suit, garden
-sumo: japan, fat, wrestling, big, diaper, ring, push, thunder
+sumo: japan, wrestling, big, diaper, ring, push, thunder
 mma: ufc, fight, cage, conor, kick, octagon, martial, khabib
 referee whistle: blow, foul, match, loud, stop, start, mouth, pfa
 scoreboard: points, numbers, game, stadium, lights, screen, team, winning
-benchwarmer: substitute, sit, team, sideline, never plays, spare, sports, coach`,
+benchwarmer: substitute, sit, team, sideline, never plays, spare, sports, coach
+cycling: bike, tour, helmet, pedal, lycra, race
+running shoes: nike, jog, laces, feet, marathon, trainers
+jogging: run, park, slow, morning, shoes, headphones
+triathlon: swim, bike, run, three, ironman, race
+decathlon: ten, events, athlete, sports, store, track
+long jump: sand, run, leap, athlete, distance, pit
+shot put: heavy, throw, ball, neck, metal, athlete
+discus: throw, spin, greek, athlete, field
+hammer throw: spin, heavy, chain, athlete, field, thor
+track and field: running, athletes, olympics, jumps, stadium, oval
+lacrosse: stick, net, ball, catch, canada, team
+handball: goal, throw, team, court, keeper, europe
+netball: girls, hoop, pass, bib, school, court
+squash: racket, wall, court, vegetable, rubber, indoor
+racquetball: wall, court, goggles, bounce, indoor, squash
+pickleball: paddle, court, net, retired, tennis, wiffle
+croquet: mallet, hoops, lawn, flamingo, balls, alice
+lawn bowls: old, grass, white, jack, roll, retired
+billiards: cue, balls, table, pool, chalk, pocket
+foosball: table, spin, handles, players, bar, small
+air hockey: puck, table, arcade, slide, hover, goal
+beer pong: cups, ping pong, party, college, throw, drink
+arm wrestling: table, strong, elbow, hand, bar, over the top
+thumb war: hand, declare, fingers, game, pin
+leapfrog: jump, over, back, kids, game, crouch
+sack race: hop, potato, school, bag, sports day, jump
+egg and spoon: race, balance, drop, school, sports day, run
+three legged race: two people, tied, partner, school, ankle, run
+obstacle course: climb, army, ninja, mud, run, jump
+mountain biking: trail, mud, downhill, helmet, wheels, forest
+bmx: bike, tricks, small, ramp, jump, dirt
+roller derby: skates, women, track, elbow, drew, helmets
+rollerblading: wheels, skates, inline, nineties, park, knee pads
+ice fishing: hole, frozen, lake, cold, hut, rod
+fly fishing: river, rod, wade, trout, lure, cast
+deep sea fishing: boat, ocean, marlin, big, rod, chair
+bodyboarding: wave, lie, beach, foam, short, surf
+wakeboarding: boat, pull, water, jump, rope, stand
+water skiing: boat, rope, pull, fonzie, lake, stand
+white water rafting: river, rapids, paddle, boat, helmet, fast
+kite surfing: wind, wave, board, pull, beach, jump
+hang gliding: fly, wing, mountain, jump, air, triangle
+zip line: rope, slide, trees, harness, fast, forest
+base jumping: cliff, parachute, building, dangerous, wingsuit, leap
+bouldering: climb, wall, no rope, chalk, grip, short
+hiking boots: mountain, laces, trail, mud, feet, walk
+mountain climber: everest, rope, snow, peak, ice, oxygen
+free solo: climb, no rope, alex, cliff, dangerous, film
+ski lift: chair, mountain, snow, ride, up, slope
+ski jump: ramp, snow, fly, long, land
+cross country skiing: flat, snow, poles, tired, norway, long
+snowmobile: ride, winter, engine, fast, canada, tracks
+speed skating: ice, fast, oval, tight suit, olympics, blades
+zamboni: ice, rink, clean, machine, hockey, smooth
+hockey stick: puck, wood, ice, hit, goal, curved
+hockey puck: black, ice, rubber, goal, flat, hit
+goalie mask: jason, ice, hockey, face, protect, friday
+football helmet: head, protect, concussion, quarterback, plastic, logo
+shin pads: soccer, legs, protect, socks, kick, plastic
+cleats: football, shoes, studs, grass, grip, soccer
+jersey: shirt, team, number, new, shore, wear
+baseball bat: hit, wood, swing, negan, harley
+baseball glove: catch, leather, hand, mitt, brown
+tennis ball: yellow, fuzzy, dog, bounce, court, green
+tennis racket: strings, swing, hit, federer, serve, handle
+golf ball: white, dimples, small, tee, hole, club
+golf club: swing, iron, driver, caddy, putter, members
+bowling ball: heavy, holes, lane, pins, roll, fingers
+bowling pin: strike, ten, white, knock, lane, red stripe
+boxing gloves: punch, red, hands, rocky, fight, padded
+boxing ring: square, ropes, fight, corner, bell, rounds
+punching bag: hit, gym, boxing, hang, heavy, rocky
+knockout: boxing, punch, unconscious, tyson, ten seconds, tournament
+black belt: karate, expert, highest, judo, wear, fight
+nunchucks: bruce lee, chain, sticks, michelangelo, swing, weapon
+sumo wrestler: japan, big, bun, ring, push
+wrestling ring: ropes, wwe, chair, smackdown, corner, fight
+finish line: race, end, ribbon, cross, win, first
+starting line: race, begin, run, ready, gun, set
+photo finish: race, close, camera, winner, tie, horses
+false start: race, early, gun, sprint, disqualified, before
+lap: run, track, around, dog, sit, swimming
+personal best: record, time, beat, fastest, runner, score
+world record: guinness, fastest, best, usain, break, ever
+gold medal: first, olympics, winner, neck, phelps, podium
+silver medal: second, olympics, place, almost, neck, podium
+bronze medal: third, olympics, place, statue, neck, podium
+olympic torch: flame, run, carry, greece, light, ceremony
+opening ceremony: olympics, countries, flags, fireworks, parade, start
+national team: country, represent, flag, world cup, players, coach
+captain armband: leader, football, arm, wear, team
+substitution: change, player, bench, tired, board, on and off
+yellow card: warning, football, referee, foul, two, booked
+throw in: football, hands, towel, sideline, over head, ball
+header: football, ball, jump, goal, ronaldo
+bicycle kick: football, overhead, backwards, goal, air, amazing
+nutmeg: football, legs, between, spice, trick, humiliating
+penalty shootout: football, five, england, goalkeeper, tied, miss
+football stadium: crowd, seats, pitch, lights, wembley, match
+football fan: scarf, shirt, chant, crowd, team, crazy
+vuvuzela: south africa, noise, world cup, horn, annoying, 2010
+mexican wave: stadium, crowd, stand up, arms, around, people
+tailgate party: parking, football, truck, barbecue, beer, before
+halftime show: super bowl, music, rihanna, janet, middle, performance
+foam finger: number one, fan, big, stadium, miley, hand
+instant replay: video, again, slow motion, watch, referee, tv
+slow motion: replay, fast, baywatch, video, matrix, movie
+sports commentator: microphone, match, talk, announcer, tv, voice
+sports car race: le mans, fast, track, tires, drivers, laps
+pit stop: tires, race, formula one, fast, crew, mechanics
+checkered flag: race, finish, win, wave, cars
+pole position: first, race, start, formula one, front, qualifying
+yoga pose: stretch, warrior, downward, tree, balance, mat
+pilates: core, stretch, mat, exercise, reformer, women
+zumba: dance, exercise, latin, class, fitness, music
+aerobics: eighties, exercise, dance, leotard, jane fonda, class
+spin class: bike, sweat, exercise, instructor, music, pedals
+warm up: stretch, before, exercise, jog, sports, muscles
+bench press: chest, lift, weights, lie, spotter, bar
+pull up: bar, arms, chin, exercise, strong, gym
+burpee: exercise, jump, hate, floor, cardio, crossfit
+deadlift: weights, back, gym, heavy, floor, bar
+kettlebell: weight, swing, gym, round, handle, heavy
+rowing machine: gym, back, pull, boat, cardio, slide
+stationary bike: gym, pedal, peloton, exercise, indoor, nowhere
+gym membership: january, pay, monthly, cancel, workout, card
+resistance band: stretch, elastic, exercise, rubber, gym, pull
+bodybuilder: muscles, arnold, pose, oil, tan, gym
+stretching: muscles, before, yoga, flexible, warm, touch toes
+heart rate: beats, watch, exercise, pulse, monitor, minute
+swimming cap: hair, rubber, head, pool, tight, wear
+butterfly stroke: swimming, arms, hard, phelps, dolphin, pool
+backstroke: swimming, ceiling, face up, arms, pool, reverse
+doggy paddle: swimming, legs, simple, water, puppy, stay afloat
+cannonball: pool, splash, jump, pirate, knees, ship
+belly flop: dive, pool, pain, splash, stomach, red
+swimming lane: pool, rope, lap, stay, olympic, divide
+lifeguard whistle: pool, no running, blow, beach, loud, warning
+rock skipping: stone, water, flat, bounce, lake, throw
+tree climbing: branches, kids, high, bark, monkey, leaves
+sand volleyball: beach, net, barefoot, top gun, bikini, spike
+kabaddi: india, breath, tackle, touch, raid, team
+bullfighting: spain, matador, red cape, ole, horns, arena
+running of the bulls: spain, pamplona, chase, horns, streets, danger
+dog show: poodle, best, judge, breed, groom, trot
+greyhound race: dogs, rabbit, fast, bet, track, muzzle
+drone racing: fly, goggles, fast, controller, course, crash
+esports: gaming, league, computer, players, tournament, twitch
+quidditch: harry, broom, snitch, seeker, golden, hoops
+podracing: star wars, anakin, desert, engines, fast, tatooine`,
   Music: `
 guitar: strings, strum, rock, chords, acoustic, electric, hero, instrument
 piano: keys, black, white, instrument, play, mozart, grand, pedals
@@ -2734,7 +3833,7 @@ karaoke: sing, lyrics, screen, drunk, microphone, bar, japan, songs
 orchestra: conductor, violins, classical, instruments, symphony, pit, theater, baton
 conductor: orchestra, train, baton, tickets, wave, stick, music, leads
 choir: sing, church, group, voices, harmony, robes, together, school
-opera: sing, fat lady, italian, phantom, loud, high, dramatic, theater
+opera: sing, italian, phantom, loud, high, dramatic, theater
 ballet: tutu, dance, swan, toes, pointe, russia, nutcracker, classical
 disco: ball, seventies, dance, lights, bee gees, fever, panic, floor
 hip hop: rap, dance, beats, music, new york, urban, bunny, dj
@@ -2744,7 +3843,7 @@ heavy metal: loud, guitar, hair, scream, metallica, headbang, black, band
 jazz: saxophone, new orleans, trumpet, improvise, louis, hands, bee, piano
 country music: dolly, cowboy, nashville, truck, guitar, johnny, beer, southern
 classical music: mozart, orchestra, piano, old, beethoven, violin, relax, study
-reggae: jamaica, bob, marley, dreadlocks, island, weed, relaxed, bass
+reggae: jamaica, bob, marley, dreadlocks, island, relaxed, bass
 k-pop: korea, bts, blackpink, dance, boys, psy, fans, group
 techno: electronic, club, berlin, beats, dance, rave, loud, dj
 lullaby: baby, sleep, sing, night, soft, mother, calm, cradle
@@ -2757,7 +3856,7 @@ cd player: disc, music, old, nineties, shiny, scratch, skip, round
 jukebox: music, bar, coins, old, diner, songs, fifties, machine
 earphones: music, listen, wire, apple, small, sound, tangled, pods
 boy band: one direction, backstreet, girls, dance, harry, nsync, five, singers
-rock star: guitar, famous, drugs, hotel, stage, nickelback, energy, tour
+rock star: guitar, famous, hotel, stage, nickelback, energy, tour
 dj: party, music, mix, turntables, khaled, club, scratch, headphones
 backup singer: behind, voice, ooh, chorus, stage, support, harmony, lead
 encore: again, concert, end, more, one more, song, crowd, stage
@@ -2797,7 +3896,155 @@ sweet caroline: neil diamond, bah bah bah, good, times never, football, crowd, s
 uptown funk: bruno, mars, mark, ronson, song, gold, michelle, watch
 single ladies: beyonce, ring, hand, put, dance, leotard, song, liked it
 mozart: composer, piano, classical, austria, genius, child, symphony, amadeus
-beethoven: deaf, composer, fifth, symphony, dog, piano, german, elise`,
+beethoven: deaf, composer, fifth, symphony, dog, piano, german, elise
+bass guitar: four strings, low, band, flea, paul, thumb
+electric guitar: amp, rock, loud, hendrix, plug, solo
+acoustic guitar: campfire, wood, strum, wonderwall, strings, unplugged
+guitar pick: strum, small, plastic, triangle, lose, fingers
+guitar solo: rock, long, slash, middle, stage, hendrix
+grand piano: big, black, three legs, concert, expensive, liberace
+keytar: eighties, shoulder, keyboard, guitar, weird, play
+synthesizer: electronic, eighties, keyboard, sound, buttons, effects
+drum kit: sticks, cymbals, loud, neighbors, bass, garage
+drum roll: suspense, please, announcement, snare, fast, before
+bongo drums: hands, two, beatnik, small, cuban, hit
+steel drums: caribbean, trinidad, metal, island, under the sea, hit
+recorder: school, blow, annoying, plastic, hot cross buns, flute
+kazoo: hum, buzz, toy, small, silly, blow
+oboe: woodwind, orchestra, reed, duck, blow, black
+bassoon: woodwind, big, orchestra, low, reed, tall
+tuba: big, brass, low, blow, marching, oompah
+french horn: brass, round, blow, blue, orchestra, curly
+viola: strings, violin, bigger, orchestra, bow, davis
+sitar: india, strings, ravi, long, twang
+didgeridoo: australia, long, blow, aboriginal, tube, low
+castanets: spain, click, fingers, flamenco, dance, wood
+cowbell: more, metal, hit, farm, clang
+church organ: pipes, big, keys, phantom, wedding, loud
+music stand: sheet, hold, orchestra, metal, notes, fold
+metronome: tick, tempo, beat, piano, swing, time
+amplifier: loud, guitar, speaker, volume, eleven, plug
+headset: gaming, microphone, call center, ears, listen, vr
+turntable: record, dj, spin, vinyl, scratch, wonderwall
+boombox: eighties, shoulder, radio, john cusack, loud, cassette
+ipod: apple, music, thousand songs, click wheel, shuffle, white
+record store: vinyl, albums, high fidelity, flip through, empire, music
+record deal: label, sign, singer, contract, famous, album
+gold record: album, million, frame, sold, wall, award
+grammy: award, music, gramophone, beyonce, win, album
+eurovision: contest, abba, countries, song, points, sweden
+billboard chart: number one, songs, hits, top hundred, weekly, list
+number one hit: chart, song, top, popular, single, radio
+one hit wonder: song, famous, once, never again, macarena, band
+music video: mtv, youtube, dance, song, thriller, watch
+soundtrack: movie, songs, album, film, score, background
+theme song: tv show, beginning, intro, friends, catchy, opening
+ringtone: phone, call, nokia, sound, silent, crazy frog
+elevator music: boring, waiting, calm, background, floors, jazz
+hold music: phone, waiting, call center, annoying, vivaldi
+christmas carol: singing, silent, door, dickens, december, choir
+nursery rhyme: kids, humpty, jack, mother goose, song, twinkle
+love song: romantic, slow, heart, ballad, adele, wedding
+breakup song: sad, ex, adele, taylor, cry, over
+rap battle: eight mile, insult, rhyme, versus, eminem, crowd
+freestyle: rap, swimming, improvise, make up, off the top, verse
+drop the bass: dubstep, skrillex, wub, dj, heavy, beat
+dubstep: skrillex, wub, bass, drop, electronic, robot
+house music: electronic, club, dj, chicago, beat, building
+punk rock: mohawk, sex pistols, green day, safety pin, anarchy, loud
+grunge: nirvana, flannel, seattle, nineties, rock, dirty
+emo: sad, black, fringe, my chemical, eyeliner, feelings
+folk music: acoustic, banjo, bob dylan, traditional, stories, simple
+blues music: sad, b b king, guitar, brothers, mississippi
+soul music: aretha, motown, feeling, seventies, gospel, james brown
+gospel choir: church, clapping, robes, sister act, praise, sing
+salsa music: dance, latin, cuba, spicy, hips, trumpet
+flamenco: spain, dance, red dress, guitar, clap, passionate
+tango dance: argentina, rose, two, passionate, partner
+waltz: one two three, ballroom, vienna, slow, partners, dress
+ballroom dancing: partners, strictly, waltz, formal, dress, couples
+square dance: barn, do si do, partner, country, caller, four
+flash mob: public, sudden, dance, crowd, surprise, mall
+air drums: pretend, sticks, invisible, phil collins, hands, beat
+standing ovation: clap, audience, up, performance, amazing, end
+stage dive: jump, crowd, concert, catch, rock, jack black
+sound check: concert, before, one two, microphone, test, band
+tour bus: band, travel, bunks, road, concert, rock star
+street musician: busker, hat, coins, guitar, subway, tips
+garage band: neighbors, loud, teenagers, apple, practice, rock
+cover band: tribute, play, songs, other people, bar, wedding
+girl group: spice, destiny, blackpink, women, singers, little mix
+one man band: alone, instruments, drums on back, street, dick van dyke, all
+beethovens fifth: dun dun dun, symphony, classical, fate, four notes, german
+four seasons: vivaldi, spring, hotel, violin, pizza, winter
+swan lake: ballet, tchaikovsky, dance, white, odette, russian
+the nutcracker: ballet, christmas, soldier, sugar plum, clara, tchaikovsky
+moonlight sonata: beethoven, piano, slow, night, classical, sad
+fur elise: beethoven, piano, famous, beginner, classical
+wedding march: bride, aisle, here comes, organ, church, walk
+auld lang syne: new year, midnight, scottish, forget, sing, december
+silent night: christmas, holy, carol, calm, bright, sing
+rudolph the reindeer: red nose, christmas, santa, shiny, laugh, foggy
+deck the halls: fa la la, christmas, holly, carol, boughs, sing
+last christmas: wham, george, heart, gave you, next day, december
+frosty the snowman: hat, carrot, corncob pipe, melt, button nose, winter
+itsy bitsy spider: water spout, rain, climb, nursery, sun, washed
+wheels on the bus: kids, wipers, driver, town, horn
+if youre happy: know it, clap, hands, stomp, kids, song
+head shoulders knees: toes, eyes, ears, kids, touch, song
+london bridge song: falling down, fair lady, kids, nursery, fergie, thames
+baa baa black sheep: wool, three bags, master, dame, nursery, yes sir
+hickory dickory dock: mouse, clock, ran up, one, nursery, struck
+pop goes the weasel: monkey, mulberry, tune, nursery, round
+hokey pokey: turn around, right foot, in and out, dance, kids, shake
+chicken dance: wedding, flap, arms, german, clap, bird
+cotton eye joe: rednex, country, where did you, come from, dance, violin
+ymca: village people, letters, arms, dance, young man, construction
+stayin alive: bee gees, disco, cpr, travolta, seventies, falsetto
+i will survive: gloria, disco, afraid, petrified, breakup, karaoke
+girls just want: fun, cyndi, eighties, party, working day, song
+take on me: aha, eighties, high note, sketch, norway, synth
+livin on a prayer: bon jovi, halfway, tommy, gina, docks, karaoke
+sweet child o mine: guns, roses, slash, guitar, axl, eyes
+smoke on the water: deep purple, guitar riff, fire, beginner, sky, lake
+highway to hell: ac dc, angus, road, rock, devil, seventies
+another brick: wall, pink floyd, education, teacher, school, dark sarcasm
+wonderwall song: oasis, today, guitar, maybe, nineties, liam
+yellow submarine: beatles, we all live, underwater, friends, ringo, sea
+here comes the sun: beatles, george, darling, all right, winter, morning
+let it be: beatles, mother mary, wisdom, whisper, paul, piano
+purple rain: prince, guitar, minneapolis, weather, movie, eighties
+like a prayer: madonna, church, midnight, choir, eighties, knees
+vogue song: madonna, strike a pose, hands, magazine, dance, nineties
+wannabe: spice girls, zig a zig, friends, lover, nineties
+genie in a bottle: christina, rub, lamp, wishes, aladdin, pop
+oops i did it again: britney, red suit, heart, innocent, mars, pop
+crazy in love: beyonce, jay z, uh oh, dance, trumpet, 2003
+umbrella song: rihanna, ella ella, rain, jay z, under my, stand
+poker face song: gaga, can't read my, cards, muh muh, bluff, 2008
+i gotta feeling: tonight, good night, party, mazel tov, wedding
+party rock anthem: lmfao, shuffling, everyday, robot, dance, zombies
+call me maybe: carly rae, number, crazy, just met you, canada, phone
+rolling in the deep: adele, fire, heart, tears, british
+shake it off: taylor, haters, players, cruise, dance, dog wet
+blinding lights: weeknd, red suit, drive, eighties, tiktok, vegas
+bad guy: billie, duh, villain, nosebleed, bass, might seduce
+old town road: lil nas x, horse, billy ray, ride, can't no more, country
+shape of you: ed sheeran, club, body, love with, bar, pop
+all about that bass: meghan trainor, no treble, booty, pink, curves, mama
+friday song: rebecca black, seat, cereal, weekend, youtube
+barbie girl: aqua, plastic, fantastic, ken, world, nineties
+who let the dogs out: woof, baha men, party, bark, 2000, barking
+mambo number five: lou bega, monica, little bit, rita, sandra, trumpet
+waka waka: shakira, africa, world cup, zamina, 2010, eh eh
+hakuna matata: no worries, timon, pumbaa, lion king, phrase, simba
+circle of life: lion king, rafiki, simba, sunrise, elton, animals
+under the sea: sebastian, crab, mermaid, wetter, disney, steel drums
+a whole new world: aladdin, jasmine, carpet, disney, duet, shining
+be our guest: lumiere, beauty, candle, plates, disney, dinner
+bare necessities: baloo, jungle, bear, disney, forget worries, mowgli
+my heart will go on: titanic, celine, flute, jack, rose, boat
+eye contact: look, stare, blink, conversation, shy, avoid`,
   Science: `
 robot: machine, metal, beep, android, wall-e, humanoid, artificial, dance
 computer: laptop, screen, keyboard, mouse, type, windows, internet, pc
@@ -2922,7 +4169,227 @@ hurricane: storm, wind, katrina, florida, names, rain, eye, disaster
 tsunami: wave, big, ocean, flood, japan, disaster, earthquake, water
 avalanche: snow, mountain, falling, ski, dangerous, bury, loud, white
 global warming: climate, hot, ice, melting, planet, carbon, greta, temperature
-recycling: plastic, paper, bin, green, reuse, bottles, environment, trash`,
+recycling: plastic, paper, bin, green, reuse, bottles, environment, trash
+mercury: planet, thermometer, freddie, closest, sun, liquid
+uranus: planet, joke, gas, seventh, sideways, cold
+solar system: planets, sun, orbit, eight, space, earth
+milky way: galaxy, stars, chocolate, bar, space, spiral
+big bang: universe, theory, start, explosion, sheldon, space
+light year: distance, space, buzz, far, speed, stars
+constellation: stars, orion, sky, pattern, big dipper, zodiac
+big dipper: stars, spoon, night, constellation, sky, seven
+north star: sky, polaris, direction, bright, navigate, night
+asteroid: space, rock, dinosaurs, bruce willis, crash, belt
+comet: tail, halley, space, ice, reindeer, sky
+meteor shower: wish, sky, night, shooting, perseid, watch
+space suit: astronaut, helmet, white, oxygen, moon, wear
+space shuttle: nasa, launch, challenger, astronauts, orbit, columbia
+rocket fuel: launch, burn, hot, nasa, liquid, blast
+countdown: ten, launch, new year, rocket, numbers, final
+mars rover: robot, curiosity, wheels, red planet, nasa, photos
+moon rock: grey, apollo, collect, space, museum, lunar
+full moon: werewolf, night, round, bright, howl, crazy
+crescent moon: shape, sleep, night, croissant, turkey, sky
+zero gravity: float, space, astronaut, weightless, station, hair
+wormhole: space, tunnel, interstellar, travel, shortcut, dirt
+parallel universe: another, multiverse, spider, same, alternate, dimension
+fourth dimension: time, space, physics, einstein, cube, beyond
+speed of light: fast, einstein, physics, travel, energy, nothing faster
+relativity: einstein, time, physics, theory, light, uncle
+quantum physics: small, ant man, schrodinger, difficult, particles, science
+schrodingers cat: box, dead, alive, physics, sheldon, open
+proton: positive, atom, neutron, nucleus, particle, shake
+electron: negative, atom, orbit, particle, charge, small
+neutron: neutral, atom, jimmy, nucleus, particle, star
+molecule: atoms, water, small, bond, chemistry, h2o
+chemical reaction: mix, vinegar, bubbles, explosion, lab, baking soda
+hydrogen: gas, bomb, water, first, element, light
+carbon: diamond, element, copy, footprint, pencil, life
+nitrogen: air, liquid, gas, freeze, element, seven
+neon: light, sign, bright, gas, las vegas, tetra
+uranium: radioactive, nuclear, bomb, element, power, green
+gold bar: heavy, bank, shiny, fort knox, bling, money
+copper: metal, penny, wire, orange, element, green
+aluminum: foil, can, metal, light, silver, recycle
+steel: metal, superman, strong, bridge, iron, stainless
+lead: pencil, heavy, metal, poison, pipe, paint
+magnesium: metal, burns, bright, element, vitamin, white
+test results: exam, doctor, wait, nervous, positive, grades
+bunsen burner: flame, gas, lab, school, chemistry, hot
+beaker: glass, lab, muppets, liquid, pour, measure
+petri dish: bacteria, grow, lab, round, glass, culture
+lab coat: white, scientist, doctor, wear, buttons, chemistry
+safety goggles: eyes, lab, protect, wear, plastic, chemistry
+experiment: test, lab, science, try, hypothesis, results
+hypothesis: guess, science, theory, test, experiment, prove
+theory: idea, big bang, einstein, prove, science, evolution
+volcano project: science fair, vinegar, baking soda, school, lava, kids
+science fair: school, project, volcano, winner, poster, kids
+potato battery: electricity, science, wires, vegetable, kids, clock
+magnetism: attract, poles, compass, metal, north, force
+static electricity: hair, balloon, shock, socks, carpet, rub
+friction: rub, slow, heat, surface, physics, rough
+magnetic field: earth, poles, compass, invisible, iron, force
+lightning rod: benjamin, roof, metal, storm, electricity, building
+circuit: wires, battery, race, short, electricity, board
+battery acid: car, leak, burn, dangerous, chemical, corrosive
+generator: power, electricity, noise, backup, fuel, camping
+hydroelectric dam: water, power, hoover, river, energy, concrete
+renewable energy: solar, wind, green, environment, power, clean
+fossil fuel: oil, coal, gas, burn, dinosaurs, pollution
+oil spill: ocean, bp, birds, black, disaster, tanker
+pollution: dirty, air, smoke, cars, environment, plastic
+smog: city, pollution, los angeles, air, grey, breathe
+acid rain: pollution, weather, burn, environment, trees, chemical
+ozone layer: hole, atmosphere, sun, spray, protect, earth
+greenhouse gas: carbon, climate, cows, warming, atmosphere, methane
+carbon footprint: environment, flying, reduce, climate, car, green
+rainforest: trees, amazon, jungle, wet, parrots, cut down
+ecosystem: animals, plants, environment, nature, balance, food chain
+food chain: lion, predator, top, eat, animals, plants
+endangered species: rare, extinct, panda, animals, protect, rhino
+extinction: dinosaurs, dodo, gone, species, last, asteroid
+natural selection: darwin, survival, evolution, fittest, species, adapt
+mutation: x-men, genes, dna, change, turtles, radiation
+clone: dolly, copy, sheep, star wars, identical, dna
+genetics: dna, parents, inherit, eye color, mendel, twins
+chromosome: x, y, dna, 23, genes, cell
+stem cell: research, body, grow, medicine, repair, embryo
+fingerprint scanner: unlock, phone, thumb, security, touch, spy
+cell: prison, phone, small, body, battery, biology
+nucleus: center, atom, middle, cell, dna, biology
+mitochondria: powerhouse, cell, energy, biology, school, organelle
+red blood cell: oxygen, round, body, carry, vein, donate
+white blood cell: fight, infection, immune, body, germs, protect
+immune system: fight, sick, germs, body, vitamin c, defend
+antibiotics: bacteria, pills, doctor, infection, penicillin, sick
+penicillin: mold, fleming, antibiotic, bread, allergy, discover
+paracetamol: headache, pill, pain, fever, medicine, white
+blood pressure: arm, cuff, doctor, salt, high, squeeze
+blood test: needle, arm, doctor, results, faint, lab
+stethoscope: doctor, heart, listen, neck, cold, chest
+mri scan: loud, tube, hospital, magnet, lie still, brain
+ultrasound: baby, pregnant, belly, gel, screen, bats
+surgery: operation, hospital, doctor, knife, anesthesia, scalpel
+organ transplant: heart, kidney, donor, hospital, surgery, new
+prosthetic leg: fake, metal, amputee, blade, walk, artificial
+bionic arm: robot, metal, fake, strong, winter soldier, future
+robot vacuum: roomba, clean, floor, round, cat, automatic
+self driving car: tesla, autopilot, no hands, future, robot, sensors
+electric car: tesla, charge, quiet, battery, plug, no gas
+charging station: electric, plug, car, parking, wait, tesla
+smart watch: apple, wrist, steps, notifications, fitness, charge
+smart home: alexa, lights, voice, automatic, app, future
+smart speaker: alexa, voice, play music, google, ask, listen
+wireless charger: phone, pad, no cable, battery, desk, qi
+power bank: charge, phone, portable, battery, carry, travel
+noise cancelling: headphones, quiet, plane, block, airpods, bose
+touch screen: finger, phone, tablet, swipe, tap, smudge
+flat screen: tv, wall, thin, big, watch, samsung
+projector: screen, movie, light, wall, school, powerpoint
+powerpoint: slides, presentation, microsoft, boring, meeting, office
+spreadsheet: excel, numbers, cells, columns, accountant, office
+photoshop: edit, pictures, fake, adobe, filter, change
+photo filter: instagram, selfie, dog ears, edit, beauty, color
+hard hat: construction, yellow, head, safety, bob, wear
+software update: later, phone, restart, download, windows, wait
+app store: download, phone, games, apple, free, install
+search engine: google, find, internet, question, bing, look up
+browser history: delete, internet, websites, embarrassing, private, visited
+incognito mode: private, browser, secret, history, chrome, hide
+pop up ad: annoying, close, internet, website, block, virus
+spam email: junk, prince, delete, scam, inbox, annoying
+computer virus: trojan, infected, hacker, antivirus, download, bug
+antivirus: norton, protect, computer, scan, software, mcafee
+firewall: security, computer, block, network, protect, hot
+two factor: code, login, security, text, password, verify
+username: login, password, account, online, handle, email
+captcha: robot, traffic lights, pictures, click, prove, human
+cookies online: accept, website, privacy, tracking, click, settings
+cloud storage: files, online, dropbox, save, icloud, backup
+memory card: camera, small, photos, sd, storage, save
+webcam: video, computer, zoom, face, streamer, see
+headphone jack: plug, apple removed, hole, aux, cable
+charging cable: phone, plug, short, lost, usb, white
+ethernet cable: internet, plug, blue, wire, fast, router
+computer game: play, keyboard, sims, mouse, steam, online
+arcade machine: coins, joystick, pac man, buttons, eighties, tokens
+joystick: control, arcade, plane, atari, game
+game boy: nintendo, tetris, handheld, nineties, pokemon, grey
+gaming chair: rgb, streamer, comfortable, neck pillow, race, sit
+cheat code: game, unlimited, buttons, secret, gta, win
+final boss: game, last, big, difficult, level, fight
+avatar picture: profile, character, online, image, face, account
+meme: funny, internet, picture, viral, doge, share
+gif: animated, short, pronounce, funny, loop, jif
+viral video: youtube, million, views, share, famous, internet
+livestream: watch, twitch, now, broadcast, chat, video
+group chat: whatsapp, friends, mute, messages, leave, family
+voice message: record, talk, long, whatsapp, listen, phone
+missed call: phone, silent, rang, call back, voicemail, blink
+voicemail: beep, message, leave, phone, after, record
+wrong number: phone, sorry, call, mistake, stranger, hang up
+video call: facetime, zoom, camera, grandma, face, skype
+screen time: phone, hours, limit, kids, too much, weekly
+low battery: phone, red, charge, ten percent, die, plug
+cracked screen: phone, drop, broken, glass, repair, ouch
+time zone: world, hours, clock, jet lag, travel, different
+leap year: february, 29, four, extra, days, olympics
+daylight saving: clock, hour, spring, change, sleep, forward
+roman numerals: x, v, i, super bowl, letters, numbers
+binary code: zero, one, computer, numbers, robot, digital
+morse code: dots, dashes, sos, beep, telegraph, ship
+algebra: math, x, letters, equation, school, solve
+geometry: shapes, math, triangles, angles, school, circle
+fraction: half, math, quarter, numbers, divide, pizza
+percentage: hundred, sale, battery, math, part, grade
+pi: 3.14, circle, math, life of, march, number
+prime number: seven, divide, math, one, itself, optimus
+square root: math, nine, three, symbol, calculator, number
+multiplication: times, table, math, school, numbers, two
+long division: math, school, numbers, remainder, divide, hard
+graph: chart, axis, lines, math, data, x and y
+protractor: angle, math, degrees, half circle, plastic, school
+triangle shape: three, sides, corners, pyramid, pizza, love
+circle: round, shape, wheel, life, no corners, ring
+square: four, sides, shape, times, equal, corners
+rectangle: shape, door, four, sides, long, tv
+pentagon: five, sides, shape, washington, military, building
+hexagon: six, sides, beehive, shape, bestagon, honeycomb
+cube: ice, six sides, dice, rubik, shape, box
+sphere: ball, round, shape, globe, vegas, planet
+cylinder: can, shape, tube, round, toilet roll, hat
+pyramid shape: triangle, egypt, base, point, food, sides
+infinity: forever, eight, buzz, beyond, stones, numbers
+zero: nothing, number, hero, coke, none, round
+million: rich, zeros, dollar, lots, dr evil, number
+billion: rich, zeros, elon, more, dollar, stars
+kilometer: distance, thousand, meters, run, mile, far
+inch: ruler, small, twelve, foot, worm, measure
+kilogram: weight, thousand, gym, heavy, flour, scale
+celsius: temperature, hot, zero, fahrenheit, degrees, weather
+boiling point: water, hot, hundred, bubbles, steam, temperature
+freezing point: water, ice, zero, cold, temperature, solid
+steam: hot, water, train, kettle, games, sauna
+humidity: sweat, hair, air, wet, tropical, sticky
+weather forecast: rain, sunny, tv, map, tomorrow, predict
+thunderstorm: lightning, loud, rain, scared, clouds, kiss
+hail: ice, storm, balls, taxi, weather, mary
+blizzard: snow, storm, dairy queen, white, cold, wind
+drought: no rain, dry, water, desert, farmers, hot
+flood: water, rain, noah, houses, disaster, boat
+sandstorm: desert, darude, wind, dune, eyes, dubai
+wildfire: forest, burn, california, smoke, spread, trees
+landslide: mud, mountain, fall, rocks, fleetwood, rain
+sinkhole: ground, road, fall, sudden, deep, florida
+quicksand: sink, stuck, slow, jungle, movies, struggle
+geyser: old faithful, yellowstone, water, hot, iceland, spray
+northern lights: aurora, green, sky, norway, iceland, colorful
+double rainbow: colors, sky, two, crying, rare
+sun spot: dark, solar, skin, telescope, hot, black
+solar flare: sun, energy, radiation, space, burst, hot
+fog machine: smoke, stage, halloween, party, concert, dry ice
+dry ice: cold, smoke, frozen, halloween, carbon, touch`,
   Legends: `
 dragon: fire, wings, fly, breathe, lizard, scales, knight, donkey
 wizard: magic, wand, hat, beard, gandalf, potter, spell, staff
@@ -3008,171 +4475,158 @@ hieroglyphics: egypt, symbols, writing, ancient, pictures, pharaoh, rosetta, wal
 pyramid: egypt, triangle, pharaoh, desert, scheme, tomb, mummy, giza
 colosseum: rome, gladiator, arena, italy, ancient, lions, ruins, round
 stonehenge: england, circle, rocks, druids, mystery, ancient, salisbury, solstice
-time capsule: bury, future, box, dig, open, years, letters, school`,
-  Characters: `
-mickey mouse: disney, ears, minnie, gloves, cartoon, clubhouse
-donald duck: disney, sailor, angry, no pants, quack, daisy
-goofy: disney, dog, silly, tall, pluto, clumsy
-winnie the pooh: honey, bear, piglet, tigger, red shirt, eeyore
-bugs bunny: carrot, what's up doc, looney, elmer, rabbit, cartoon
-daffy duck: looney tunes, black, bugs, lisp, despicable, cartoon
-tweety: yellow, bird, sylvester, cat, puddy, cage
-road runner: beep beep, coyote, fast, bird, desert, acme
-popeye: spinach, sailor, olive oyl, pipe, muscles, bluto
-garfield: lasagna, cat, orange, mondays, jon, odie
-snoopy: dog, charlie brown, peanuts, woodstock, doghouse, beagle
-charlie brown: snoopy, bald, football, lucy, peanuts, kite
-hello kitty: japan, bow, cat, sanrio, pink, no mouth
-super mario: plumber, luigi, mushroom, nintendo, peach, red
-luigi: green, brother, mansion, nintendo, tall, plumber
-princess peach: nintendo, pink, castle, bowser, toadstool, rescue
-bowser: turtle, spikes, nintendo, villain, koopa, fire
-yoshi: green, dinosaur, tongue, eggs, nintendo, ride
-donkey kong: ape, barrels, tie, nintendo, banana, arcade
-sonic: fast, blue, rings, hedgehog, tails, sega
-pac man: yellow, ghosts, dots, eat, arcade, maze
-pikachu: yellow, electric, ash, nintendo, mouse, ears
-link: zelda, sword, green, hyrule, nintendo, elf
-kirby: pink, round, inhale, nintendo, puffball, copy
-lara croft: tomb raider, guns, angelina, shorts, treasure, braid
-master chief: halo, green, xbox, helmet, cortana, armor
-kermit: frog, green, piggy, puppet, muppet, tea
-miss piggy: kermit, muppet, pink, diva, pig, blonde
-elmo: red, sesame, tickle, puppet, monster, giggle
-cookie monster: blue, sesame, eat, chocolate chip, puppet, crumbs
-barney: purple, dinosaur, i love you, kids, stinson, song
-big bird: yellow, sesame, tall, puppet, feathers, street
-dora the explorer: backpack, map, boots, swiper, spanish, monkey
-bob the builder: fix, tools, can we, hard hat, yes, truck
-thomas the tank: train, blue, face, engine, percy, tracks
-teletubbies: tinky winky, sun baby, antenna, belly, colorful, dipsy
-powerpuff girls: blossom, bubbles, buttercup, sugar, spice, professor
-ninja turtles: pizza, leonardo, sewer, splinter, green, donatello
-scrooge: christmas, humbug, money, ghosts, mcduck, dickens
-oliver twist: please, more, orphan, dickens, london, porridge
-sherlock holmes: detective, watson, baker street, pipe, elementary, hat
-dr watson: sherlock, partner, assistant, detective, elementary, medical
-hermione granger: harry, smart, books, emma, ron, witch
-ron weasley: ginger, harry, rat, chess, spiders, rupert
-dumbledore: headmaster, beard, hogwarts, wizard, harry, phoenix
-voldemort: no nose, harry, bald, snake, name, horcrux
-hagrid: giant, harry, beard, keys, dragon
-severus snape: potions, always, harry, black, alan rickman, half blood
-draco malfoy: slytherin, blonde, harry, father, ferret, enemy
-gandalf: pass, wizard, grey, hobbit, staff, beard
-frodo: ring, sam, hobbit, mordor, bilbo, elijah
-gollum: precious, ring, bald, hobbit, smeagol, fish
-legolas: elf, bow, blonde, arrows, orlando, gimli
-katniss everdeen: hunger, bow, peeta, jennifer, tribute, braid
-bella swan: twilight, vampire, edward, jacob, kristen, love triangle
-edward cullen: vampire, sparkle, twilight, bella, robert, pale
-darth vader: father, star, black, helmet, luke, breathe
-yoda: green, small, star, jedi, backwards, master
-chewbacca: hairy, star, growl, han, wookiee, tall
-r2-d2: robot, beep, star, blue, c-3po, droid
-princess leia: buns, star, carrie, luke, help me, han
-luke skywalker: father, star, hand, jedi, mark, twin
-han solo: star, falcon, harrison, chewie, shot first, frozen
-jabba the hutt: slug, star, fat, leia, chain, tatooine
-captain kirk: star trek, enterprise, spock, shatner, space, beam
-spock: star trek, ears, logical, hand, vulcan, live long
-e.t.: phone home, alien, bike, finger, moon, spielberg
-chucky: doll, knife, horror, red hair, tiffany, scars
-freddy krueger: dream, claws, elm street, striped, horror, burned
-jason voorhees: hockey, mask, friday, machete, camp, horror
-pennywise: clown, balloon, sewer, georgie, stephen king, float
-hannibal lecter: cannibal, liver, clarice, silence, mask, wine
-ghostface: scream, phone, knife, mask, horror, scary movie
-michael myers: halloween, mask, knife, austin powers, horror, austin
-beetlejuice: three times, striped, michael keaton, burton, dead, green hair
-edward scissorhands: johnny, burton, haircut, blades, hedges, pale
-jack skellington: nightmare, christmas, halloween, pumpkin king, burton, sally
-wednesday addams: family, pigtails, dance, goth, netflix, thing
-mary poppins: umbrella, nanny, spoonful, sugar, fly, bag
-willy wonka: chocolate, factory, golden ticket, oompa, charlie, hat
-oompa loompa: orange, wonka, small, song, green hair, factory
-the mad hatter: tea, alice, crazy, wonderland, johnny, party
-cheshire cat: smile, alice, purple, wonderland, disappear, stripes
-dorothy: oz, toto, red shoes, kansas, yellow brick, tornado
-the tin man: oz, heart, oil, metal, dorothy, axe
-scarecrow: oz, brain, field, birds, straw, batman
-quasimodo: bells, notre dame, hunchback, esmeralda, disney, paris
-tarzan: jungle, jane, vines, swing, apes, loincloth
-mowgli: jungle book, baloo, wolves, bagheera, disney, boy
-baloo: bear, jungle, mowgli, disney, dance
-simba: lion, mufasa, nala, disney, scar, circle
-bambi: deer, mother, thumper, disney, hunter, forest
-dumbo: elephant, ears, fly, circus, disney, feather
-ariel: mermaid, red hair, fork, disney, ursula, prince eric
-ursula: octopus, sea witch, voice, ariel, disney, purple
-belle: beast, books, yellow dress, disney, rose, french
-gaston: beast, belle, eggs, disney, muscles, hunter
-maleficent: horns, sleeping, dragon, angelina, disney, curse
-cruella de vil: coat, puppies, dalmatians, black, white, fur
-tinker bell: fairy, peter, dust, green, wings, disney
-elsa: ice, let it go, sister, disney, braid, magic
-olaf: snowman, summer, carrot, hugs, anna, disney
-rapunzel: long hair, tower, prince, let down, disney, blonde
-pocahontas: john smith, colors of the, wind, disney, raccoon, native
-lilo and stitch: blue, hawaii, ohana, disney, alien, family
-mike wazowski: one eye, green, sulley, pixar, monsters, round
-sulley: blue, fur, monsters, pixar, mike, boo
-lightning mcqueen: car, red, kachow, pixar, race, 95
-buzz lightyear: infinity, beyond, woody, wings, space, pixar
-woody: cowboy, buzz, andy, snake, pixar, hat
-nemo: clownfish, orange, father, lost, pixar, fin
-dory: blue, forget, fish, swimming, ellen, pixar
-remy: rat, ratatouille, chef, pixar, paris, cook
-edna mode: capes, incredibles, glasses, designer, small, darling
-gru: minions, despicable, moon, villain, bald, scarf
-puss in boots: cat, sword, shrek, eyes, hat, antonio
-princess fiona: ogre, shrek, green, tower, cameron, donkey
-homer simpson: donut, doh, bald, yellow, beer, marge
-bart simpson: skateboard, homer, spiky, prank, lisa, yellow
-marge simpson: blue hair, homer, tall, yellow, wife, voice
-peter griffin: family guy, fat, glasses, lois, laugh, chicken
-eric cartman: south park, fat, authority, kenny, hat, colorado
-rick and morty: portal, pickle, scientist, grandson, adult swim, burp
-patrick star: pink, rock, spongebob, dumb, bikini bottom, sea
-squidward: clarinet, grumpy, spongebob, neighbor, nose, sea
-mr krabs: money, red, spongebob, boss, claws, burger
-plankton: small, one eye, formula, spongebob, green, evil
-mr bean: teddy, british, silent, rowan, mini, funny
-borat: my wife, very nice, kazakhstan, mankini, moustache, sacha
-austin powers: baby, groovy, spy, dr evil, teeth, mike
-dr evil: million, pinky, bald, mini me, cat, austin
-napoleon dynamite: vote, pedro, tots, dance, llama, moon boots
-ace ventura: pet detective, jim carrey, hair, animals, alrighty, finkle
-inspector gadget: go go, arm, hat, penny, detective, cartoon
-zorro: z, mask, sword, black, antonio, spanish
-john wick: dog, keanu, pencil, guns, continental, hitman
-jack sparrow: pirate, rum, captain, johnny, caribbean, black pearl
-harley quinn: joker, bat, margot, pigtails, crazy, puddin
-catwoman: batman, leather, whip, halle, anne, claws
-robin sidekick: batman, boy wonder, nightwing, cape, holy, dick grayson
-aquaman: trident, water, atlantis, jason momoa, fish, swim
-the flash: fast, red, lightning, barry, run, dc
-green lantern: ring, ryan reynolds, dc, light, superhero, oath
-wolverine: claws, x-men, hugh, metal, logan, angry
-professor x: bald, wheelchair, mutants, mind, patrick, charles
-magneto: metal, x-men, helmet, ian, mutant, villain
-storm: weather, x-men, halle, lightning, rain, white hair
-groot: tree, i am, guardians, rocket, vin diesel, baby
-rocket raccoon: guardians, groot, guns, marvel, bradley, trash panda
-thanos: snap, purple, glove, stones, inevitable, avengers
-loki: thor, horns, mischief, tom, brother, marvel
-doctor strange: magic, cape, portal, benedict, marvel, surgeon
-ant man: small, paul, marvel, shrink, helmet, insect
-black widow spy: natasha, scarlett, marvel, avengers, red hair, russian
-hawkeye: bow, arrow, marvel, jeremy, avengers, purple
-nick fury: eye patch, samuel, avengers, marvel, shield, bald
-venom: black, tongue, spiderman, tom hardy, symbiote, eddie
-green goblin: spiderman, glider, willem, pumpkin bomb, osborn, villain
-goku: dragon ball, saiyan, kamehameha, spiky, anime, orange
-naruto: ninja, run, anime, orange, sasuke, believe it
-sailor moon: anime, tiara, blonde, buns, usagi, transform
-godzilla: tokyo, lizard, big, king kong, destroy, japan
-king kong: gorilla, empire state, big, climb, ann, island`,
+time capsule: bury, future, box, dig, open, years, letters, school
+yeti: snow, abominable, himalayas, white, footprint, hairy
+kraken: sea monster, tentacles, ship, release, giant, squid
+cyclops: one eye, giant, greek, x-men, odysseus, mike
+minotaur: maze, bull, greek, labyrinth, horns, theseus
+centaur: half horse, human, greek, archer, narnia, forest
+pegasus: wings, horse, white, hercules, greek, fly
+hydra: heads, cut, greek, marvel, hercules, snake
+cerberus: three heads, dog, hades, guard, greek, fluffy
+sphinx: egypt, riddle, lion, nose, desert, pyramids
+griffin: eagle, lion, wings, peter, half, mythical
+gargoyle: stone, church, notre dame, roof, ugly, statue
+banshee: scream, irish, ghost, woman, death, loud
+poltergeist: ghost, tv, they're here, objects, move, haunted
+grim reaper: death, scythe, hood, skeleton, black, soul
+headless horseman: sleepy hollow, pumpkin, ride, ghost, night, neck
+bloody mary: mirror, three times, vodka, tomato, queen, bathroom
+boogeyman: closet, kids, scared, under bed, monster, john wick
+voodoo doll: pins, curse, stab, new orleans, magic, pain
+ouija board: spirits, letters, dead, planchette, hands, talk
+magic eight ball: shake, answer, future, black, question, outlook
+four leaf clover: lucky, green, ireland, rare, find, shamrock
+lucky charm: rabbit foot, cereal, coin, fortune, carry, wear
+broken mirror: seven years, bad luck, glass, crack, superstition, shards
+rabbits foot: lucky, keychain, fluffy, charm, bunny, cut off
+evil eye: blue, turkey, protect, curse, look, amulet
+curse: bad luck, witch, mummy, spell, swear, tomb
+magic spell: wizard, words, witch, book, wand, potion
+potion: magic, drink, snape, witch, bubbling, bottle
+cauldron: witch, pot, bubble, potion, stir, black
+witches broom: fly, sweep, halloween, night, stick, ride
+wizard hat: pointy, magic, stars, sorting, gandalf, blue
+philosophers stone: harry, gold, alchemy, immortal, first, red
+holy grail: cup, indiana, monty python, jesus, quest, knights
+excalibur: sword, stone, arthur, pull, lake, britain
+merlin: wizard, arthur, beard, magic, camelot, owl
+guinevere: queen, arthur, lancelot, camelot, medieval, wife
+lancelot: knight, round table, arthur, camelot, guinevere, sir
+maid marian: robin, sherwood, fox, green, arrow, love
+friar tuck: robin, monk, merry men, ale, sherwood
+pied piper: rats, flute, hamelin, children, follow, music
+tortoise and hare: race, slow, rabbit, steady, aesop, win
+emperors new clothes: invisible, king, tailors, parade, child
+princess and the pea: mattress, sleep, feel, small, bruise
+ugly duckling: swan, bird, beautiful, grow, grey, sad
+gingerbread house: candy, witch, hansel, icing, christmas, oven
+beanstalk: jack, giant, climb, magic, clouds, grow
+glass slipper: cinderella, shoe, foot, prince, fit, midnight
+poison apple: snow white, witch, red, bite, queen, sleep
+magic mirror: wall, fairest, queen, snow white, who, talk
+magic beans: jack, cow, giant, grow, trade, stalk
+fairy godmother: cinderella, wand, pumpkin, bibbidi, wish, dress
+wicked witch: green, west, dorothy, melt, monkeys, broom
+prince charming: kiss, princess, handsome, shrek, horse, perfect
+evil stepsister: cinderella, mean, ball, shoe, ugly, anastasia
+rumpelstiltskin: gold, name, straw, spin, guess, baby
+aladdins lamp: genie, rub, magic, wishes, cave, gold
+sinbad: sailor, seven seas, voyage, arabian, ship, adventure
+achilles: heel, greek, troy, brad pitt, weakness, warrior
+odysseus: trojan, greek, journey, homer, cyclops, sirens
+icarus: wings, wax, sun, fly, fall, greek
+midas: gold, touch, king, everything, greek, greedy
+pandora: box, open, avatar, evils, bracelet, greek
+narcissus: reflection, pond, himself, greek, flower, vain
+atlas: world, shoulders, maps, carry, greek, strong
+apollo: sun, greek, moon, god, creed, theater
+athena: wisdom, owl, greek, goddess, athens, war
+aphrodite: love, goddess, greek, venus, beauty, shell
+hades: underworld, greek, blue hair, god, death, hercules
+hermes: messenger, winged shoes, greek, god, fast, bag
+venus: planet, goddess, love, razor, hot, serena
+neptune: planet, sea, trident, blue, god, roman
+odin: thor, father, one eye, norse, ravens, god
+valhalla: vikings, heaven, norse, warriors, odin, mad max
+ragnarok: thor, end, norse, world, hulk, marvel
+anubis: egypt, jackal, dead, god, dog, mummy
+ra: sun, egypt, god, eye, falcon, ancient
+nefertiti: egypt, queen, bust, beautiful, neck, crown
+tutankhamun: egypt, boy, gold mask, tomb, king, curse
+moses: red sea, basket, burning bush, egypt, bible
+noahs ark: animals, two, flood, boat, bible, rain
+adam and eve: apple, garden, snake, first, bible
+david and goliath: giant, sling, small, stone, bible, fight
+last supper: jesus, da vinci, bread, wine, table, twelve
+three wise men: gold, frankincense, star, camels, jesus, gifts
+guardian angel: wings, protect, heaven, watch, halo, over you
+halo: angel, ring, head, beyonce, xbox, light
+devil: horns, red, hell, pitchfork, prada, tail
+demon: evil, possessed, exorcist, hell, monster, slayer
+exorcism: priest, possessed, head spin, holy water, demon, pray
+reincarnation: born again, life, hindu, next, cow, after death
+afterlife: heaven, dead, ghost, egypt, soul, beyond
+haunted mansion: disney, ghosts, scary, ride, old, eddie murphy
+secret passage: bookcase, hidden, castle, door, clue, tunnel
+buried treasure: pirate, gold, map, x, dig, island
+pirate ship: skull, sails, sea, plank, cannon, captain
+walk the plank: pirate, sharks, sea, edge, jump, hook
+skull and crossbones: pirate, flag, poison, black, jolly roger
+message in a bottle: sea, island, police, letter, rescue, float
+desert island: alone, palm, stranded, tom hanks, coconut, rescue
+hidden temple: indiana, jungle, traps, legends, ancient, idol
+golden idol: indiana, boulder, treasure, steal, statue, weight
+dinosaur bones: museum, dig, fossil, skeleton, old, t-rex
+cave painting: prehistoric, wall, animals, old, hands, france
+mammoth hunt: caveman, spears, woolly, ice age, prehistoric, group
+bow and arrow: robin, shoot, katniss, archer, string, target
+suit of armor: knight, metal, castle, heavy, shiny, iron
+jousting: knights, horses, lance, medieval, tournament, fall
+drawbridge: castle, moat, lower, gate, chains, open
+executioner: axe, hood, head, medieval, king, block
+court jester: fool, king, bells, joker, hat, laugh
+minstrel: lute, medieval, sing, castle, songs, traveling
+alchemist: gold, turn, lead, book, medieval, science
+crusades: knights, jerusalem, holy, war, medieval, cross
+magna carta: king john, england, 1215, law, document, runnymede
+spartan: three hundred, greece, warrior, helmet, shield, kick
+toga: rome, party, sheet, wear, white, ancient
+chariot: horses, rome, race, ben hur, wheels, ancient
+aqueduct: water, rome, arches, bridge, carry, ancient
+pompeii: volcano, ash, italy, vesuvius, buried, roman
+silk road: china, trade, camels, spices, marco polo, routes
+marco polo: swimming pool, explorer, china, eyes closed, venice, game
+magellan: circumnavigate, explorer, ship, first, portuguese, globe
+captain cook: australia, explorer, ship, hawaii, british, sailor
+mayflower: pilgrims, ship, america, plymouth, england, thanksgiving
+pilgrims: turkey, mayflower, hats, buckle, plymouth, america
+boston tea party: harbor, taxes, throw, revolution, british, ships
+declaration: independence, 1776, sign, jefferson, america, hancock
+gold rush: california, miners, 1849, pan, dig, river
+wild west: cowboys, sheriff, saloon, duel, texas, outlaw
+saloon: cowboy, doors, whiskey, western, piano, bar
+outlaw: jesse james, wanted, bandit, robin, west, criminal
+billy the kid: outlaw, gun, west, young, cowboy, wanted
+pony express: mail, horse, west, riders, fast, letters
+steam engine: train, watt, coal, water, power, locomotive
+oregon trail: wagon, dysentery, west, game, oxen, pioneers
+titanic sinking: iceberg, ship, 1912, lifeboats, cold, atlantic
+hindenburg: airship, fire, crash, germany, zeppelin, 1937
+prohibition: alcohol, illegal, capone, speakeasy, twenties, banned
+great depression: thirties, poor, jobs, crash, breadline, america
+roaring twenties: gatsby, jazz, flapper, parties, 1920, charleston
+flapper: twenties, fringe, dance, headband, bob, dress
+woodstock: hippies, music, 1969, mud, peace, festival
+hippie: peace, sixties, flowers, long hair, tie dye, van
+space race: russia, america, moon, sputnik, nasa, first
+sputnik: russia, first, orbit, 1957, beep, space
+chernobyl: nuclear, ukraine, disaster, radiation, reactor, 1986
+y2k: millennium, computers, bug, 2000, midnight, panic
+floppy disk: save icon, old, computer, storage, square, nineties
+dial up internet: slow, noise, phone line, nineties, modem, aol
+dodo bird: extinct, mauritius, stupid, wonderland, flightless
+woolly mammoth: ice age, extinct, tusks, hairy, elephant, frozen`,
   Brands: `
 apple brand: iphone, mac, steve jobs, bite, ipad, logo
 samsung: phone, galaxy, korea, television, android, fridge
@@ -3281,7 +4735,179 @@ marriott: hotel, bed, bonvoy, lobby, chain, stay
 hilton: hotel, paris, chain, luxury, stay, honors
 nasa: space, rocket, moon, astronaut, houston, america
 fifa: football, game, world cup, ea, corrupt, ultimate team
-guinness records: longest, biggest, book, tallest, first, fingernails`,
+guinness records: longest, biggest, book, tallest, first, fingernails
+airpods: apple, white, ears, wireless, lose, case
+imac: apple, computer, colorful, desktop, big, screen
+kindle: amazon, read, ebook, books, screen, tablet
+roomba: robot, vacuum, floor, cat, round, clean
+fitbit: steps, wrist, watch, exercise, track, health
+gopro: camera, helmet, action, small, surf, waterproof
+polaroid: photo, instant, camera, shake it, white border, outkast
+kodak: camera, film, yellow, black, moment, photos
+canon: camera, printer, lens, japan, photos, nikon
+dyson: vacuum, hair dryer, expensive, fan, suck, purple
+bose: speakers, headphones, music, sound, noise, plane
+beats: headphones, dr dre, red, music, ears, b
+wii: nintendo, bowling, remote, tennis, mii, white
+atari: old, video games, pong, joystick, eighties, console
+sega: sonic, genesis, games, console, japan, dreamcast
+intel: computer, processor, chip, inside, jingle, blue
+dell: computer, laptop, dude, office, monitor, brand
+hp: printer, computer, ink, laptop, hewlett, blue
+linkedin: jobs, professional, connect, network, blue, resume
+reddit: alien, upvote, orange, posts, forum
+pinterest: ideas, boards, recipes, red, pictures, crafts
+twitch: gaming, stream, purple, live, chat, eye
+discord: gamers, chat, server, voice, purple, community
+skype: video call, blue, sound, old, ring, contacts
+paypal logo: money, blue, online, transfer, elon, pay
+hulu: stream, green, tv, handmaid, series, watch
+hbo: static, series, max, cable, sopranos
+pixar: lamp, toy story, animated, cry, disney, movies
+dreamworks: shrek, moon, fishing, animated, boy, movies
+warner bros: bugs bunny, movies, batman, shield, studio, harry
+marvel: superheroes, comics, avengers, stan lee, movies, spiderman
+dc comics: batman, superman, joker, wonder woman, movies, flash
+mattel: barbie, toys, uno, hot wheels, dolls, company
+fisher price: baby, toys, plastic, kids, phone, learning
+play doh: clay, colorful, kids, smell, squeeze, can
+beanie babies: soft, small, ty, collect, nineties, tag
+build a bear: stuffed, heart, mall, teddy, clothes, birthday
+furby: creepy, talk, nineties, toy, eyes, fluffy
+tamagotchi: pet, digital, egg, nineties, feed, die
+transformers toy: robot, car, optimus, change, hasbro, truck
+my little pony: colorful, horse, rainbow, friendship, bronies, twilight
+american girl: doll, expensive, historical, books, store, matching
+squishmallow: soft, round, plush, collect, pillow, cute
+funko pop: big head, collect, vinyl, box, characters, eyes
+uno: cards, reverse, draw four, last, colors, skip
+twister game: left foot, red, spinner, fall, dots, hand
+candy land: board game, kids, colors, gumdrop, path, sweet
+battleship: sink, grid, a5, ships, hit, miss
+connect four: discs, red, yellow, row, vertical, drop
+operation game: tweezers, buzz, red nose, body, funny bone, steady
+hungry hungry hippos: marbles, plastic, eat, colors, press, four
+guess who: faces, glasses, flip, characters, question, game
+clue game: mustard, candlestick, murder, library, detective, professor
+trivial pursuit: questions, pie, wedges, categories, knowledge, board
+pictionary: draw, guess, team, pencil, sketch, game
+levi jeans: denim, 501, blue, red tab, pants, pockets
+calvin klein: underwear, justin, mark wahlberg, ck, model, perfume
+tommy hilfiger: red, white, blue, preppy, clothes, flag
+ralph lauren: polo, horse, shirt, preppy, clothes, rich
+lacoste: crocodile, polo, green, french, tennis, shirt
+versace: medusa, italian, gold, fashion, jlo, designer
+hermes bag: birkin, orange, expensive, french, scarf, luxury
+burberry: checkered, british, scarf, trench coat, beige, fashion
+balenciaga: ugly, expensive, sneakers, fashion, kanye, socks
+supreme: red, white, box, skate, resale, brick
+off white: virgil, quotes, zip tie, sneakers, color, arrows
+the north face: jacket, winter, mountain, puffer, outdoors, black
+patagonia: vest, fleece, mountain, outdoors, argentina, finance
+timberland: boots, yellow, new york, construction, leather, tan
+ugg boots: sheepskin, fluffy, brown, winter, basic, australia
+doc martens: boots, punk, black, british, leather
+birkenstock: sandals, cork, german, hippie, comfy, straps
+jordans: sneakers, nike, michael, basketball, collect, retro
+reebok: sneakers, crossfit, classic, sports, eighties, pump
+under armour: sports, tight, stephen curry, shirt, gym, rock
+lululemon: leggings, yoga, expensive, pants, canada, athletic
+gap: clothes, hoodie, mind the, kanye, store, teeth
+old navy: clothes, cheap, flag shirt, store, family, jeans
+forever 21: clothes, cheap, teenagers, yellow bag, age, mall
+primark: cheap, clothes, british, paper bag, pyjamas, store
+shein: cheap, online, clothes, china, app, haul
+hot topic: goth, mall, band shirts, black, emo, teenagers
+abercrombie: shirtless, mall, perfume, dark, teenagers, moose
+claires: ears pierced, mall, earrings, girls, accessories, purple
+pandora bracelet: charms, silver, jewelry, gift, wrist, beads
+tiffany: blue box, ring, breakfast, diamonds, audrey, jewelry
+swarovski: crystals, swan, sparkle, jewelry, austria, shiny
+maybelline: makeup, mascara, lipstick, new york, eyes
+loreal: worth it, makeup, hair, shampoo, french, because
+nivea: cream, blue, skin, tin, lotion, german
+dove: soap, white, chocolate, beauty, bird, moisturizer
+axe body spray: teenagers, smell, locker room, men, deodorant, lynx
+head and shoulders: dandruff, shampoo, knees, hair, white, blue
+pantene: hair, shampoo, shiny, conditioner, women, commercial
+oral b: toothbrush, electric, dentist, teeth, spin, floss
+pampers: diapers, baby, wet, soft, bum, change
+johnsons baby: no more tears, shampoo, yellow, powder, oil, gentle
+vaseline: petroleum, lips, jar, jelly, dry, skin
+band aid brand: cut, stuck on me, plaster, knee, sticky, johnson
+tylenol: headache, pain, pill, fever, medicine, acetaminophen
+advil: headache, pain, pill, ibuprofen, medicine, brown
+tide: laundry, pods, detergent, orange, wash, ocean
+febreze: spray, smell, sofa, fresh, air, odor
+windex: windows, blue, spray, clean, glass, greek wedding
+mr clean: bald, earring, muscles, eraser, white, floor
+swiffer: mop, floor, dust, wet, clean, pads
+duracell: bunny, batteries, pink, copper top, energizer, last longer
+energizer: bunny, batteries, drum, pink, keeps going, sunglasses
+wd-40: spray, squeaky, blue can, rust, door, loosen
+super glue: fingers, sticky, strong, small tube, fix, hammer
+home depot: orange, tools, wood, hammer, apron, lowes
+best buy: electronics, geek squad, tv, blue, yellow, computers
+toys r us: giraffe, geoffrey, closed, kids, store, backwards
+blockbuster: videos, rent, late fees, blue, closed, netflix
+seven eleven: slurpee, convenience, store, numbers, open, snacks
+whole foods: organic, expensive, groceries, amazon, healthy, supermarket
+trader joes: groceries, cheap wine, frozen, hawaiian, snacks, bags
+aldi: cheap, supermarket, german, coin, trolley, groceries
+lidl: cheap, supermarket, german, bakery, middle aisle, yellow
+tesco: british, supermarket, clubcard, every little, groceries, blue
+wendys: square burger, frosty, red hair, fast food, twitter, pigtails
+five guys: burger, peanuts, fries, expensive, red, milkshake
+chipotle: burrito, guac extra, bowl, mexican, rice, fast food
+chick fil a: chicken, closed sunday, cow, my pleasure, sauce, sandwich
+olive garden: breadsticks, unlimited, italian, salad, family, pasta
+hooters: wings, owl, orange shorts, waitress, restaurant, beer
+panda express: orange chicken, chinese, mall, bowl, fast food, noodles
+baskin robbins: ice cream, 31 flavors, pink, scoop, cone, spoon
+krispy kreme: glazed, donuts, hot now, light, box, dozen
+cinnabon: cinnamon, roll, mall, smell, icing, airport
+costa coffee: british, red, cup, latte, cafe, beans
+lipton: tea, yellow, bag, iced, drink, leaves
+nescafe: instant, coffee, jar, red, george, granules
+nespresso: pods, coffee, clooney, machine, capsule, small
+dr pepper: soda, 23 flavors, doctor, cherry, red, drink
+mountain dew: green, gamers, soda, doritos, caffeine, drink
+gatorade: sports, drink, orange, electrolytes, dump, michael jordan
+capri sun: pouch, straw, juice, kids, silver, poke
+kool aid: oh yeah, wall, red, jug, drink, powder
+evian: water, babies, french, bottle, alps, mountains
+corona beer: lime, beach, mexico, bottle, virus, yellow
+budweiser: beer, frogs, whassup, horses, king, american
+absolut: vodka, bottle, sweden, clear, blue, ads
+bacardi: rum, bat, cuba, white, mojito, cola
+hersheys: chocolate, kiss, syrup, pennsylvania, brown, bar
+cadbury: chocolate, purple, gorilla, eggs, british, dairy milk
+toblerone: triangle, chocolate, swiss, airport, mountain, honey
+ferrero rocher: gold, chocolate, hazelnut, christmas, round, wrapped
+reeses: peanut butter, cups, orange, chocolate, pieces, et
+milky bar: white, chocolate, kid, cowboy, creamy, kids
+mars bar: chocolate, planet, caramel, fried, nougat, black
+butterfinger: bart, peanut butter, crunchy, orange, yellow, candy
+tic tac: small, box, mint, orange, shake, breath
+mentos: coke, fountain, mint, roll, geyser, fresh
+life savers: ring, candy, mint, hole, wint o green, roll
+jolly rancher: hard candy, watermelon, fruity, sticky, green apple, sour
+sour patch kids: sweet, gummy, sugar, then, colorful, movie
+starburst: chewy, pink, squares, wrapped, fruit, juicy
+pop tarts: toaster, frosting, breakfast, strawberry, foil, rectangle
+froot loops: toucan, cereal, colorful, rings, breakfast, sam
+frosted flakes: tony, great, tiger, cereal, breakfast, sugar
+cheerios: cereal, oats, rings, honey nut, bee, o
+nutella jar: hazelnut, spread, chocolate, spoon, toast, italian
+marmite: love, hate, british, spread, toast, black
+vegemite: australia, spread, toast, yeast, salty, black
+skippy: peanut butter, jar, kangaroo, creamy, bush, smooth
+tabasco: hot sauce, red, small bottle, louisiana, spicy, pepper
+sriracha: rooster, spicy, red, green cap, sauce, asian
+goldfish crackers: orange, cheese, snack, smile, small, kids
+ritz: crackers, round, hotel, puttin on the, salty, cheese
+fritos: corn, chips, chili, salty, crunchy, bandito
+ruffles: ridges, chips, potato, wavy, bag, dip`,
   Sayings: `
 break a leg: good luck, theater, actor, stage, bone, perform
 piece of cake: easy, slice, simple, dessert, no problem, bit
@@ -3385,155 +5011,152 @@ sweet dreams: sleep, night, eurythmics, bed, sugar, tight
 the end: finish, movie, story, over, credits, final
 trick or treat: halloween, candy, costume, kids, october, door
 truth or dare: game, party, bottle, secret, teenagers, kiss
-would you rather: game, choose, two, prefer, question, option`,
-  'Body and Mind': `
-nose: smell, face, pinocchio, sneeze, breathe, picking
-mouth: eat, teeth, lips, speak, tongue, face
-ear: hear, listen, van gogh, wax, head, two
-eye: see, blue, patch, blink, look, two
-eyebrow: face, hair, frida, pluck, raise, forehead
-eyelash: mascara, wish, blink, curl, fake, hair
-tongue: lick, taste, mouth, gene simmons, twister, cheek
-tooth: fairy, dentist, white, mouth, wisdom, brush
-wisdom teeth: remove, dentist, pain, mouth, back, surgery
-lips: kiss, mouth, red, botox, chapped, read
-cheek: face, blush, kiss, chubby, slap, squirrel
-chin: face, double, beard, below, jay leno, up
-forehead: face, rihanna, wrinkles, fringe, big, kiss
-neck: giraffe, scarf, head, vampire, tie, throat
-throat: swallow, sore, neck, cough, singing, deep
-shoulder: shrug, arm, cold, parrot, bag, pads
-elbow: arm, bend, funny bone, middle, macaroni, tennis
-arm: hand, tattoo, muscle, elbow, wrestling, leg
-wrist: watch, hand, bracelet, twist, slap, carpal
-hand: fingers, glove, wave, clap, five, high
-finger: ring, point, hand, nail, ten, middle
-thumb: up, finger, hitchhike, suck, drive, wrestle
-fist: punch, hand, bump, fight, closed, black power
-palm: hand, tree, read, face, sweaty, itchy
-fingernail: bite, polish, cut, scratch, chalkboard, long
-chest: breast, heart, treasure, hair, drawers, body
-back: spine, front, behind, scratch, pain, future
-spine: back, bones, book, straight, posture, column
-belly: stomach, fat, button, santa, dance, beer
-belly button: innie, outie, lint, piercing, stomach, umbilical
-waist: belt, hips, middle, trousers, hula, slim
-hip: shakira, bone, hop, replacement, waist, lie
-leg: walk, foot, knee, chair, day, shave
-thigh: leg, gap, chicken, top, muscle, above knee
-knee: leg, bend, propose, pads, joint, scrape
-ankle: foot, sprain, bracelet, leg, twist, socks
-foot: toes, shoe, walk, big, sole, twelve
-toe: foot, stub, nail, big, camel, ballet
-heel: foot, achilles, high, shoe, back, kick
-skin: burn, soft, tan, cover, moisturize, pores
-hair: head, brush, cut, blonde, shampoo, long
-beard: face, hipster, shave, santa, wizard, grow
-goatee: beard, chin, evil twin, face, small, devil
-sideburns: elvis, wolverine, hair, face, ears, seventies
-ponytail: hair, tie, ariana, high, girl, swing
-braid: hair, elsa, three, twist, plait, french
-mohawk: punk, hair, mr t, middle, spiky, shaved
-mullet: business, party, back, eighties, hair, joe dirt
-afro: hair, big, seventies, jackson, curly, comb
-dreadlocks: hair, bob, jamaica, rasta, long, twisted
-bald: head, no hair, shiny, vin diesel, wig, old
-blonde: hair, yellow, marilyn, barbie, legally, dumb
-redhead: ginger, hair, ariel, freckles, ed sheeran, soul
-freckles: face, spots, ginger, sun, skin, dots
-dimples: cheeks, smile, cute, harry styles, face, chin
-wrinkles: old, face, skin, iron, grandma, botox
-pimple: teenager, face, pop, spot, acne, squeeze
-scar: harry, simba, skin, cut, face, wound
-bruise: black, blue, hurt, skin, bump, purple
-blister: foot, shoes, bubble, burn, skin, pop
-sunburn: red, beach, skin, aloe, hot, peel
-rash: itchy, red, skin, cream, allergy, diaper
-wart: toad, witch, skin, bump, finger, freeze
-broken leg: cast, crutches, ski, hospital, plaster, sign
-black eye: punch, fight, bruise, peas, purple, face
-headache: pain, aspirin, forehead, migraine, noise, wine
-stomach ache: pain, food, sick, belly, toilet, hurts
-toothache: dentist, pain, cavity, sweets, mouth, molar
-sore throat: tea, honey, cough, swallow, pain, lozenge
-runny nose: tissue, cold, snot, sniff, drip, sick
-flu: sick, fever, winter, shot, cold, bed
-fever: hot, sick, temperature, bieber, saturday, thermometer
-allergy: sneeze, peanuts, pollen, reaction, cat, epipen
-asthma: inhaler, breathe, lungs, wheeze, attack, puff
-diabetes: sugar, insulin, needle, blood, type, sweet
-insomnia: sleep, awake, night, sheep, tired, fight club
-amnesia: forget, memory, head, bump, bourne, lost
-hangover: drunk, headache, vegas, alcohol, morning, water
-drunk: alcohol, beer, stumble, party, text, driving
-dizzy: spin, head, faint, balance, rides, room
-seasick: boat, vomit, waves, green, cruise, nausea
-jet lag: plane, tired, time zone, travel, sleep, flight
-stress: work, pressure, anxious, ball, exam, relax
-anxiety: worry, nervous, panic, stress, fear, breathe
-panic: attack, disco, calm, fear, scared, button
-phobia: fear, spiders, heights, scared, clowns, irrational
-claustrophobia: small, spaces, fear, elevator, tight, trapped
-arachnophobia: spiders, fear, legs, web, scared, eight
-fear of heights: scared, tall, cliff, ladder, dizzy, down
-happy: sad, smile, pharrell, joy, birthday, feet
-sad: cry, happy, tears, unhappy, blue, inside out
-angry: mad, birds, shout, red, hulk, furious
-jealous: envy, green, girlfriend, nick jonas, want, ex
-embarrassed: red, blush, shy, trousers, awkward, face
-scared: fear, afraid, horror, ghost, dark, scream
-excited: happy, jump, christmas, can't wait, thrilled
-nervous: butterflies, sweat, exam, shaky, worried, anxious
-bored: nothing, tired, dull, class, yawn, rick
-tired: sleep, yawn, exhausted, bed, wheels, coffee
-hungry: food, eat, stomach, hippo, starving, hungarian
-thirsty: water, drink, dry, desert, quench, throat
-lonely: alone, akon, nobody, sad, single, solo
-confused: lost, puzzled, math lady, huh, head, scratch
-surprised: shock, party, wow, eyebrows, unexpected, pikachu
-proud: peacock, parents, mary, lion, achievement, pride
-grumpy: cat, dwarf, angry, old man, mood, morning
-shy: quiet, blush, timid, strangers, introvert, dwarf
-lazy: sofa, sloth, work, bruno mars, sleep, sunday
-brave: courage, scared, scotland, merida, lion, hero
-smart: clever, intelligent, phone, brain, genius, car
-stupid: dumb, idiot, forrest, cupid, silly, intelligent
-crazy: insane, britney, gnarls, mad, mental, beyonce
-funny: joke, laugh, comedian, bone, hilarious, clown
-ugly: beautiful, duckling, betty, face, sweater, coyote
-beautiful: pretty, ugly, beast, james blunt, gorgeous, looks
-rich: money, poor, billionaire, yacht, gold, mansion
-poor: money, rich, homeless, broke, robin hood, begging
-famous: celebrity, paparazzi, fans, star, autograph, hollywood
-old: young, age, grandpa, wrinkles, ancient, town road
-young: old, forever, child, youth, age, wild
-tall: short, giraffe, height, basketball, high, venti
-strong: weak, muscles, kelly, lift, hulk, coffee
-fat: thin, belly, big, obese, bastard, greek wedding
-thin: fat, slim, lizzy, skinny, narrow, crust
-left handed: right, write, flanders, minority, scissors, ink
-colorblind: red, green, see, glasses, test, dots
-pregnant: baby, belly, nine months, birth, craving, test
-twins: identical, two, same, olsen, siblings, birth
-triplets: three, babies, siblings, identical, birth, same
-birthmark: skin, born, spot, permanent, gorbachev, brown
-fingerprint: police, unique, crime, unlock, thumb, ink
-heartbeat: pulse, love, thump, chest, fast, monitor
-memory: remember, brain, cats, elephant, forget, card
-common sense: obvious, not everyone, smart, basic, logic, brain
-sixth sense: dead people, bruce willis, five, feeling, movie, ghosts
-sense of humor: funny, laugh, jokes, comedy, dry, personality
-bad breath: garlic, mint, smell, morning, onion, mouth
-good posture: back, straight, sit, stand, shoulders, slouch
-six pack: abs, beer, muscles, stomach, gym, cans
-double chin: face, fat, selfie, two, neck, angle
-dark circles: eyes, tired, panda, sleep, concealer, bags
-goosebumps: cold, scary, r l stine, skin, chills, hair
-adrenaline: rush, epi, rollercoaster, excited, scared, pump
-puberty: teenager, voice, hormones, hair, body, awkward
-growing pains: legs, children, teenager, tall, ache, night
-imagination: spongebob, creative, mind, pretend, rainbow, kids
-dream: sleep, night, martin luther, catcher, wish, big`,
+would you rather: game, choose, two, prefer, question, option
+a dime a dozen: common, cheap, ten cents, twelve, easy, everywhere
+back to square one: start, again, beginning, board, over, first
+barking up: wrong, tree, dog, mistake, branch, loud
+beat around: bush, avoid, point, direct, garden, hint
+bite off more: too much, mouth, food, ambitious, greedy
+blood is thicker: water, family, red, related, relatives, loyal
+bull in a china shop: clumsy, break, horns, plates, careless, red
+by the skin: teeth, barely, close, just, narrow, escape
+call it a day: finish, work, stop, done, home, night
+caught red handed: guilty, crime, thief, color, stealing, busted
+close but no cigar: almost, smoke, near, win, cuban, nearly
+come rain or shine: always, weather, no matter, sun, wet, promise
+cool as a cucumber: calm, green, vegetable, relaxed, salad, chilled
+couch potato: lazy, tv, sofa, vegetable, sit, snacks
+crack of dawn: early, morning, sunrise, wake, rooster, alarm
+cut corners: cheap, lazy, scissors, quick, skip, bad job
+cut to the chase: point, quick, run, skip, short, police
+dead as a dodo: extinct, bird, gone, not alive, mauritius, over
+dont put all your: eggs, basket, one, easter, risk, spread
+drop in the ocean: small, water, tiny, sea, nothing, amount
+easier said: than done, difficult, talk, hard, action, words
+eat your heart out: jealous, food, chest, envy, better, look
+fish out of water: uncomfortable, wrong place, sea, flop, strange, breathe
+fit as a fiddle: healthy, violin, strong, music, exercise, good shape
+forbidden fruit: apple, adam, eve, snake, bible, tempting
+get out of hand: control, party, crazy, wild, fingers, chaos
+go the extra mile: more, effort, distance, further, work, hard
+good things come: wait, patience, those who, small packages, guinness, time
+great minds: think alike, same, idea, brain, smart, coincidence
+hang in there: cat, poster, rope, don't give up, almost, branch
+have a blast: fun, party, explosion, enjoy, past, great
+hit the nail: head, right, exactly, hammer, correct, bang
+home sweet home: house, doormat, back, alabama, family, live
+honesty is: best policy, truth, lie, tell, real, abe
+ignorance is bliss: happy, not knowing, matrix, stupid, unaware, better
+it takes two: tango, dance, partner, couple, marvin, both
+keep your chin up: positive, face, sad, don't worry, head, strong
+kill time: wait, bored, clock, murder, waste, airport
+kiss and make up: sorry, fight, friends, lips, argue, forgive
+knock on wood: luck, tree, superstition, table, touch, door
+last but not least: final, end, important, list, speech, finally
+laughter is: best medicine, funny, doctor, joke, health, happy
+leave no stone: unturned, search, rock, everywhere, look, thorough
+lend me your ear: listen, romans, hear, friends, borrow, shakespeare
+like two peas: pod, same, similar, twins, green, vegetable
+live and let live: tolerant, peace, others, die, accept, relax
+look before you: leap, careful, jump, think, first, eyes
+make a mountain: molehill, exaggerate, climb, small, big deal, drama
+monkey see: monkey do, copy, banana, imitate, watch, kids
+more than meets: eye, transformers, hidden, robots, disguise, look
+necessity is: mother, invention, need, create, idea, parent
+no smoke without: fire, rumor, truth, burn, alarm, reason
+nothing ventured: gained, risk, try, chance, lose, brave
+off the hook: free, phone, fish, escape, trouble, lucky
+old habits: die hard, repeat, change, bruce willis, nails, always
+on the ball: alert, quick, football, smart, attention, ready
+on the fence: undecided, sit, garden, can't choose, neighbor, maybe
+on the same page: agree, book, understand, read, together, team
+once bitten: twice shy, dog, vampire, careful, learn, last christmas
+out of sight: out of mind, forget, see, hidden, eyes, gone
+paint the town: red, party, night out, celebrate, brush, color
+patience is: virtue, wait, calm, slow, good, saint
+play it by ear: improvise, music, plan, listen, later
+play with fire: dangerous, burn, risk, matches, trouble, hot
+poker face: gaga, cards, bluff, expression, serious, straight
+pot calling: kettle, black, hypocrite, kitchen, cook, same
+put your foot down: strict, firm, drive, no, stomp, shoe
+quit while: ahead, stop, winning, gambling, lucky, casino
+read between: lines, hidden meaning, book, understand, text, hint
+rise and shine: wake up, morning, sun, kylie, bed, early
+saved by the bell: zack, school, boxing, slater, lucky, ring
+second to none: best, first, number, better, top, excellent
+see eye to eye: agree, look, same, opinion, face, argue
+seeing is believing: eyes, proof, faith, look, magic, true
+skating on thin: ice, danger, careful, winter, risk, crack
+skeletons in: closet, secrets, bones, hidden, past, halloween
+speak now: wedding, taylor, objection, church, silent
+stab in the back: betray, knife, friend, caesar, traitor, hurt
+stick to your guns: firm, belief, don't change, weapon, stubborn, shoot
+strike while: iron, hot, opportunity, now, hammer, blacksmith
+take it with a pinch: salt, doubt, believe, small, grain, not serious
+the ball is: your court, tennis, decision, turn, next, move
+the best of both: worlds, hannah, montana, two, advantage, miley
+the devil is in: details, small, careful, hell, contract, hidden
+the grass is greener: other side, neighbor, jealous, lawn, better, want
+the proof is: pudding, dessert, eating, evidence, test, show
+the whole nine yards: everything, football, all, distance, complete, bruce
+there is no place: like home, dorothy, shoes, click, kansas, house
+think outside: box, creative, taco bell, different, ideas, square
+throw in the towel: give up, boxing, quit, bath, surrender, stop
+tie the knot: marry, wedding, rope, bow, couple, ring
+time will tell: wait, see, clock, future, know, eventually
+too many cooks: kitchen, spoil, broth, chefs, soup
+turn a blind eye: ignore, see, pretend, look away, not notice, patch
+two wrongs: right, make, revenge, mistake, don't, bad
+two heads: together, team, monster, think, help
+up to no good: trouble, marauders, mischief, bad, suspicious, solemnly
+variety is: spice of life, different, change, mix, choice, pepper
+waste not: want not, save, leftovers, recycle, trash, food
+watch your step: careful, stairs, sign, look, foot, trip
+wear your heart: sleeve, emotions, feelings, shirt, open, love
+what goes around: comes around, karma, justin, circle, back, revenge
+when life gives: lemons, lemonade, sour, positive, make, drink
+where theres a will: way, determined, inheritance, possible, find, smith
+work like a dog: hard, busy, tired, beatles, effort, job
+you are what you: eat, food, healthy, diet, fast food, body
+you cant teach: old dog, new tricks, learn, sit, change, stubborn
+your guess is: good as mine, don't know, unsure, idea, answer, clue
+youre fired: donald, apprentice, job, boss, lose, sack
+zip your lip: quiet, secret, mouth, silent, shh, close
+as you wish: princess bride, westley, love, anything, buttercup, okay
+as if: clueless, no way, cher, whatever, sarcastic, nineties
+bada bing: bada boom, sopranos, italian, mafia, simple, done
+been there: done that, t-shirt, experienced, already, bought, before
+better safe: than sorry, careful, seatbelt, precaution, risk, helmet
+chill pill: relax, calm, take, medicine, cool, overreact
+check mate: chess, king, win, game over, trapped, queen
+cowabunga: turtles, surf, bart, dude, pizza, wave
+dejavu: again, before, matrix, feeling, french, same
+easy peasy: lemon squeezy, simple, no problem, kids, rhyme, piece of cake
+eureka: archimedes, bath, discover, found, idea, california
+fake it: pretend, confidence, act, until, acting
+fingers crossed: hope, luck, wish, hand, lottery, exam
+forgive and: forget, sorry, move on, grudge, mistake, past
+game over: lose, finish, arcade, insert coin, end, dead
+geronimo: jump, shout, parachute, native, doctor who, yell
+go big: or go home, large, all in, risk, extreme, house
+good vibes only: positive, hippie, energy, poster, happy, beach boys
+hang loose: hawaii, hand, thumb, pinky, relax, surfer
+hasta la vista: baby, terminator, spanish, goodbye, arnold, later
+houston we have: problem, apollo, tom hanks, space, texas, nasa
+i see dead people: sixth sense, bruce, ghosts, kid, whisper, cole
+i am your father: vader, luke, star wars, no, hand, noooo
+ill be back: terminator, arnold, return, robot, sunglasses, soon
+just keep swimming: dory, nemo, fish, don't give up, ellen, forgetful
+live long: prosper, spock, star trek, hand, vulcan, sign
+may the force: be with you, star wars, jedi, fourth, luke, yoda
+my precious: gollum, ring, lord, hobbit, smeagol, gold
+open sesame: ali baba, door, cave, street, password, forty thieves
+say hello to my: little friend, scarface, gun, al pacino, tony, movie
+show me the money: jerry maguire, tom cruise, cuba, agent, shout, cash
+to infinity: beyond, buzz, toy story, fly, forever, woody
+winter is coming: thrones, stark, cold, snow, jon, ned
+why so serious: joker, scars, smile, heath, batman, knife
+you shall not pass: gandalf, bridge, balrog, staff, wizard, exam`,
 };
 
 export const parse = (text) => text.trim().split('\n').map((line) => {
