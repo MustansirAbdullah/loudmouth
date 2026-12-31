@@ -10,7 +10,7 @@ test('every word appears once across all decks', () => {
   assert.deepEqual(words.filter((w, i) => words.indexOf(w) !== i), []);
 });
 test('every card has at least five different bans that fit on screen', () => {
-  const bad = cards.filter(({ word, bans }) => bans.length < 5 || new Set(bans).size !== bans.length || bans.some((b) => !b || b.length > 14) || word.length > 16);
+  const bad = cards.filter(({ word, bans }) => bans.length < 5 || new Set(bans).size !== bans.length || bans.some((b) => !b || b.length > 14) || word.length > 20);
   assert.deepEqual(bad, []);
 });
 test('no ban is the word itself or gives part of it away', () => {

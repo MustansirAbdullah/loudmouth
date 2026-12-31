@@ -1,10 +1,10 @@
 // The rules of the game. No screen or sound code in here, so it can be tested on its own.
 
-export const LIMITS = { time: [30, 120, 15], skips: [0, 9, 1], cost: [0, 3, 1], players: [2, 8, 1] };
+export const LIMITS = { time: [30, 120, 15], skips: [0, 9, 1], cost: [0, 3, 1], players: [2, 8, 1], turnLimit: [0, 30, 2] };
 export const TEAM_NAMES = ['Team A', 'Team B'];
 const COUNTDOWN_MS = 3000;
 const NEXT_RESULT = { correct: 'skip', skip: 'buzz', buzz: 'correct' };
-const SAVED = ['names', 'players', 'picked', 'time', 'skips', 'sound', 'acting', 'flip'];
+const SAVED = ['names', 'players', 'picked', 'time', 'skips', 'sound', 'acting', 'flip', 'turnLimit'];
 
 export function shuffle(list, random = Math.random) {
   const out = list.slice();
@@ -24,7 +24,7 @@ export class Game {
     Object.assign(this, {
       screen: 'home', mode: 'open', cost: 1,
       names: ['', ''], players: [3, 3], picked: names.slice(0, 3),
-      time: 60, skips: 3, sound: true, acting: true, flip: false,
+      time: 60, skips: 3, sound: true, acting: true, flip: false, turnLimit: 0,
       turn: 0, scores: [0, 0], log: [], card: null, left: 0, streak: 0, deadline: null, lastTick: 0,
     });
     for (const key of SAVED) if (saved[key] !== undefined) this[key] = saved[key];
@@ -38,7 +38,8 @@ export class Game {
 
   // ---- facts the screens need
   get team() { return this.turn % 2; }
-  get turns() { return Math.max(...this.players) * 2; }
+  // Chosen in Options, or enough for everyone to give clues once. Always even, so both teams get the same.
+  get turns() { return this.turnLimit || Math.max(...this.players) * 2; }
   get seconds() { return Math.ceil(this.left / 1000); }
   get count() { return Math.max(1, Math.ceil(this.left / 1000)); }
   get freeSkips() { return Math.max(0, this.skips - this.log.filter((e) => e.result === 'skip').length); }

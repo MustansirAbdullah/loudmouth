@@ -52,7 +52,11 @@ a { color: inherit; }
 .how p { font-size: 2.4rem; line-height: 1.18; font-weight: 700; margin-top: .8rem; }
 
 .settings { padding: 0; display: grid; grid-template-columns: 32.4rem 1fr 1fr; }
-.settings.even { grid-template-columns: repeat(3, 1fr); }
+.settings.even { grid-template-columns: 22.4rem 17.4rem 1fr 24.4rem; }
+.settings.even .setting:nth-child(4) { background: var(--white); padding-right: calc(var(--right) - 3.6rem); }
+.settings.even .toggle { min-width: 14rem; font-size: 6rem; }
+.settings.even .stepper button { width: 4.8rem; height: 4.8rem; }
+.settings.even .stepper output { font-size: 5rem; min-width: 7.6rem; text-transform: uppercase; }
 .setting { display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 2.4rem 0 2.2rem; background: var(--pink); color: var(--black); }
 .setting:first-child { padding-left: calc(var(--left) - 1rem); }
 .setting:nth-child(2) { background: var(--white); }
@@ -81,11 +85,10 @@ a { color: inherit; }
 .teams .row { display: flex; align-items: center; justify-content: space-between; margin-top: 2rem; }
 
 .decks { display: flex; flex-direction: column; padding-top: 1.8rem; padding-bottom: 1.4rem; }
-.decks h1 { font-size: 4.2rem; }
-.decks > div { flex: 1; margin-top: 1.2rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
-.decks button { text-align: left; padding: 0 2rem; }
-.decks b { display: block; font-size: 4.6rem; text-transform: uppercase; }
-.decks span { font-size: 2.2rem; }
+.decks h1 { font-size: 4.2rem; display: flex; justify-content: space-between; align-items: baseline; }
+.decks h1 span { font-size: 2.6rem; color: var(--pale); text-transform: none; }
+.decks > div { flex: 1; margin-top: 1.2rem; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .7rem; }
+.decks button { font-size: 2.6rem; text-transform: uppercase; white-space: nowrap; }
 
 .seats { display: flex; align-items: center; justify-content: space-between; }
 .seats p { font-size: 4rem; text-transform: uppercase; }
@@ -135,10 +138,10 @@ mark { background: var(--black); color: var(--white); padding: 0 1rem; }
 .log b { display: block; text-transform: uppercase; }
 .log span { font-size: 2rem; }
 
-.score > div { padding: 1.8rem 2.4rem 0; }
-.score > :last-child { text-align: right; }
+.score > :nth-child(n) { padding: 1.8rem 0 0; text-align: center; }
+.halves { padding: 0; display: grid; grid-template-columns: 1fr 1fr; text-align: center; }
 .score p { font-size: 4.4rem; text-transform: uppercase; }
-.score b { font-size: 19rem; line-height: .9; }
+.score b { display: block; font-size: 19rem; line-height: .9; }
 .final { font-size: 4.4rem; text-transform: uppercase; }
 .final :first-child { color: var(--pink); }
 .final :last-child { color: var(--white); }

@@ -76,6 +76,21 @@ test('a changed result changes the points', () => {
   game.change(0); assert.equal(game.points, -1);
 });
 
+test('the turns setting is even, saved, and Auto follows the players', () => {
+  const { game } = setUp();
+  assert.equal(game.turns, 6);
+  game.step('turnLimit', 1); game.step('turnLimit', 1);
+  assert.equal(game.turns, 4);
+  const again = setUp({ saved: game.toSave() }).game;
+  assert.equal(again.turns, 4);
+  again.start(); again.turn = 3; again.bank();
+  assert.equal(again.screen, 'win');
+  for (let i = 0; i < 40; i++) again.step('turnLimit', 1);
+  assert.equal(again.turns, 30);
+  for (let i = 0; i < 40; i++) again.step('turnLimit', -1);
+  assert.equal(again.turns, 6);
+});
+
 test('settings stay in range and one deck is always picked', () => {
   const { game } = setUp();
   for (let i = 0; i < 20; i++) { game.step('time', 1); game.step('skips', -1); game.step('players', 1, 0); }

@@ -38,7 +38,8 @@ ${foot('24rem 1fr', button('home', 'Back', 'plum'), button('go', 'Play', 'pale l
   options: (g) => `<h1 class="hidden">Options</h1><div class="fill settings even">
 ${setting('Sound', toggle('sound', g.sound ? 'On' : 'Off', 'Sound'), 'buzzer and brass')}
 ${setting('Acting', toggle('acting', g.acting ? 'Yes' : 'No', 'Acting'), 'allowed in clues')}
-${setting('Buzz side', toggle('flip', g.flip ? 'Left' : 'Right', 'Buzz side'), 'where the rival sits')}</div>
+${setting('Buzz side', toggle('flip', g.flip ? 'Left' : 'Right', 'Buzz side'), 'where the rival sits')}
+${setting('Turns', stepper('turnLimit', g.turnLimit || 'Auto', 'turns'), g.turnLimit ? `${g.turnLimit / 2} for each team` : 'one each player')}</div>
 ${foot('1fr', button('home', 'Done', 'pale large'))}`,
 
   mode: () => `<h1 class="hidden">Pick a mode</h1><div class="fill modes">
@@ -50,8 +51,8 @@ ${foot('24rem 1fr', button('home', 'Back', 'plum'), '<p class="note">Tap a mode 
 ${[0, 1].map((i) => `<div class="${colour(i)}"><label for="name${i}">Team name</label><input id="name${i}" data-name="${i}" maxlength="12" autocomplete="off" autocapitalize="words" enterkeyhint="done" placeholder="${i ? 'Team B' : 'Team A'}" value="${escape(g.names[i])}" style="${fit(g.names[i] || 'Team A', 320, 74)}"><div class="row"><span>Players</span>${stepper('players', g.players[i], 'players', i)}</div></div>`).join('')}</div>
 ${foot('24rem 1fr 27.8rem', button('go', 'Back', 'plum', 'mode'), `<p class="note">${g.turns} turns in total</p>`, button('go', 'Next', 'pale large', 'decks'))}`,
 
-  decks: (g) => `<div class="fill black decks"><h1>Pick your decks</h1><div>
-${Object.keys(g.decks).map((name) => { const on = g.picked.includes(name); return `<button class="${on ? 'pink' : 'plum'}" data-do="toggleDeck" data-arg="${name}" aria-pressed="${on}"><b>${name}</b><span>${on ? 'In the game' : 'Tap to add'}</span></button>`; }).join('')}</div></div>
+  decks: (g) => `<div class="fill black decks"><h1>Pick your decks <span>${g.picked.length} of ${Object.keys(g.decks).length} in the game</span></h1><div>
+${Object.keys(g.decks).map((name) => { const on = g.picked.includes(name); return `<button class="${on ? 'pink' : 'plum'}" data-do="toggleDeck" data-arg="${name}" aria-pressed="${on}">${name}</button>`; }).join('')}</div></div>
 ${foot('24rem 1fr', button('go', 'Back', 'plum', 'teams'), button('go', 'Next', 'white large', 'rules'))}`,
 
   rules: (g) => `<h1 class="hidden">Rules</h1><div class="fill settings">
@@ -90,7 +91,7 @@ ${g.log.map(({ word, result }, i) => `<button class="${{ correct: 'pink', skip: 
 ${foot('1fr', button('bank', 'Looks right', 'white large'))}`,
 
   score: (g) => `<h1 class="hidden">Score</h1><div class="fill score">${[0, 1].map((i) => `<div class="${colour(i)}"><p>${escape(g.teamName(i))}</p><b>${signed(g.scores[i]).replace('+', '')}</b></div>`).join('')}</div>
-${strip(`Turn ${g.turn + 1} of ${g.turns}`, `${escape(g.teamName(g.team))} is up next`)}
+<div class="strip halves">${[0, 1].map((i) => `<span>${i === g.team ? `${escape(g.teamName(i))} is up next` : `Turn ${g.turn + 1} of ${g.turns}`}</span>`).join('')}</div>
 ${foot('20rem 1fr', button('home', 'Quit', 'plum'), button('go', 'Next turn', 'pale large', 'seats'))}`,
 
   win: (g) => { const text = g.winner < 0 ? 'It’s a draw' : `${g.teamName(g.winner)} wins`; return `<div class="fill ${colour(g.winner === 1)} centre"><h1 class="nowrap" style="${fit(text, 720, 168)}">${escape(text)}</h1></div>
