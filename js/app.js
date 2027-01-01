@@ -83,7 +83,7 @@ async function keepAwake() {
   try { if (!awake || awake.released) awake = await navigator.wakeLock.request('screen'); } catch { /* Not supported here. */ }
 }
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) { game.pause(); render(); save(); } else if (awake) keepAwake();
+  if (document.hidden) { game.pause(); sound.release(); render(); save(); } else if (awake) keepAwake();
 });
 
 render();

@@ -5,11 +5,9 @@ let ctx = null;
 let live = [];
 
 function audio() {
-  if (!ctx) {
-    ctx = new (window.AudioContext || window.webkitAudioContext)();
-    // Lets the game be heard when an iPhone is on silent (newer iOS only).
-    if (navigator.audioSession) navigator.audioSession.type = 'playback';
-  }
+  if (!ctx) ctx = new (window.AudioContext || window.webkitAudioContext)();
+  // Lets the game be heard when an iPhone is on silent (newer iOS only).
+  if (navigator.audioSession) navigator.audioSession.type = 'playback';
   if (ctx.state !== 'running') ctx.resume();
   return ctx;
 }
@@ -145,4 +143,11 @@ export function play(name, detail) {
 export function hush() {
   live.forEach((bus) => bus.disconnect());
   live = [];
+}
+
+// Gives the sound back to the phone. Otherwise an iPhone shows the game as a music player on its lock screen.
+export function release() {
+  hush();
+  if (ctx && ctx.state === 'running') ctx.suspend().catch(() => {});
+  if (navigator.audioSession) navigator.audioSession.type = 'auto';
 }
