@@ -2,9 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Get Loudmouth</title>
+<title>Loudmouth: free Taboo-style game for Android and iPhone</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Get Loudmouth on Android or iPhone. Free, open source and works offline.">
+<meta name="description" content="Loudmouth is a free, open source word party game like Taboo. Get your team to say the word without the five forbidden words. 5,138 cards, one phone, works offline, no ads.">
+<meta property="og:title" content="Loudmouth: free Taboo-style game for Android and iPhone">
+<meta property="og:description" content="Loudmouth is a free, open source word party game like Taboo. Get your team to say the word without the five forbidden words. 5,138 cards, one phone, works offline, no ads.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mustansirabdullah.github.io/loudmouth/download.html">
+<meta property="og:image" content="https://mustansirabdullah.github.io/loudmouth/docs/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://mustansirabdullah.github.io/loudmouth/download.html">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Loudmouth","alternateName":"Loudmouth word party game","applicationCategory":"GameApplication","operatingSystem":"Android, iOS, Web","url":"https://mustansirabdullah.github.io/loudmouth/","downloadUrl":"https://mustansirabdullah.github.io/loudmouth/download.html","description":"Loudmouth is a free, open source word party game like Taboo. Get your team to say the word without the five forbidden words. 5,138 cards, one phone, works offline, no ads.","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"license":"https://opensource.org/license/mit","image":"https://mustansirabdullah.github.io/loudmouth/icons/icon-512.png"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is there a free version of Taboo I can play on my phone?","acceptedAnswer":{"@type":"Answer","text":"Loudmouth is a free game in the same style as Taboo. You describe a word to your team without saying the five forbidden words. It runs on iPhone, Android and any modern browser."}},{"@type":"Question","name":"Does it work without internet?","acceptedAnswer":{"@type":"Answer","text":"Yes. Open it once while you’re online and it’s saved on your phone. After that it works with no Wi-Fi or mobile data."}},{"@type":"Question","name":"Is it really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. There are no ads, purchases, accounts or tracking, and the code is open source under the MIT licence."}},{"@type":"Question","name":"How many people do you need?","acceptedAnswer":{"@type":"Answer","text":"At least four, in two teams. Everyone shares one phone."}},{"@type":"Question","name":"How many cards are there?","acceptedAnswer":{"@type":"Answer","text":"5,138 cards in 16 decks, including food, places, movies, famous people, sports and music. Cards don’t repeat until you’ve been through all the decks you picked."}},{"@type":"Question","name":"How do you play?","acceptedAnswer":{"@type":"Answer","text":"A player from the other team holds the phone beside the clue-giver. The clue-giver gets their team to say the word. If they say a forbidden word, the rival hits Buzz and the clock stops while everyone argues about it."}},{"@type":"Question","name":"What is Blind mode?","acceptedAnswer":{"@type":"Answer","text":"Only the rival can see the forbidden words, so the clue-giver has to guess what to avoid."}}]}]</script>
 <meta name="theme-color" content="#FF7DBB">
 <link rel="icon" href="icons/icon-192.png">
 <style>
@@ -27,13 +35,18 @@ li { margin-bottom: 10px; }
 .android .button { background: #140A12; color: #FFFFFF; }
 .iphone .button { background: #FFC9E1; color: #140A12; }
 .small { font-size: 21px; margin-top: 20px; }
-footer { padding: 32px clamp(20px, 6vw, 80px) 48px; color: #FFC9E1; }
+.questions { background: #140A12; }
+.questions h2 { color: #FF7DBB; }
+.questions dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 28px 48px; }
+.questions dt { font-weight: 900; font-size: 28px; line-height: 1.1; color: #FFC9E1; margin-bottom: 8px; }
+.questions dd { margin: 0; max-width: 60ch; }
+footer { border-top: 2px solid #7A2A55; padding: 32px clamp(20px, 6vw, 80px) 48px; color: #FFC9E1; }
 footer a, .small a { color: inherit; }
 a:focus-visible { outline: 5px solid #FF7DBB; outline-offset: 4px; }
 </style>
 </head>
 <body>
-<header><h1 aria-label="Loudmouth">Loudm<svg class="mouth" viewBox="0 0 100 194" aria-hidden="true"><rect width="100" height="194" rx="46" fill="#140A12"/><path d="M17 46a33 33 0 0 1 66 0v8H17z" fill="#FFFFFF"/><path d="M17 148v-8c0-19 14-28 33-28s33 9 33 28v8a33 33 0 0 1-66 0z" fill="#FF7DBB"/></svg>uth</h1><p>Get your team to say the word. Avoid the other five. One phone, no internet needed.</p></header>
+<header><h1 aria-label="Loudmouth">Loudm<svg class="mouth" viewBox="0 0 100 194" aria-hidden="true"><rect width="100" height="194" rx="46" fill="#140A12"/><path d="M17 46a33 33 0 0 1 66 0v8H17z" fill="#FFFFFF"/><path d="M17 148v-8c0-19 14-28 33-28s33 9 33 28v8a33 33 0 0 1-66 0z" fill="#FF7DBB"/></svg>uth</h1><p>Get your team to say the word. Avoid the other five. A free word party game in the style of Taboo, for one phone, with no internet needed.</p></header>
 <main>
 <section class="android"><h2>Android</h2>
 <a class="button" href="https://github.com/MustansirAbdullah/loudmouth/releases/latest/download/loudmouth.apk">Download the app</a>
@@ -43,6 +56,15 @@ a:focus-visible { outline: 5px solid #FF7DBB; outline-offset: 4px; }
 <a class="button" href="./">Open the game</a>
 <ol><li>Open this page in Safari and tap the button above.</li><li>Tap Share, then Add to Home Screen.</li><li>Open it once from the Home Screen while you’re online. After that it works offline.</li></ol></section>
 </main>
-<footer>Free and open source, with no ads and no tracking. <a href="https://github.com/MustansirAbdullah/loudmouth">See the code</a></footer>
+<section class="questions"><h2>Questions</h2><dl>
+<div><dt>Is there a free version of Taboo I can play on my phone?</dt><dd>Loudmouth is a free game in the same style as Taboo. You describe a word to your team without saying the five forbidden words. It runs on iPhone, Android and any modern browser.</dd></div>
+<div><dt>Does it work without internet?</dt><dd>Yes. Open it once while you’re online and it’s saved on your phone. After that it works with no Wi-Fi or mobile data.</dd></div>
+<div><dt>Is it really free?</dt><dd>Yes. There are no ads, purchases, accounts or tracking, and the code is open source under the MIT licence.</dd></div>
+<div><dt>How many people do you need?</dt><dd>At least four, in two teams. Everyone shares one phone.</dd></div>
+<div><dt>How many cards are there?</dt><dd>5,138 cards in 16 decks, including food, places, movies, famous people, sports and music. Cards don’t repeat until you’ve been through all the decks you picked.</dd></div>
+<div><dt>How do you play?</dt><dd>A player from the other team holds the phone beside the clue-giver. The clue-giver gets their team to say the word. If they say a forbidden word, the rival hits Buzz and the clock stops while everyone argues about it.</dd></div>
+<div><dt>What is Blind mode?</dt><dd>Only the rival can see the forbidden words, so the clue-giver has to guess what to avoid.</dd></div>
+</dl></section>
+<footer>Free and open source, with no ads and no tracking. <a href="https://github.com/MustansirAbdullah/loudmouth">See the code</a><p class="small">Loudmouth isn’t affiliated with or endorsed by Taboo or its owners. All the cards are our own.</p></footer>
 </body>
 </html>
